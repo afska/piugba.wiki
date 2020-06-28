@@ -25,6 +25,10 @@ Field | Type | Description
 `WARPS` | *Dictionary* | Teleports to another part of the chart.<br><br>**Beats** => **Jump** (in beats)
 `FAKES` | *Dictionary* | Notes during this segment won't be counted for or against players.<br><br>**Beats** => **Length** (in beats)
 
+## Fast BPM Warps
+
+If a `BPM` segment sets BPM to anything higher than 9999999, StepMania interprets it as a warp to the next BPM change. If there're `STOPS`/`DELAYS` in the middle, it stops and then continues warping so it can create stuttering effects like warp-stop-warp-stop-warp-stop...
+
 # Formats
 
 ## Dictionary
@@ -94,4 +98,11 @@ Field | Type | Description
 00000
 00000
 00300
+
+//---------------pump-single - another chart ----------------
+#DESCRIPTION:s19;
+#DIFFICULTY:CRAZY;
+#METER:19;
+#OFFSET:0.003000;
+// ...
 ```
