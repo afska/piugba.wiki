@@ -1,0 +1,97 @@
+# Header properties
+
+Field | Type | Description
+--- | --- | ---
+`TITLE` | *String* | Id of the song
+`SUBTITLE` | *String* | Name of the song
+`ARTIST` | *String* | Author of the song
+`SONG CATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC` | Channel of the song
+`LASTSECONDHINT` | *Number* | Timestamp (in seconds) when the song ends. Used when songs have a trailing silence
+
+# Chart properties
+
+Field | Type | Description
+--- | --- | ---
+`DESCRIPTION` | *String* | Name of the chart. Used by the importer
+`DIFFICULTY` | One of `NORMAL`, `HARD`, `CRAZY`, `NUMERIC` | Named difficulty level
+`METER` | *Int* | Numeric difficulty level
+`OFFSET` | *Number* | Audio offset (in seconds) from the chart notes. If positive, audio starts **after** the chart
+`BPMS` | *Dictionary* | Dictionary with all the BPM changes.<br><br>**Beats** => **BPM**
+`SPEEDS` | *Quad Dictionary* | Speed factors that affect display BPM.<br><br>**Beats** =><br>**Percent** (scroll factor) =><br>**Delay** (a value of 1 will make it linearly scale from the current scroll speed to the new one in 1 beat/second) =><br>**Unit** (0 = delay is in beats, 1 = delay is in seconds)
+`TICKCOUNTS` | *Dictionary* | Affects the combo ticks of hold notes.<br><br>**Beats** => **Denominator** (4 = quarter note, 8 = eighth note, etc.)
+`STOPS` | *Dictionary* | Completely stops the scrolling and affects all the next events.<br><br>**Beats** => **Length** (in seconds)
+`DELAYS` | *Dictionary* | Same as `STOPS`
+`SCROLLS` | *Dictionary* | Sets the scrolling ON or OFF, without affecting all the next events. Used to fake stops (also called "async stops").<br><br>**Beats** => **Enabled** (0 = no, 1 = yes)
+`WARPS` | *Dictionary* | Teleports to another part of the chart.<br><br>**Beats** => **Jump** (in beats)
+`FAKES` | *Dictionary* | Notes during this segment won't be counted for or against players.<br><br>**Beats** => **Length** (in beats)
+
+# Formats
+
+## Dictionary
+
+`KEY=VALUE` separated by `,`
+
+## Quad Dictionary
+
+`KEY=VALUE=PARAM1=PARAM2` separated by `,`
+
+# Example
+
+```
+#TITLE:230;
+#SUBTITLE:Name of the song;
+#ARTIST:Author of the song;
+#SONGCATEGORY:WORLD MUSIC;
+#LASTSECONDHINT:99.002441;
+#SAMPLESTART:27.322994;
+#SAMPLELENGTH:15.000004;
+
+# Other chart properties can be here, e.g.: BPMS, STOPS, etc.
+# They serve as a default value when a chart doesn't include them
+
+//---------------pump-single - chart name ----------------
+#DESCRIPTION:s8 Pro;
+#DIFFICULTY:NUMERIC;
+#METER:8;
+#OFFSET:0.003000;
+#BPMS:0.000000=158.000000
+,156.000000=197.500000
+,158.000000=237.000000
+,160.000000=276.500000
+,162.000000=316.000000
+,176.000000=276.500000
+,178.000000=237.000000
+,180.000000=197.500000
+,182.000000=158.000000
+,184.000000=118.500000
+,185.000000=104.500000
+,186.000000=158.000000
+;
+#STOPS:186.000000=3.038000
+;
+#DELAYS:;
+#WARPS:;
+#TICKCOUNTS:0.000000=4
+;
+#SPEEDS:0.000000=1.000000=0.000000=0
+;
+#SCROLLS:0.000000=1.000000
+;
+#FAKES:;
+#NOTES:
+// measure 0
+00000
+01100
+00001
+00000
+,  // measure 1
+00000
+00200
+00000
+00000
+,  // measure 2
+00000
+00000
+00000
+00300
+```
