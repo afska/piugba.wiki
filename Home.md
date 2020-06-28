@@ -1,7 +1,7 @@
-# How does PIU work?
+# About PIU
 - [[Scoring system]]
 - [[Scroll speed]]
 
-# How does piugba work?
+# About piugba
 - [[SSC format]]
 - [[PIUS format]]
