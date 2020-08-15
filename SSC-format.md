@@ -5,7 +5,7 @@ Field | Type | Description
 `TITLE` | *String* | Id of the song
 `SUBTITLE` | *String* | Name of the song
 `ARTIST` | *String* | Author of the song
-`SONG CATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC` | Channel of the song
+`SONG CATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC`, `BOSS` | Channel of the song
 `LASTSECONDHINT` | *Number* | Timestamp (in seconds) when the song ends. Used when songs have a trailing silence
 
 # Chart properties
