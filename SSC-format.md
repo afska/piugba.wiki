@@ -27,7 +27,7 @@ Field | Type | Description
 
 ## Fast BPM Warps
 
-If a `BPM` segment sets BPM to anything higher than 9999999, StepMania interprets it as a warp to the next BPM change. If there're `STOPS`/`DELAYS` in the middle, it stops and then continues warping so it can create stuttering effects like warp-stop-warp-stop-warp-stop...
+If a `BPM` segment sets BPM to anything higher than `9999999`, StepMania interprets it as a warp to the next BPM change. If there're `STOPS`/`DELAYS` in the middle, it stops and then continues warping so it can create stuttering effects like warp-stop-warp-stop-warp-stop...
 
 # Formats
 
