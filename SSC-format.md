@@ -6,7 +6,8 @@ Field | Type | Description
 `SUBTITLE` | *String* | Name of the song
 `ARTIST` | *String* | Author of the song
 `SONG CATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC`, `BOSS` | Channel of the song
-`LASTSECONDHINT` | *Number* | Timestamp (in seconds) when the song ends. Used when songs have a trailing silence
+`LASTSECONDHINT` | *Number* | *(Optional)* Timestamp (in seconds) when the song ends. Used when songs have a trailing silence
+`PIUGBA` | *Dictionary* | *(Optional)* Custom configuration of the song. See the example
 
 # Chart properties
 
@@ -49,6 +50,20 @@ If a `BPM` segment sets BPM to anything higher than `9999999`, StepMania interpr
 #LASTSECONDHINT:99.002441;
 #SAMPLESTART:27.322994;
 #SAMPLELENGTH:15.000004;
+
+#PIUGBA:
+PIXELATE=BLINK_IN,
+JUMP=ON,
+REDUCE=RANDOM,
+NEGATIVECOLORS=ON,
+RANDOMSPEED=ON,
+EXTRAJUDGEMENT=ON,
+MESSAGE=
+This is a message to be
+read before the song.
+The maximum is 25 cols,
+4 lines between \r\n.
+;
 
 # Other chart properties can be here, e.g.: BPMS, STOPS, etc.
 # They serve as a default value when a chart doesn't include them
