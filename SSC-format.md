@@ -7,7 +7,7 @@ Field | Type | Description
 `ARTIST` | *String* | Author of the song
 `SONG CATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC`, `BOSS` | Channel of the song
 `LASTSECONDHINT` | *Number* | *(Optional)* Timestamp (in seconds) when the song ends. Used when songs have a trailing silence
-`PIUGBA` | *Dictionary* | *(Optional)* Custom configuration of the song. See the example
+`PIUGBA` | *Dictionary* | *(Optional)* Custom configuration of the song. See the example below
 
 # Chart properties
 
