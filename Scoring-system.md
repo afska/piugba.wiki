@@ -2,12 +2,19 @@
 
 Provided that a frame is `16.73322954 ms` long, these are the timing windows the game use:
 
-- [0, 3] frames: **PERFECT**
-- [3, 5] frames: **GOOD**
-- [5, 7] frames: **BAD**
-- [7, 9] frames: **MISS**
+- [0, 2] frames: **PERFECT**
+- [2, 4] frames: **GOOD**
+- [4, 6] frames: **BAD**
+- [6, 8] frames: **MISS**
 
 The windows are the same if the player presses a note before or after its time.
+
+With the **Extra Judgement** mod, the times are:
+
+- exact frame: **PERFECT**
+- exact frame +/- 1: **GOOD**
+- exact frame +/- 2: **BAD**
+- exact frame +/- 3: **MISS**
 
 # Combo
 
