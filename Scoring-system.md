@@ -11,10 +11,10 @@ The windows are the same if the player presses a note before or after its time.
 
 With the **Extra Judgement** mod, the times are:
 
-- exact frame: **PERFECT**
-- exact frame +/- 1: **GOOD**
-- exact frame +/- 2: **BAD**
-- exact frame +/- 3: **MISS**
+- [0, 1] frames: **PERFECT**
+- [1, 3] frames: **GOOD**
+- [3, 4]: **BAD**
+- [4, 5]: **MISS**
 
 # Combo
 
