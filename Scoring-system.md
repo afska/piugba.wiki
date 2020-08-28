@@ -26,6 +26,18 @@ With the **Extra Judgement** mod, the times are:
   * The amount of ticks depends on the song part, specifically in the `TICKCOUNTS` segment.
   * There's always one tick at the arrow's head and one tick at the arrow's tail.
 
+# Lifebar
+
+- Life is a number between [-13, 100].
+- Initial life = 60.
+- If life is below -13, a **stage break** is triggered.
+- Each feedback increases or decreases life:
+  * **PERFECT**: +1.5
+  * **GREAT**: +1
+  * **GOOD**: 0
+  * **BAD**: -6
+  * **MISS**: -12
+
 # Points
 
 Base points per note:
