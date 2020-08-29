@@ -7,7 +7,7 @@ Field | Type | Description
 `ARTIST` | *String* | Author of the song
 `SONG CATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC`, `BOSS` | Channel of the song
 `LASTSECONDHINT` | *Number* | *(Optional)* Timestamp (in seconds) when the song ends. Used when songs have a trailing silence
-`PIUGBA` | *Dictionary* | *(Optional)* Custom configuration of the song. See the example below
+`PIUGBA` | *Object* | *(Optional)* Custom configuration of the song. See the example below
 
 # Chart properties
 
@@ -35,6 +35,10 @@ If a `BPM` segment sets BPM to anything higher than `9999999`, StepMania interpr
 ## Dictionary
 
 `KEY=VALUE` separated by `,`
+
+## Object
+
+Like `Dictionary`, but separated by `,,,`
 
 ## Quad Dictionary
 
