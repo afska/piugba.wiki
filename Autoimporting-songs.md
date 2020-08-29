@@ -13,3 +13,7 @@ Usually, SSC charts don't include a fixed `DIFFICULTY` tag with a value of `NORM
 Some charts are preferred than others.
 
 Official charts tend to have a simple "s" + the level in its `DESCRIPTION` property, and others contain keywords like "New", "UCS", "Hidden", "SP", "Quest", "Another". Official charts are preferred because they do less crazy gimmicks and that's a good thing for a campaign mode so, for example, *"s14"* is better than *"s16 Another"*.
+
+# Song order
+
+Songs are sorted by using the average of its 3 campaign levels, in ascending order.
