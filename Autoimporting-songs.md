@@ -17,3 +17,7 @@ Official charts tend to have a simple "s" + the level in its `DESCRIPTION` prope
 # Song order
 
 Songs are sorted by using the average of its 3 campaign levels, in ascending order.
+
+# Manual importing
+
+To disable all this stuff, just use `make import MODE=manual` and the console will ask for difficulty levels and sort based on directory names.
