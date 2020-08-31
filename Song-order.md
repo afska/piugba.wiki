@@ -1,6 +1,6 @@
 Songs are sorted for each difficulty by *level*, in ascending order. When two songs have the same level, a custom **complexity index** (Ω) is used to determine which one should be first.
 
-## Complexity index (Ω)
+# Complexity index (Ω)
 
 Each note or hold note start event, adds:
 
