@@ -71,7 +71,7 @@ The maximum is 25 cols,
 4 lines between \r\n.
 ;
 
-# APPLY_TO = Indicates what campaign modes affect those options.
+# APPLY_TO = Indicates what campaign modes affect those options (101 means "NORMAL & CRAZY, but not HARD").
 # IS_BOSS = Changes song's channel to BOSS
 
 # Other chart properties can be here, e.g.: BPMS, STOPS, etc.
