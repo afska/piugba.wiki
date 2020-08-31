@@ -16,7 +16,7 @@ With the **Extra Judgement** mod, the times are:
 - [2, 3] frames: **GREAT**
 - [3, 4] frames: **GOOD**
 - [4, 5] frames: **BAD**
-- > 5 frames: **MISS**
+- \> 5 frames: **MISS**
 
 # Combo
 
