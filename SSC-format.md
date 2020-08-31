@@ -72,7 +72,7 @@ The maximum is 25 cols,
 ;
 
 # APPLY_TO = Indicates what campaign modes are affected by those options (101 means "NORMAL & CRAZY, but not HARD").
-# IS_BOSS = Changes song's channel to BOSS
+# IS_BOSS = Changes the song's channel to BOSS
 
 # Other chart properties can be here, e.g.: BPMS, STOPS, etc.
 # They serve as a default value when a chart doesn't include them
