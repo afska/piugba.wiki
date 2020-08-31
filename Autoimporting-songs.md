@@ -16,9 +16,9 @@ Official charts tend to have a simple "s" + the level in its `DESCRIPTION` prope
 
 # Song order
 
-Songs are sorted for each difficulty by *level*, in ascending order. When two songs have the same level, a custom **complexity index** is used to determine which one should be first.
+Songs are sorted for each difficulty by *level*, in ascending order. When two songs have the same level, a custom **complexity index** (Ω) is used to determine which one should be first.
 
-## Complexity index
+## Complexity index (Ω)
 
 Each note or hold note start event, adds:
 
