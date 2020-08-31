@@ -56,6 +56,8 @@ Like `Dictionary`, but separated by `,,,`
 #SAMPLELENGTH:15.000004;
 
 #PIUGBA:
+APPLY_TO=101,,,
+IS_BOSS=TRUE,,,
 PIXELATE=BLINK_IN,,,
 JUMP=ON,,,
 REDUCE=RANDOM,,,
@@ -68,6 +70,9 @@ read before the song.
 The maximum is 25 cols,
 4 lines between \r\n.
 ;
+
+# APPLY_TO = Indicates what campaign modes affect those options.
+# IS_BOSS = Changes song's channel to BOSS
 
 # Other chart properties can be here, e.g.: BPMS, STOPS, etc.
 # They serve as a default value when a chart doesn't include them
