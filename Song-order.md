@@ -10,7 +10,7 @@ const jumpComplexity = (isJump ? Math.log2(2 + arrowCount) : 1);
 const holdComplexity = isHold ? 1.3 : 1;
 
 const complexity = (1 - subdivision) * Math.log(bpm) * jumpComplexity * holdComplexity;
-//                            ^ e.g. 1/4 for quarter notes
+//                           ^ e.g. 1/4 for quarter notes
 ```
 
 Then, the sum is divided by the length of the song in seconds.
