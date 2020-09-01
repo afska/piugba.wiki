@@ -5,8 +5,8 @@ Songs are sorted for each difficulty by *level*, in ascending order. When two so
 Each note or hold note start event, adds:
 
 ```
-(1 - subdivision) * (isJump ? 2 : 1) * (isHold ? 1.3 : 1)
-         ^             ^ if it has two or more arrows
+(1 - subdivision) * bpm * (isJump ? 2 : 1) * (isHold ? 1.3 : 1)
+         ^                   ^ if it has two or more arrows
          ^ e.g. 1/4 for quarter notes
 ```
 
