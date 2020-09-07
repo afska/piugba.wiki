@@ -17,4 +17,4 @@ Then, the sum is divided by the length of the song in seconds.
 
 # Custom order
 
-The levels (`METER`, in SSC) used for sorting can be overridden with a `PIUGBA_ORDER` tag.
+The levels (`METER`, in SSC files) used for sorting can be overridden with a `PIUGBA_ORDER` tag.
