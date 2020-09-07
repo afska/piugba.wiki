@@ -1,4 +1,4 @@
-Songs are sorted for each difficulty by *level*, in ascending order. When two songs have the same level, a custom **complexity index** (Ω) is used to determine which one should be first.
+Songs are sorted for each difficulty by *level*, in ascending order. When two songs have the same level, a **complexity index** (Ω) is used to determine which one should be first.
 
 # Complexity index (Ω)
 
@@ -14,3 +14,7 @@ const complexity = (1 - subdivision) * Math.log(bpm) * jumpComplexity * holdComp
 ```
 
 Then, the sum is divided by the length of the song in seconds.
+
+# Custom order
+
+The levels (`METER`, in SSC) used for sorting can be overridden with a `PIUGBA_ORDER` tag.
