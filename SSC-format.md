@@ -5,7 +5,7 @@ Field | Type | Description
 `TITLE` | *String* | Id of the song
 `SUBTITLE` | *String* | Name of the song
 `ARTIST` | *String* | Author of the song
-`SONG CATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC` | Channel of the song
+`SONGCATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC` | Channel of the song
 `LASTSECONDHINT` | *Number* | *(Optional)* Timestamp (in seconds) when the song ends. Used when songs have a trailing silence
 `PIUGBA` | *Object* | *(Optional)* Custom configuration of the song. See the example below
 
