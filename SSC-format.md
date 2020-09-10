@@ -20,7 +20,7 @@ Field | Type | Description
 `OFFSET` | *Number* | Audio offset (in seconds) from the chart notes. If positive, audio starts **after** the chart
 `BPMS` | *Dictionary* | Dictionary with all the BPM changes.<br><br>**Beat** => **BPM**
 `SPEEDS` | *Quad Dictionary* | Speed factors that affect display BPM.<br><br>**Beat** =><br>**Percent** (scroll factor) =><br>**Delay** (a value of 1 will make it linearly scale from the current scroll speed to the new one in 1 beat/second) =><br>**Unit** (0 = delay is in beats, 1 = delay is in seconds)
-`TICKCOUNTS` | *Dictionary* | Affects the combo ticks of hold notes.<br><br>**Beat** => **Denominator** (4 = quarter note, 8 = eighth note, etc.)
+`TICKCOUNTS` | *Dictionary* | Affects how often a hold note will fire a combo tick. The figure will be 4 * the number (i.e. 2 means one tick every 8th note, 4 means one tick every 16th note)<br><br>**Beat** => **Multiplier**
 `STOPS` | *Dictionary* | Completely stops the scrolling and affects all the next events.<br><br>**Beat** => **Length** (in seconds)
 `DELAYS` | *Dictionary* | Same as `STOPS`
 `SCROLLS` | *Dictionary* | Sets the scrolling ON or OFF, without affecting all the next events. Used to fake stops (also called "async stops").<br><br>**Beat** => **Enabled** (0 = no, 1 = yes)
