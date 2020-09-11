@@ -28,8 +28,8 @@ If a song doesn't feel right, it may be out of sync. You can calculate the offse
 - Use `B+START` and `B+SELECT` to apply -8 and +8 offsets (which will make arrows appear later and earlier, respectively)
   * The current offset will appear as a fixed combo value (a red number means negative)
 - When you finish the song, remember the final offset in the combo value
-- Go to the song's file, look for the `#OFFSET` SSC tag, and add the offset you calculated (divided by 1000, so it's in seconds) to the current value. It will appear multiple times, one per chart. Only modify the chart you played.
-  * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset. => `#OFFSET:-0.177500`
+- Go to the song's file, look for the `#OFFSET` SSC tag, and add the offset you calculated (divided by 1000, so it's in seconds) to the current value. It will appear multiple times, one per chart. Only modify the chart you played
+  * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset => `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
 
 # Adding bosses
