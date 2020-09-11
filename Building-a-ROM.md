@@ -34,7 +34,9 @@ If a song doesn't feel right, it may be out of sync. You can calculate the offse
 
 # Adding bosses
 
-The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/rodri042/piugba/wiki/Song-order#complexity-index-%CE%A9). If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/rodri042/piugba/wiki/SSC-format#example).
+The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/rodri042/piugba/wiki/Song-order#complexity-index-%CE%A9).
+
+If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/rodri042/piugba/wiki/SSC-format#example).
 The message will be shown before the song and all the mods will be applied in the **CAMPAIGN** mode.
 
 # Reordering songs
