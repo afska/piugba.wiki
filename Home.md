@@ -1,4 +1,5 @@
 # About piuGBA
+- [[Building a ROM]]
 - [[SSC format]]
 - [[PIUS format]]
 - [[Autoimporting songs]]
