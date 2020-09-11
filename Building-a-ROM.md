@@ -1,0 +1,41 @@
+# Installation
+
+- Install the required dependencies listed in [README.md](https://github.com/rodri042/piugba#install). Though the instructions are made for Windows, all the tools are available for Linux distributions.
+- Check if everything is working correctly running `./scripts/toolchain/check.sh`
+
+# Song library
+
+- Create in `src/data/content/songs` one folder per song, including:
+  - one `.mp3` file with the **song**
+  - one `.png` file with the **background**
+  - one `.ssc` file with the **charts**
+- *Optionally, add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters).*
+- Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
+
+# Compilation
+
+The game requires two things in order to compile:
+- A folder with **compiled sprites**, located in `src/data/content/_compiled_sprites`
+  * Use `make assets` to create it
+- A **GBFS file** with all the songs and images, located in `src/data/content/files.gbfs`
+  * Use `make import` to create it
+
+To create and run the ROM file, execute `make restart ENV=production` or `make restart` for development.
+
+# Adding bosses
+
+The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/rodri042/piugba/wiki/Song-order#complexity-index-%CE%A9). If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/rodri042/piugba/wiki/SSC-format#example).
+The message will be shown before the song and all the mods will be applied in the **CAMPAIGN** mode.
+
+# Reordering songs
+
+To reorder a song at a difficulty level, the easiest way is to use a `#PIUGBA_ORDER` SSC tag to override the song's `#METER` (level). This will keep the song's level untouched but use the new order tag when sorting.
+
+If you don't want the importer to order the songs by level, you can use `make import SORT=dir` and it'll use the alphabetical order of directories. Keep in mind that doing this will create the same setlist for the three difficulty levels.
+
+# The ROM ID
+
+The import process generates a file in `src/data/content/songs/romid.u32`.
+Next time you run `make import`, it'll reuse that file and the generated ROM will be savefile-compatible.
+
+:warning: If you change the number of songs or its order, you must delete it, since the song count will be wrong otherwise.
