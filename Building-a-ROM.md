@@ -22,6 +22,15 @@ The game requires two things in order to compile:
 
 To create and run the ROM file, execute `make restart ENV=production` or `make restart` for development.
 
+# Correcting offsets
+
+If a song doesn't feel right, it may be out of sync. You can calculate the offset in-game when running a development version.
+- Use `B+START` and `B+SELECT` to apply -8 and +8 offsets (which will make arrows appear later and earlier, respectively)
+  * The current offset will appear as a fixed combo value (a red number means negative)
+- When you finish the song, remember the final offset in the combo value
+- Go to the song's file, look for the `#OFFSET` SSC tag, and add that value (divided by 1000, so it's in seconds)
+- Save and run `make reimport` to import the song library again without recompiling
+
 # Adding bosses
 
 The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/rodri042/piugba/wiki/Song-order#complexity-index-%CE%A9). If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/rodri042/piugba/wiki/SSC-format#example).
