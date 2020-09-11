@@ -51,4 +51,4 @@ If you don't want the importer to order the songs by level, you can use `make im
 The import process generates a file in `src/data/content/songs/romid.u32`.
 Next time you run `make import`, it'll reuse that file and the generated ROM will be savefile-compatible.
 
-:warning: If you change the number of songs or its order, you must delete it, since the song count will be wrong otherwise.
+:warning: If you change the number of songs or its order, you must delete it, or the song count will be wrong.
