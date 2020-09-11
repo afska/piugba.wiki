@@ -16,7 +16,7 @@ Field | Type | Description
 `DESCRIPTION` | *String* | Name of the chart. Used by the importer
 `DIFFICULTY` | One of `NORMAL`, `HARD`, `CRAZY`, `NUMERIC` | Named difficulty level
 `METER` | *Int* | Numeric difficulty level
-`PIUGBA_ORDER` | *Int* | `METER` override for sorting purposes
+`PIUGBA_ORDER` | *Int* | *(Optional)* `METER` override for sorting purposes
 `OFFSET` | *Number* | Audio offset (in seconds) from the chart notes. If positive, audio starts **after** the chart
 `BPMS` | *Dictionary* | Dictionary with all the BPM changes.<br><br>**Beat** => **BPM**
 `SPEEDS` | *Quad Dictionary* | Speed factors that affect display BPM.<br><br>**Beat** =><br>**Percent** (scroll factor) =><br>**Delay** (a value of 1 will make it linearly scale from the current scroll speed to the new one in 1 beat/second) =><br>**Unit** (0 = delay is in beats, 1 = delay is in seconds)
