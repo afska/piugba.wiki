@@ -74,5 +74,5 @@ Background images are automatically scaled to **240x160** and reduced to **254 c
 - Image -> **Scale Image**...
   * Scale to **240x160**
 - Color -> Map -> **Rearrange Colormap**...
-  * Move a dark color to index 0
+  * Move a **dark color** to **index 0**
 - Export as **BMP**
