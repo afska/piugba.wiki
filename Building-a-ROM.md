@@ -42,9 +42,20 @@ If you don't like how the importer [assigned](https://github.com/rodri042/piugba
 - Play the song in the arcade mode and choose 3 levels
 - Find those 3 charts in the SSC file and change their `#DIFFICULTY` SSC tag to `NORMAL`, `HARD`, or `CRAZY`
 
-# Correcting offsets
+# The ROM ID
 
-If a song doesn't feel right, it may be out of sync. You can calculate the offset in-game when running a development version.
+The import process generates a file in `src/data/content/songs/romid.u32`.
+Next time you run `make import`, it'll reuse that file and the generated ROM will be savefile-compatible.
+
+:warning: If you change the number of songs or its order, you must delete it, or the song count will be wrong.
+
+# Fixing problems
+
+## Correcting offsets
+
+If a song doesn't feel right, it may be out of sync. This can happen quite enough as the mp3 format ~~[is broken](https://superuser.com/questions/400790/how-to-convert-wav-to-mp3-without-adding-silence-at-the-beginning)~~ can't guarantee a consistent silence duration at the beginning. Songs are converted into GSM format with a different decoder, so even if a song works well on StepMania, it can be one or two frames out on piuGBA.
+
+To fix that, you can calculate a new offset in-game when running in **development mode**.
 - Use `B+START` and `B+SELECT` to apply -8 and +8 offsets (which will make arrows appear later and earlier, respectively)
   * The current offset will appear as a fixed combo value (a red number means negative)
 - When you finish the song, remember the final offset in the combo value
@@ -52,9 +63,8 @@ If a song doesn't feel right, it may be out of sync. You can calculate the offse
   * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset => `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
 
-# The ROM ID
+## Correcting backgrounds
 
-The import process generates a file in `src/data/content/songs/romid.u32`.
-Next time you run `make import`, it'll reuse that file and the generated ROM will be savefile-compatible.
+Background images are automatically scaled to 240x160 and reduced to 254 colors. If you want to do it manually, use a `.bmp` image instead of a `.png`, and the importer will bypass all resolution and color conversions and go straight to the encoding part.
 
-:warning: If you change the number of songs or its order, you must delete it, or the song count will be wrong.
+Always tests the songs with the `FULL_DARK` background mode. Sometimes, it can render black dots 
