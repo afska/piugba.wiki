@@ -67,4 +67,10 @@ To fix that, you can calculate a new offset in-game when running in **developmen
 
 Background images are automatically scaled to **240x160** and reduced to **254 colors**. If you want to do it manually, use a **.bmp image** instead of a .png, and the importer will bypass all resolution and color conversions and go straight to the encoding part.
 
-:warning: Always test the songs with the **FULL_DARK** background mode
+Always test the songs with the **FULL_DARK** background mode. Since the GBA can only blend non-transparent colors (that means, index > 0), you'll want to have a dark (or unused) color on index 0:
+- Open the image in **GIMP**
+- Image -> Mode -> **Indexed**...
+  * Generate optimum palette of **254 colors**
+- Color -> Map -> **Rearrange Colormap**...
+  * Move a dark color to index 0
+- Export as **BMP**
