@@ -60,11 +60,11 @@ To fix that, you can calculate a new offset in-game when running in **developmen
   * The current offset will appear as a fixed combo value (a red number means negative)
 - When you finish the song, remember the final offset in the combo value
 - Go to the song's file, look for the `#OFFSET` SSC tag, and add the offset you calculated (divided by 1000, so it's in seconds) to the current value. It will appear multiple times, one per chart. Only modify the chart you played
-  * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset => `#OFFSET:-0.177500`
+  * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
 
 ## Correcting backgrounds
 
-Background images are automatically scaled to 240x160 and reduced to 254 colors. If you want to do it manually, use a `.bmp` image instead of a `.png`, and the importer will bypass all resolution and color conversions and go straight to the encoding part.
+Background images are automatically scaled to 240x160 and reduced to 254 colors. If you want to do it manually, use a **.bmp image** instead of a .png, and the importer will bypass all resolution and color conversions and go straight to the encoding part.
 
-Always tests the songs with the `FULL_DARK` background mode. Sometimes, it can render black dots 
+:warning: Always test the songs with the `FULL_DARK` background mode
