@@ -28,7 +28,7 @@ The import script generates a list with all the songs and their assigned levels,
 
 If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/rodri042/piugba/wiki/SSC-format#example).
 
-The message will be shown before the song and all the mods will be applied in the **CAMPAIGN** mode.
+The message will be shown before the song and all the mods will be applied **only in CAMPAIGN mode**.
 
 # Reordering songs
 
