@@ -47,7 +47,7 @@ If you don't like how the importer [assigned](https://github.com/rodri042/piugba
 The import process generates a file in `src/data/content/songs/romid.u32`.
 Next time you run `make import`, it'll reuse that file and the generated ROM will be savefile-compatible.
 
-:warning: If you change the number of songs or its order, you must delete it, or the song count will be wrong.
+:warning: If you change the number of songs or its order, you must **delete it**, or the song count will be wrong.
 
 # Fixing problems
 
@@ -65,6 +65,6 @@ To fix that, you can calculate a new offset in-game when running in **developmen
 
 ## Correcting backgrounds
 
-Background images are automatically scaled to 240x160 and reduced to 254 colors. If you want to do it manually, use a **.bmp image** instead of a .png, and the importer will bypass all resolution and color conversions and go straight to the encoding part.
+Background images are automatically scaled to **240x160** and reduced to **254 colors**. If you want to do it manually, use a **.bmp image** instead of a .png, and the importer will bypass all resolution and color conversions and go straight to the encoding part.
 
 :warning: Always test the songs with the **FULL_DARK** background mode
