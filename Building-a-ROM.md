@@ -48,7 +48,7 @@ If you don't want the importer to order the songs by level, you can use `make im
 
 # Reassigning levels
 
-If you don't like how the importer assigned difficulty levels to a particular song, you can set it manually:
+If you don't like how the importer [assigned](https://github.com/rodri042/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set it manually:
 - Play the song in the arcade mode and choose 3 levels
 - Find those 3 charts in the SSC file and change their `#DIFFICULTY` SSC tag to `NORMAL`, `HARD`, or `CRAZY`
 
