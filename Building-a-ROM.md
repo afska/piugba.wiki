@@ -53,7 +53,7 @@ Next time you run `make import`, it'll reuse that file and the generated ROM wil
 
 ## Correcting offsets
 
-If a song doesn't feel right, it may be out of sync. This can happen quite enough as the mp3 format ~~[is broken](https://superuser.com/questions/400790/how-to-convert-wav-to-mp3-without-adding-silence-at-the-beginning)~~ can't guarantee a consistent silence duration at the beginning. Songs are converted into GSM format with a different decoder, so even if a song works well on StepMania, it can be one or two frames out on piuGBA.
+If a song doesn't feel right, it may be out of sync. This can happen quite enough as the MP3 format ~~[is broken](https://superuser.com/questions/400790/how-to-convert-wav-to-mp3-without-adding-silence-at-the-beginning)~~ can't guarantee a consistent silence duration at the beginning. Songs are converted into GSM format with a different decoder, so even if a song works well on StepMania, it can be one or two frames out on piuGBA.
 
 To fix that, you can calculate a new offset in-game when running in **development mode**.
 - Use `B+START` and `B+SELECT` to apply -8 and +8 offsets (which will make arrows appear later and earlier, respectively)
