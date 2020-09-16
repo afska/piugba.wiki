@@ -51,7 +51,7 @@ Next time you run `make import`, it'll reuse that file and the generated ROM wil
 
 # Correcting offsets
 
-If a song doesn't feel right, it may be out of sync.
+If a song doesn't feel right or you're getting too many *greats*/*goods* instead of *perfects*, it may be out of sync.
 
 To fix that, you can calculate a new offset in-game when running in **development mode**.
 - Use `B+START` and `B+SELECT` to apply -8ms and +8ms offsets (which will make arrows appear later and earlier, respectively)
