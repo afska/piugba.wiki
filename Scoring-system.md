@@ -26,7 +26,7 @@ With the **Extra Judgement** mod, the times are:
 - **BAD**s and **MISS**es break combo.
 - Hold notes create only **PERFECT**s or **MISS**es, one per tick.
   * The amount of ticks depends on the song part, specifically in the `TICKCOUNTS` segment.
-  * There's always one tick at the arrow's head and one tick at the arrow's tail.
+  * There's always one tick at the arrow's head.
 
 # Lifebar
 
