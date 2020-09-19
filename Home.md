@@ -1,7 +1,5 @@
 # About piuGBA
 
-![demo1](https://i.imgur.com/wUaksOH.gif)
-
 - [[Building a ROM]]
 - [[SSC format]]
 - [[PIUS format]]
