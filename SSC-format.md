@@ -64,7 +64,6 @@ JUMP=ON,,,
 REDUCE=RANDOM,,,
 NEGATIVECOLORS=ON,,,
 RANDOMSPEED=ON,,,
-EXTRAJUDGEMENT=ON,,,
 MESSAGE=
 This is a message to be
 read before the song.
