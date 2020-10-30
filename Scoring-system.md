@@ -10,14 +10,6 @@ Provided that a frame is `16.73322954 ms` long, these are the timing windows the
 
 The windows are the same if the player presses a note before or after its time.
 
-With the **Extra Judgement** mod, the times are:
-
-- [0, 2] frames: **PERFECT**
-- [2, 3] frames: **GREAT**
-- [3, 4] frames: **GOOD**
-- [4, 5] frames: **BAD**
-- \> 5 frames: **MISS**
-
 # Combo
 
 - Each note adds 1 to the current combo.
