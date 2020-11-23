@@ -49,7 +49,8 @@ typedef struct {
 
 typedef struct {
   DifficultyLevel difficulty;  // u8
-  u8 level;
+  u8 level;                    // (0~99)
+  bool isDouble;
 
   u32 eventChunkSize;
   u32 eventCount;
@@ -64,10 +65,16 @@ typedef struct {
         [bits 3-7] data (5-bit array with the arrows)
       }
   */
+  u8 data2;  // another 5-bit arrow array (only present in double charts)
+
   u32 param;
   u32 param2;
   u32 param3;
   // (params are not present in note-related events)
+
+  // custom fields:
+  u32 index = 0;
+  bool handled[GAME_MAX_PLAYERS];
 } Event;
 ```
 
