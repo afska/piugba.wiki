@@ -35,15 +35,6 @@ Next time you run `make import`, it'll reuse that file and the generated ROM wil
 
 :warning: If you change the number of songs or its order, you must **delete it**, or the song count will be wrong.
 
-# Arcade builds
-
-If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
-
-```
-make import ARCADE=true
-make restart ENV=production ARCADE=true
-```
-
 # Correcting offsets
 
 If a song doesn't feel right or you're getting too many *greats*/*goods* instead of *perfects*, it may be out of sync.
@@ -56,7 +47,16 @@ To fix that, you can calculate a new offset in-game when running in **developmen
   * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
 
-# Full builds (Campaign + Arcade)
+# Arcade builds
+
+If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
+
+```
+make import ARCADE=true
+make restart ENV=production ARCADE=true
+```
+
+# Campaign builds
 
 ## Adding bosses
 
