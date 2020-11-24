@@ -49,6 +49,15 @@ To fix that, you can calculate a new offset in-game when running in **developmen
   * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
 
+## Arcade builds
+
+If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
+
+```
+make import ARCADE=true
+make restart ENV=production ARCADE=true
+```
+
 ## Campaign builds
 
 ### Adding bosses
@@ -70,12 +79,3 @@ If you don't like how the importer [assigned](https://github.com/rodri042/piugba
 To reorder a song at a difficulty level, the easiest way is to use a `#PIUGBA_ORDER` SSC tag to override the song's `#METER` (level). This will keep the song's level untouched and use the new order tag when sorting.
 
 If you don't want the importer to order the songs by level, run `make import SORT=dir` and it'll use the alphabetical order of directories. Keep in mind that doing this will create the same setlist for the three difficulty levels.
-
-## Arcade builds
-
-If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
-
-```
-make import ARCADE=true
-make restart ENV=production ARCADE=true
-```
