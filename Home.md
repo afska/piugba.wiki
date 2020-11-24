@@ -6,6 +6,7 @@
 - [[Autoimporting songs]]
 - [[Song order]]
 - [[Limitations]]
+- [[Changelog]]
 
 # About PIU
 - [[Scoring system]]
