@@ -58,7 +58,7 @@ make import ARCADE=true
 make restart ENV=production ARCADE=true
 ```
 
-## Campaign builds
+## Full builds (Campaign + Arcade)
 
 ### Adding bosses
 
