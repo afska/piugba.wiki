@@ -1,9 +1,9 @@
-# Installation
+# (1) Install
 
 - Install the required dependencies listed in [README.md](https://github.com/rodri042/piugba#install). Though the instructions are made for *Windows*, all the tools are available for *Linux* distributions.
 - Check if everything is working correctly running `./scripts/toolchain/check.sh`
 
-# Song library
+# (2) Import songs
 
 - Create in `src/data/content/songs` one folder per song, including:
   - one `.mp3` file with the **song**
@@ -12,35 +12,23 @@
 - *Optionally, add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters).*
 - Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
 
-# Compilation
+# (3) Compile
 
-The game requires two things in order to compile:
-- A folder with **compiled sprites**, located in `src/data/content/_compiled_sprites`
-  * Use `make assets` to create it
-- A **GBFS file** with all the songs and images, located in `src/data/content/files.gbfs`
-  * Use `make import` to create it
+## Easy way (package existing build)
 
-To create and run the ROM file, execute `make restart ENV=production` or `make restart` for development.
+- Download a clean build from *Releases*, pick one variant, and copy that file to the project's root directory as `piugba.gba`
+- Run `make package`. The output will be `piugba.out.gba`
 
-# Adding bosses
+## Hard way (build from source)
 
-The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/rodri042/piugba/wiki/Song-order#complexity-index-%CE%A9).
+- Compile game assets:
+  * `make assets`
+    * This will generate a folder with *compiled sprites*, located in `src/data/content/_compiled_sprites`
+- Compile/package the game:
+  * `make restart ENV=production` *(or `make restart` for development)*
+- Fix possible compilation/linker errors.
 
-If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/rodri042/piugba/wiki/SSC-format#example).
-
-The message will be shown before the song and all the mods will be applied **only in CAMPAIGN mode**.
-
-# Reassigning levels
-
-If you don't like how the importer [assigned](https://github.com/rodri042/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set it manually:
-- Play the song in the arcade mode and choose 3 levels
-- Find those 3 charts in the SSC file and change their `#DIFFICULTY` SSC tag to `NORMAL`, `HARD`, or `CRAZY`
-
-# Reordering songs
-
-To reorder a song at a difficulty level, the easiest way is to use a `#PIUGBA_ORDER` SSC tag to override the song's `#METER` (level). This will keep the song's level untouched and use the new order tag when sorting.
-
-If you don't want the importer to order the songs by level, run `make import SORT=dir` and it'll use the alphabetical order of directories. Keep in mind that doing this will create the same setlist for the three difficulty levels.
+# Customizations
 
 # The ROM ID
 
@@ -60,3 +48,34 @@ To fix that, you can calculate a new offset in-game when running in **developmen
 - Go to the song's file, look for the `#OFFSET` SSC tag, and add the offset you calculated (divided by 1000, so it's in seconds) to the current value. It will appear multiple times, one per chart. Only modify the chart you played
   * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
+
+## Campaign builds
+
+### Adding bosses
+
+The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/rodri042/piugba/wiki/Song-order#complexity-index-%CE%A9).
+
+If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/rodri042/piugba/wiki/SSC-format#example).
+
+The message will be shown before the song and all the mods will be applied **only in CAMPAIGN mode**.
+
+### Reassigning levels
+
+If you don't like how the importer [assigned](https://github.com/rodri042/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set it manually:
+- Play the song in the arcade mode and choose 3 levels
+- Find those 3 charts in the SSC file and change their `#DIFFICULTY` SSC tag to `NORMAL`, `HARD`, or `CRAZY`
+
+### Reordering songs
+
+To reorder a song at a difficulty level, the easiest way is to use a `#PIUGBA_ORDER` SSC tag to override the song's `#METER` (level). This will keep the song's level untouched and use the new order tag when sorting.
+
+If you don't want the importer to order the songs by level, run `make import SORT=dir` and it'll use the alphabetical order of directories. Keep in mind that doing this will create the same setlist for the three difficulty levels.
+
+## Arcade builds
+
+If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
+
+```
+make import ARCADE=true
+make restart ENV=production ARCADE=true
+```
