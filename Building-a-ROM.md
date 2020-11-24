@@ -28,8 +28,6 @@
   * `make restart ENV=production` *(or `make restart` for development)*
 - Fix possible compilation/linker errors.
 
-# Customizations
-
 # The ROM ID
 
 The import process generates a file in `src/data/content/songs/romid.u32`.
@@ -49,7 +47,7 @@ To fix that, you can calculate a new offset in-game when running in **developmen
   * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
 
-## Arcade builds
+# Arcade builds
 
 If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
 
@@ -58,9 +56,9 @@ make import ARCADE=true
 make restart ENV=production ARCADE=true
 ```
 
-## Full builds (Campaign + Arcade)
+# Full builds (Campaign + Arcade)
 
-### Adding bosses
+## Adding bosses
 
 The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/rodri042/piugba/wiki/Song-order#complexity-index-%CE%A9).
 
@@ -68,13 +66,13 @@ If you want, you can make the last song of each level a "boss fight", by using t
 
 The message will be shown before the song and all the mods will be applied **only in CAMPAIGN mode**.
 
-### Reassigning levels
+## Reassigning levels
 
 If you don't like how the importer [assigned](https://github.com/rodri042/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set it manually:
 - Play the song in the arcade mode and choose 3 levels
 - Find those 3 charts in the SSC file and change their `#DIFFICULTY` SSC tag to `NORMAL`, `HARD`, or `CRAZY`
 
-### Reordering songs
+## Reordering songs
 
 To reorder a song at a difficulty level, the easiest way is to use a `#PIUGBA_ORDER` SSC tag to override the song's `#METER` (level). This will keep the song's level untouched and use the new order tag when sorting.
 
