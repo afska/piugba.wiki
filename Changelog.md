@@ -20,7 +20,7 @@
   
 **Impossible mode changes:**
   * Added rate+1
-  * Added decolorize=red
+  * Added decolorize=gray
   * Disabled REDUCE mod
 
 **Misc. changes:**
