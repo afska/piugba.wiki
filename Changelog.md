@@ -35,6 +35,7 @@
 
 **Build process updates:**
   * Arcade-only builds
+  * Added offsets file support to automatically patch songs
   * Now prebuilt ROMs are provided in the Releases section, for an easier import process
   
 **Removed mods:**
