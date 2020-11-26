@@ -45,7 +45,7 @@ To fix that, you can calculate a new offset in-game when running in **developmen
   * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
 
-## Automatic offsets
+## Automatic apply
 
 You can automatize the previous process creating a `offsets.pofs` file in the songs' directory:
 
