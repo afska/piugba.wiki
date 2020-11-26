@@ -59,13 +59,13 @@ really broken song[s23]=0
 song title 3[s08]=-16
 ```
 
-The importer will read this file and apply corrections to the final ROM. It'll also copy the corrected offset to similar charts that share the same original offset. For example: if a song has two charts (s12 and s18) with offset=-2.21, but when you play you realize that it's wrong by 100 milliseconds, you can set the correction for the first one:
+The importer will read this file and apply corrections to the final ROM. It'll also copy the corrected offset to similar charts that share the same original offset. For example: if a song has three charts (s12, s18, and d23) with offset=-2.21, but when you play you realize that it's wrong by 100 milliseconds, you can set the correction for the first one:
 
 ```
 song[s12]=-100
 ```
 
-...and since s18 has the same *original offset*, it'll receive the same -100ms correction (unless you specify a custom one for s18 in the offsets file).
+...and since s18 and d23 have the same *original offset*, they'll receive the same -100ms correction, unless you specify a custom one for s18 in the offsets file. Double charts corrections can't be set directly with this method.
 
 # Arcade builds
 
