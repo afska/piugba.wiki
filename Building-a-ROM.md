@@ -45,6 +45,28 @@ To fix that, you can calculate a new offset in-game when running in **developmen
   * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
 - Save and run `make reimport` to import the song library again without recompiling
 
+## Automatic offsets
+
+You can automatize the previous process creating a `offsets.pofs` file in the songs' directory:
+
+```
+SoNg TiTlE 1[s13]=-40
+song title 2[s06]=-16
+really broken song[s19]=-48
+really broken song[s21]=80
+really broken song[s22]=-32
+really broken song[s23]=0
+song title 3[s08]=-16
+```
+
+The importer will read this file and apply corrections to the final ROM. It'll also copy the corrected offset to similar charts that share the same original offset. For example: if a song has two charts (s12 and s18) with offset=-2.21, but when you play you realize that it's wrong by 100 milliseconds, you can set the correction for the first one:
+
+```
+song[s12]=-100
+```
+
+...and since s18 has the same *original offset*, it'll receive the same -100ms correction (unless you specify a custom one for s18 in the offsets file).
+
 # Arcade builds
 
 If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
