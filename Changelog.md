@@ -24,7 +24,7 @@
   * Disabled REDUCE mod
 
 **Engine improvements:**
-  * Added fake taps (`F` events) SSC support
+  * Added fake taps (`F` events) support
   * Faster chart reading routines
   * Big SSC simfile support. PIUS files are now parsed partially so the game doesn't crash on songs with a lot of charts
   * If a song lags, now it just slows down the game without any weird audio glitches
