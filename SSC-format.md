@@ -26,7 +26,7 @@ Field | Type | Description
 `SCROLLS` | *Dictionary* | Sets the scrolling ON or OFF, without affecting all the next events. Used to fake stops (also called "async stops").<br><br>**Beat** => **Enabled** (0 = no, 1 = yes)
 `WARPS` | *Dictionary* | Teleports to another part of the chart.<br><br>**Beat** => **Jump** (in beats)
 `FAKES` | *Dictionary* | Notes during this segment won't be counted for or against players.<br><br>**Beat** => **Length** (in beats)
-`Notes` | *Event array* | The actual notes.
+`Notes` | *Event array* | The actual notes of the song.
 
 ## Fast BPM Warps
 
