@@ -23,15 +23,18 @@
   * Added decolorize=gray
   * Disabled REDUCE mod
 
-**Misc. changes:**
-  * New default background type: FULL DARK
-  * Controls scene now shows alternative layouts. L is promoted as the upper-left arrow
-  * Added back button to Calibration scene
-  
+**Chart reader updates:**
+  * Added fake taps (`F` events) support
+ 
 **Performance improvements:**
   * Faster chart reading routines
   * Big SSC simfile support. PIUS files are now parsed partially so the game doesn't crash on songs with a lot of charts
   * If a song lags, now it just slows down the game without any weird audio glitches
+
+**Misc. changes:**
+  * New default background type: FULL DARK
+  * Controls scene now shows alternative layouts. L is promoted as the upper-left arrow
+  * Added back button to Calibration scene
 
 **Build process updates:**
   * Arcade-only builds
