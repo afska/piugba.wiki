@@ -26,6 +26,7 @@ Field | Type | Description
 `SCROLLS` | *Dictionary* | Sets the scrolling ON or OFF, without affecting all the next events. Used to fake stops (also called "async stops").<br><br>**Beat** => **Enabled** (0 = no, 1 = yes)
 `WARPS` | *Dictionary* | Teleports to another part of the chart.<br><br>**Beat** => **Jump** (in beats)
 `FAKES` | *Dictionary* | Notes during this segment won't be counted for or against players.<br><br>**Beat** => **Length** (in beats)
+`Notes` | *Event array* | The actual notes.
 
 ## Fast BPM Warps
 
@@ -44,6 +45,18 @@ Like `Dictionary`, but separated by `,,,`
 ## Quad Dictionary
 
 `KEY=VALUE=PARAM1=PARAM2` separated by `,`
+
+## Event array
+
+Note data is defined in terms of "measures" where a measure is several lines of text, terminated by a comma. The final measure in a chart is terminated by a semicolon instead. Each line consists of a set of characters representing each playable column in the chart type.
+
+Valid note types are 4th, 8th, 12th, 16th, 24th, 32nd, 48th, 64th, and 192nd. Each measure consists of a number of lines that corresponds to one of these numbers. The total number of beats covered by any given measure is 4, and each line represents a portion of that. If a measure has 64 lines, for example, each line represents 1/64th of those 4 beats, or 1/16th of a beat, with the first line representing beat 0 within the measure. The note type of a given line can be determined by taking said beat value, dividing by 4, and then simplifying the fraction as much as possible and looking at the denominator. If the denominator is 96, 192 is used as the note type instead.
+
+### Note types
+
+* `0` – No note
+* `1` – Normal note
+* `2` – Hold head
 
 # Example
 
