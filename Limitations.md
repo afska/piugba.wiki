@@ -9,7 +9,7 @@
 - **Unsupported SSC features:**
   * Negative timing segments (e.g. negative speed or bpm)
   * Progressive scrolls (`#SCROLLS` segments with a value != from 0 or 1)
-  * Weird event types like:
+  * Non-numeric event types like:
     * `F` ("inline" fake segment)
     * `M` ("mines")
     * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (wtf1)
