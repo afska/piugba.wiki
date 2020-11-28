@@ -58,6 +58,7 @@ Valid note types are 4th, 8th, 12th, 16th, 24th, 32nd, 48th, 64th, and 192nd. Ea
 * `1` – Normal note
 * `2` – Hold head
 * `3` – Hold tail
+* `F` - Fake tap
 
 # Example
 
