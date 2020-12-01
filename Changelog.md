@@ -1,7 +1,6 @@
 *All versions are savefile-compatible.*
 
 # v1.3.0
-:warning: In development :warning:
 
 **New features:**
 - Multiplayer modes via Link Cable
