@@ -10,7 +10,7 @@
   * Coop with double, 10-panel charts
 - Arcade mode's improvements:
   * Progress record (best grades now appear on each chart)
-  * Die report (with stage break is off, you can now see when you died)
+  * Die report (with stage break is off, you can now see when did you die)
   * Now the last available song you have in Campaign is also unlocked (useful if you got stuck and need to use Training Mod)
 - Training Mod
   * Change songs' playback speed
