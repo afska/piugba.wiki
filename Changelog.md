@@ -61,7 +61,7 @@
   
 # v1.1.0
 
-- Individual (by difficulty level) song sorting by complexity index:
+- Individual (by difficulty level) song sorting using a complexity index:
   * Now NORMAL, HARD and CRAZY have different song lists
 - Added SUDDEN_DEATH stage-break mod
 - Added new Pixelate variant: LIFE_MAX
