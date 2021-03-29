@@ -1,4 +1,4 @@
-*All versions are savefile-compatible.*
+*All versions are savefile-compatible. Don't mix versions when using a Link Cable.*
 
 # v1.3.0
 
