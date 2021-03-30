@@ -14,8 +14,8 @@
   * Weird event types like:
     * `L` ("lift")
       * _This will make the importer ignore the entire chart._
-    * `M` ("mines")
-      * _Mines are ignored and interpreted as `0`._
+    * `M` and `K` ("mines" and "auto keysound")
+      * _These are ignored and interpreted as `0`._
     * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (wtf1) -> `{note type|attribute|fake flag|reserved flag}`
       * _This is partially supported. If the fake flag is on, the note will be `F`, otherwise it'll be `{note type}`._
     * `xxYY000000` (wtf2)
