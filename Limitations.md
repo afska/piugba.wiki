@@ -12,8 +12,8 @@
   * Negative timing segments (e.g. negative speed or bpm)
   * Progressive scrolls (`#SCROLLS` segments with a value != from 0 or 1)
   * Weird event types like:
-    * `L` ("lift")
-      * _This will make the importer fail and ignore the entire chart._
+    * `L` and `4` ("lift" and "roll head")
+      * These will make the importer fail and ignore the entire chart._
     * `M` and `K` ("mines" and "auto keysound")
       * _These are ignored and interpreted as `0`._
     * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (wtf1) -> `{note type|attribute|fake flag|reserved flag}`
