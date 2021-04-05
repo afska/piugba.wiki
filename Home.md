@@ -5,7 +5,7 @@
 - [[PIUS format]]
 - [[Autoimporting songs]]
 - [[Song order]]
-- [[Integrations]]
+- [[Admin]]
 - [[Limitations]]
 - [[Changelog]]
 
