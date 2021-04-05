@@ -7,3 +7,18 @@ From the start screen, press all the arrows at the same time (except `CENTER`, w
 Then, you'll see something like this:
 
 ![admin menu](https://user-images.githubusercontent.com/1631752/113548819-958c5f80-95c6-11eb-941a-595c93a910a1.png)
+
+# Rumble
+
+When using a rumble-enabled flash cart, if enabled, it creates vibrations synchronized with the game's music.
+
+# I/O SD Blink
+
+It enables the player to connect some LEDs to the `SD` pin of the Link Cable port and synchronize them with the music.
+
+![GBA pinout](https://user-images.githubusercontent.com/1631752/113549324-940f6700-95c7-11eb-80e2-799c383e5434.png)
+
+For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins, and put them at the sides:
+
+![IO pins](https://user-images.githubusercontent.com/1631752/113549533-fd8f7580-95c7-11eb-89f0-2c928d6b53be.png)
+![GBA mod](https://user-images.githubusercontent.com/1631752/113549562-0718dd80-95c8-11eb-8e63-d89d460669cd.png)
