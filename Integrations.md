@@ -8,6 +8,10 @@ Then, you'll see something like this:
 
 ![admin menu](https://user-images.githubusercontent.com/1631752/113548819-958c5f80-95c6-11eb-941a-595c93a910a1.png)
 
+# Arcade charts
+
+When using **DOUBLE**, the **ARCADE** mode will offer 10-panel charts to play in single-player mode.
+
 # Rumble
 
 When using a rumble-enabled flash cart, if enabled, it creates vibrations synchronized with the game's music.
