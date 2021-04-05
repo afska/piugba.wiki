@@ -35,4 +35,4 @@ For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins
 
 # SRAM LED Blink
 
-If your flash cart turns a LED on when the game is saving (such as the Everdrive X5), you can make the ROM _save the game_ at the rhythm of the music to have a blinking light.
+If your flash cart turns a LED on when the game is saving (such as the _EverDrive GBA X5_), you can make the ROM _save the game_ at the rhythm of the music to have a blinking light.
