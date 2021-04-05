@@ -28,3 +28,7 @@ For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins
     <img src="https://user-images.githubusercontent.com/1631752/113549562-0718dd80-95c8-11eb-8e63-d89d460669cd.png" alt="GBA mod" />
   </div>
 </details>
+
+# SRAM LED Blink
+
+If your flash cart turns on a LED when the game is saving (such as the Everdrive X5), you can make the ROM _save the game_ at the rhythm of the music to have a blinking light.
