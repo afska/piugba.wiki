@@ -3,14 +3,33 @@
 # v1.4.0
 
 **New features:**
-- Hardware [[Integrations]]
-  * Rumble
-  * I/O SD Blink
-  * SRAM LED Blink
+- Hardware integrations
+  * [Rumble](https://github.com/rodri042/piugba/wiki/Admin#rumble)
+  * [I/O SD Blink](https://github.com/rodri042/piugba/wiki/Admin#io-sd-blink)
+  * [SRAM LED Blink](https://github.com/rodri042/piugba/wiki/Admin#sram-led-blink)
 - Arcade improvements:
-  * Added Double charts support inside Single player mode
-  * Added 'mark as deffective' option for broken charts
+  * Added [Double charts](https://github.com/rodri042/piugba/wiki/Admin#arcade-charts) support inside Single player mode
+  * Added [mark as deffective](https://github.com/rodri042/piugba/wiki/Admin#mark-a-song-as-defective-in-arcade-modes) option for broken charts
+  * Added Jump Mod variant: MICRO
 - Added save file reset options
+
+**Impossible mode changes:**
+  * Removed decolorize
+  * Added jump=micro
+
+**Engine improvements:**
+- Added fake notes support through the `{1|v|1|0}` SSC syntax
+
+**Graphical improvements:**
+- Improved screen transitions
+- Now the selection screen's background looks cleaner (less dithering below the lights)
+
+**Bugfixes:**
+- Fixed random crash due to invalid read after winning a song
+- Fixed random crash due to a memory leak during screen transitions
+- Fixed metronome. It was sometimes blinking on weak beats
+- Now the random is more random
+- Now "random steps" is more humanly usable, since it tries to avoid repeated notes
 
 # v1.3.0
 
