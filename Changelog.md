@@ -1,5 +1,11 @@
 *All versions are savefile-compatible. Don't mix versions when using a Link Cable.*
 
+# v1.4.0
+
+```
+// TODO: Write changelog
+```
+
 # v1.3.0
 
 **New features:**
