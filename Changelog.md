@@ -2,9 +2,15 @@
 
 # v1.4.0
 
-```
-// TODO: Write changelog
-```
+**New features:**
+- Hardware [[Integrations]]
+  * Rumble
+  * I/O SD Blink
+  * SRAM LED Blink
+- Arcade improvements:
+  * Added Double charts support inside Single player mode
+  * Added 'mark as deffective' option for broken charts
+- Added save file reset options
 
 # v1.3.0
 
