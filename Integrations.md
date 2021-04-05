@@ -23,8 +23,8 @@ For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins
 <details> 
   <summary>(View pictures)</summary>
   <div>
+    <img src="https://user-images.githubusercontent.com/1631752/113549788-6545c080-95c8-11eb-92c5-00adfdb43400.PNG" alt="Lights" />
     <img src="https://user-images.githubusercontent.com/1631752/113549533-fd8f7580-95c7-11eb-89f0-2c928d6b53be.png" alt="IO pins" />
     <img src="https://user-images.githubusercontent.com/1631752/113549562-0718dd80-95c8-11eb-8e63-d89d460669cd.png" alt="GBA mod" />
-    <img src="https://user-images.githubusercontent.com/1631752/113549788-6545c080-95c8-11eb-92c5-00adfdb43400.PNG" alt="Lights" />
   </div>
 </details>
