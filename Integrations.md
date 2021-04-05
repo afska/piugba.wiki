@@ -1,4 +1,4 @@
-# How to open the Admin Menu
+# Admin Menu
 
 From the start screen, press all the arrows at the same time (except `CENTER`, which isn't technically an arrow 😅):
 
@@ -8,15 +8,15 @@ Then, you'll see something like this:
 
 ![admin menu](https://user-images.githubusercontent.com/1631752/113548819-958c5f80-95c6-11eb-941a-595c93a910a1.png)
 
-# Arcade charts
+## Arcade charts
 
 When using **DOUBLE**, the **ARCADE** mode will offer 10-panel charts to play in single-player mode.
 
-# Rumble
+## Rumble
 
 When using a rumble-enabled flash cart, if enabled, it creates vibrations synchronized with the game's music.
 
-# I/O SD Blink
+## I/O SD Blink
 
 It enables the player to connect some LEDs to the `SD` pin of the Link Cable port and synchronize them with the music.
 
@@ -33,6 +33,12 @@ For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins
   </div>
 </details>
 
-# SRAM LED Blink
+## SRAM LED Blink
 
 If your flash cart turns a LED on when the game is saving (such as the _EverDrive GBA X5_), you can make the ROM _save the game_ at the rhythm of the music to have a blinking light.
+
+# Mark a song as defective in ARCADE modes
+
+If you are playing someone else's ROM and find a song/chart that doesn't work well, you can mark it as defective, so the next time you'll remember that you shouldn't play that chart.
+
+To do it, press **START** + **SELECT** right after you confirm the song (while the pixel animation is still playing). If you do it right, the game will return to the selection screen and show an X over the song's thumbnail.
