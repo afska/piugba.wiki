@@ -22,7 +22,7 @@
 
 **Graphical improvements:**
 - Improved screen transitions
-- Now the selection screen's background looks cleaner (less dithering below the lights)
+- Now the selection screen background looks cleaner (less dithering below the lights)
 
 **Bugfixes:**
 - Fixed random crash due to invalid read after winning a song
