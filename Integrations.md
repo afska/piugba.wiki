@@ -20,6 +20,9 @@ It enables the player to connect some LEDs to the `SD` pin of the Link Cable por
 
 For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins, and put them at the sides:
 
-![IO pins](https://user-images.githubusercontent.com/1631752/113549533-fd8f7580-95c7-11eb-89f0-2c928d6b53be.png)
-![GBA mod](https://user-images.githubusercontent.com/1631752/113549562-0718dd80-95c8-11eb-8e63-d89d460669cd.png)
-![lights](https://user-images.githubusercontent.com/1631752/113549788-6545c080-95c8-11eb-92c5-00adfdb43400.PNG)
+<details> 
+  <summary>(View pictures)</summary>
+  ![IO pins](https://user-images.githubusercontent.com/1631752/113549533-fd8f7580-95c7-11eb-89f0-2c928d6b53be.png)
+  ![GBA mod](https://user-images.githubusercontent.com/1631752/113549562-0718dd80-95c8-11eb-8e63-d89d460669cd.png)
+  ![lights](https://user-images.githubusercontent.com/1631752/113549788-6545c080-95c8-11eb-92c5-00adfdb43400.PNG)
+</details>
