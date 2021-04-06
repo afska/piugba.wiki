@@ -10,12 +10,12 @@
 - Arcade improvements:
   * Added [Double charts](https://github.com/rodri042/piugba/wiki/Admin#arcade-charts) support inside Single player mode
   * Added [mark as deffective](https://github.com/rodri042/piugba/wiki/Admin#mark-a-song-as-defective-in-arcade-modes) option for broken charts
-  * Added Jump Mod variant: MICRO
+  * Added Reduce Mod variant: MICRO
 - Added save file reset options
 
 **Impossible mode changes:**
   * Removed decolorize
-  * Added jump=micro
+  * Added reduce=micro
 
 **Engine improvements:**
 - Added fake notes support through the `{1|v|1|0}` SSC syntax
