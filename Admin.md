@@ -37,7 +37,7 @@ For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins
 
 If your flash cart turns a LED on when the game is saving (such as the _EverDrive GBA X5_), you can make the ROM _save the game_ at the rhythm of the music to have a blinking light.
 
-# Mark a song as defective in ARCADE modes
+## Mark a song as defective in ARCADE modes
 
 If you are playing someone else's ROM and find a song/chart that doesn't work well, you can mark it as defective, so the next time you'll remember that you shouldn't play that chart.
 
