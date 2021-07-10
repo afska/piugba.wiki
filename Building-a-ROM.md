@@ -13,7 +13,7 @@
 - *Optionally, add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters).*
 - Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
 
-⚠️ Keep in mind that to build full ROMs (with campaign mode), your songs need to have at least 3 charts for Normal, Hard and Crazy. Otherwise, you will get a `cannot_autoset_difficulty_ error. If you don't care about campaign mode, just run `make import ARCADE=true` and in the next step, use one of the arcade prebuilt ROMs. ⚠️
+⚠️ Keep in mind that to build full ROMs (with campaign mode), your songs need to have at least 3 charts for Normal, Hard and Crazy. Otherwise, you will get a `cannot_autoset_difficulty_error`. If you don't care about campaign mode, just run `make import ARCADE=true` and in the next step, use one of the arcade prebuilt ROMs. ⚠️
 
 # (3) Compile
 
