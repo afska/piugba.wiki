@@ -1,6 +1,6 @@
 # (1) Install
 
-- Install the required dependencies listed in [README.md](https://github.com/rodri042/piugba#install). Though the instructions are made for *Windows*, all the tools are available for *Linux* distributions.
+- Install the required dependencies listed in [README.md](https://github.com/rodri042/piugba#install). Though the instructions are made for *Windows*, all the tools are available for *Linux* distributions. VSCode is not necessary if you don't plan to change the code.
 - Check if everything is working correctly running `./scripts/toolchain/check.sh`
 - Run `ffmpeg -v`, it should say version `3.3.3`. If it doesn't, add the _ffmpeg_ executable included in `scripts/toolchain/programs` at the start of your `PATH` environment variable 
 
