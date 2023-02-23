@@ -6,6 +6,7 @@
 - [[Autoimporting songs]]
 - [[Song order]]
 - [[Admin]]
+- [[Multiplayer]]
 - [[Limitations]]
 - [[Changelog]]
 
