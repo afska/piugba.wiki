@@ -1,4 +1,4 @@
-*All versions are savefile-compatible. Don't mix versions when using a Link Cable.*
+*All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
 # v1.4.0
 
