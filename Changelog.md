@@ -1,5 +1,17 @@
 *All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
+# v1.5.0
+
+**New features:**
+- [Wireless Adapter support](https://github.com/rodri042/piugba/wiki/Multiplayer)
+- WIRELESS ADAPTER SUPPORT!!!
+
+**Bugfixes:**
+- Now multiplayer scores will always be in sync after a game (fixed Link connection's packet loss)
+- Fixed error where individual difficulty levels could get out of sync in multiplayer sessions
+- Fixed glitch when confirming a song selection while crossing a page
+- Fixed admin menu key combo handling
+
 # v1.4.0
 
 **New features:**
