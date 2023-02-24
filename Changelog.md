@@ -8,7 +8,7 @@
 
 **Bugfixes:**
 - Now multiplayer scores will always be in sync after a game (fixed Link Connection's packet loss)
-- Fixed error where individual difficulty levels could get out of sync in multiplayer sessions
+- Fixed errors where individual difficulty levels could get out of sync in multiplayer sessions
 - Fixed glitch when confirming a song selection while crossing a page
 - Fixed admin menu key combo handling
 
