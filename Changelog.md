@@ -1,5 +1,11 @@
 *All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
+# v1.5.1
+
+**Bugfixes:**
+- Fixed random crash in wireless multiplayer sessions due to audio DMA conflicts with serial IRQs
+- Fixed wireless multiplayer slowdowns by moving time-critical code to IWRAM
+
 # v1.5.0
 
 **New features:**
