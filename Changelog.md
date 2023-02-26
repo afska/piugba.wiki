@@ -1,5 +1,10 @@
 *All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
+# v1.5.2
+
+**Bugfixes:**
+- Fixed graphical glitch when the initial multiplier is set to 6x
+
 # v1.5.1
 
 **Bugfixes:**
