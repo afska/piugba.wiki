@@ -1,15 +1,12 @@
 *All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
-# v1.5.2
+# v1.5.*
 
 **Bugfixes:**
-- Fixed graphical glitch when the initial multiplier is set to 6x
-
-# v1.5.1
-
-**Bugfixes:**
-- Fixed random crash in wireless multiplayer sessions due to audio DMA conflicts with serial IRQs
-- Fixed wireless multiplayer slowdowns by moving time-critical code to IWRAM
+- _(v1.5.1)_ Fixed random crash in wireless multiplayer sessions due to audio DMA conflicts with serial IRQs
+- _(v1.5.1)_ Fixed wireless multiplayer slowdowns by moving time-critical code to IWRAM
+- _(v1.5.2)_ Fixed graphical glitch when the initial multiplier is set to 6x
+- _(v1.5.3)_ Fixed vsync method (changed in _v1.5.0_, which broke SRAM LED Blink)
 
 # v1.5.0
 
