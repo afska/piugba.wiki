@@ -12,7 +12,7 @@
 # v1.5.0
 
 **New features:**
-- [Wireless Adapter support](https://github.com/rodri042/piugba/wiki/Multiplayer)
+- [Wireless Adapter support](https://github.com/afska/piugba/wiki/Multiplayer)
 - WIRELESS ADAPTER SUPPORT!!!
 
 **Bugfixes:**
@@ -25,12 +25,12 @@
 
 **New features:**
 - Hardware integrations
-  * [Rumble](https://github.com/rodri042/piugba/wiki/Admin#rumble)
-  * [I/O SD Blink](https://github.com/rodri042/piugba/wiki/Admin#io-sd-blink)
-  * [SRAM LED Blink](https://github.com/rodri042/piugba/wiki/Admin#sram-led-blink)
+  * [Rumble](https://github.com/afska/piugba/wiki/Admin#rumble)
+  * [I/O SD Blink](https://github.com/afska/piugba/wiki/Admin#io-sd-blink)
+  * [SRAM LED Blink](https://github.com/afska/piugba/wiki/Admin#sram-led-blink)
 - Arcade improvements:
-  * Added [Double charts](https://github.com/rodri042/piugba/wiki/Admin#arcade-charts) support inside Single player mode
-  * Added [mark as deffective](https://github.com/rodri042/piugba/wiki/Admin#mark-a-song-as-defective-in-arcade-modes) option for broken charts
+  * Added [Double charts](https://github.com/afska/piugba/wiki/Admin#arcade-charts) support inside Single player mode
+  * Added [mark as deffective](https://github.com/afska/piugba/wiki/Admin#mark-a-song-as-defective-in-arcade-modes) option for broken charts
   * Added Reduce Mod variant: MICRO
 - Added save file reset options
 
