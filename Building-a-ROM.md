@@ -1,6 +1,6 @@
 # (1) Install
 
-- Install the required dependencies listed in [README.md](https://github.com/rodri042/piugba#install). Though the instructions are made for *Windows*, all the tools are available for *Linux* distributions. VSCode is not necessary if you don't plan to change the code.
+- Install the required dependencies listed in [README.md](https://github.com/afska/piugba#install). Though the instructions are made for *Windows*, all the tools are available for *Linux* distributions. VSCode is not necessary if you don't plan to change the code.
 - Check if everything is working correctly running `./scripts/toolchain/check.sh`
 - Run `ffmpeg -v`, it should say version `3.3.3`. If it doesn't, add the _ffmpeg_ executable included in `scripts/toolchain/programs` at the start of your `PATH` environment variable 
 
@@ -87,15 +87,15 @@ make restart ENV=production ARCADE=true
 
 ## Adding bosses
 
-The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/rodri042/piugba/wiki/Song-order#complexity-index-%CE%A9).
+The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/afska/piugba/wiki/Song-order#complexity-index-%CE%A9).
 
-If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/rodri042/piugba/wiki/SSC-format#example).
+If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/afska/piugba/wiki/SSC-format#example).
 
 The message will be shown before the song and all the mods will be applied **only in CAMPAIGN mode**.
 
 ## Reassigning levels
 
-If you don't like how the importer [assigned](https://github.com/rodri042/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set it manually:
+If you don't like how the importer [assigned](https://github.com/afska/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set it manually:
 - Play the song in the arcade mode and choose 3 levels
 - Find those 3 charts in the SSC file and change their `#DIFFICULTY` SSC tag to `NORMAL`, `HARD`, or `CRAZY`
 
