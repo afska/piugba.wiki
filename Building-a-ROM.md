@@ -54,7 +54,7 @@ To fix that, you can calculate a new offset in-game when running in **developmen
 
 ## Automatic apply
 
-You can automatize the previous process creating a `offsets.pofs` file in the songs' directory:
+You can automate the previous process creating a `offsets.pofs` file in the songs' directory:
 
 ```
 SoNg TiTlE 1[s13]=-40
