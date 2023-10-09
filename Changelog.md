@@ -1,5 +1,10 @@
 *All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
+# Unversioned
+
+- Added black outline to sprites
+- Added a SLOW background blink mode
+
 # v1.5.*
 
 **Bugfixes:**
