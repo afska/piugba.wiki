@@ -8,7 +8,7 @@
 
 **Bugfixes:**
 - Fixed arrow holders blinking one frame late
-
+- Decolorize mod now also mutates life bars
 
 # v1.5.*
 
