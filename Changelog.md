@@ -1,9 +1,14 @@
 *All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
-# Unversioned
+# Unreleased
 
+**Graphical improvements:**
 - Added black outline to sprites
 - Added a SLOW background blink mode
+
+**Bugfixes:**
+- Fixed arrow holders blinking one frame late
+
 
 # v1.5.*
 
