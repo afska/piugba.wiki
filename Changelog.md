@@ -6,10 +6,8 @@
 - Added black outline to sprites
 - Added bounce animation on note hit
 - Added a SLOW background blink mode
-
-**Bugfixes:**
-- Fixed arrow holders blinking one frame late
 - Decolorize mod now also mutates life bars
+- Fixed arrow holders blinking one frame late
 
 # v1.5.*
 
