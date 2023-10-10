@@ -1,6 +1,6 @@
 *All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
-# v1.6.0 (Unreleased)
+# v1.6.0
 
 **Graphical improvements:**
 - Added black outline to sprites
