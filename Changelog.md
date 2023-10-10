@@ -4,6 +4,7 @@
 
 **Graphical improvements:**
 - Added black outline to sprites
+- Added bounce animation on note hit
 - Added a SLOW background blink mode
 
 **Bugfixes:**
