@@ -1,6 +1,6 @@
 *All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
 
-# v1.6.0
+# v1.6.*
 
 **Graphical improvements:**
 - Added black outline to sprites
@@ -9,16 +9,10 @@
 - Decolorize mod now also mutates life bars
 - Fixed arrow holders blinking one frame late
 
-# v1.5.*
-
 **Bugfixes:**
-- _(v1.5.1)_ Fixed random crash in wireless multiplayer sessions due to audio DMA conflicts with serial IRQs
-- _(v1.5.1)_ Fixed wireless multiplayer slowdowns by moving time-critical code to IWRAM
-- _(v1.5.2)_ Fixed graphical glitch when the initial multiplier is set to 6x
-- _(v1.5.3)_ Fixed invalid memory read that affects SRAM LED Blink, but might cause other crashes
-- _(v1.5.3)_ Fixed vsync method (changed in _v1.5.0_) for better battery life
+- _(v1.6.1)_ Fixed small glitch where fake taps were displaying the wrong tile
 
-# v1.5.0
+# v1.5.*
 
 **New features:**
 - [Wireless Adapter support](https://github.com/afska/piugba/wiki/Multiplayer)
@@ -29,6 +23,13 @@
 - Fixed errors where individual difficulty levels could get out of sync in multiplayer sessions
 - Fixed glitch when confirming a song selection while crossing a page
 - Fixed admin menu key combo handling
+
+**Bugfixes:**
+- _(v1.5.1)_ Fixed random crash in wireless multiplayer sessions due to audio DMA conflicts with serial IRQs
+- _(v1.5.1)_ Fixed wireless multiplayer slowdowns by moving time-critical code to IWRAM
+- _(v1.5.2)_ Fixed graphical glitch when the initial multiplier is set to 6x
+- _(v1.5.3)_ Fixed invalid memory read that affects SRAM LED Blink, but might cause other crashes
+- _(v1.5.3)_ Fixed vsync method (changed in _v1.5.0_) for better battery life
 
 # v1.4.0
 
