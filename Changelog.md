@@ -6,10 +6,10 @@
 - Added black outline to sprites
 - Added bounce animation on note hit
 - Added a SLOW background blink mode
-- Decolorize mod now also mutates life bars
-- Fixed arrow holders blinking one frame late
 
 **Bugfixes:**
+- Decolorize mod now also mutates life bars
+- Fixed arrow holders blinking one frame late
 - _(v1.6.1)_ Fixed small glitch where fake taps were displaying the wrong tile
 
 # v1.5.*
