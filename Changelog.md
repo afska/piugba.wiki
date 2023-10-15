@@ -23,8 +23,6 @@
 - Fixed errors where individual difficulty levels could get out of sync in multiplayer sessions
 - Fixed glitch when confirming a song selection while crossing a page
 - Fixed admin menu key combo handling
-
-**Bugfixes:**
 - _(v1.5.1)_ Fixed random crash in wireless multiplayer sessions due to audio DMA conflicts with serial IRQs
 - _(v1.5.1)_ Fixed wireless multiplayer slowdowns by moving time-critical code to IWRAM
 - _(v1.5.2)_ Fixed graphical glitch when the initial multiplier is set to 6x
