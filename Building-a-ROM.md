@@ -15,7 +15,7 @@
 
 ### Campaign vs Arcade builds
 
-:warning: Keep in mind that to build full ROMs (with campaign mode), your songs need to have at least 3 charts for Normal, Hard and Crazy. Otherwise, you will get a **cannot_autoset_difficulty_error**. If you don't care about campaign mode, just run `make import ARCADE=true` and in the next step, use one of the arcade prebuilt ROMs.
+:warning: Keep in mind that to build full ROMs (with campaign mode), your songs need to have at least 3 charts for Normal, Hard and Crazy. Otherwise, you will get a **cannot_autoset_difficulty** error. If you don't care about campaign mode, just run `make import ARCADE=true` and in the next step, use one of the arcade prebuilt ROMs.
 
 ### The ROM ID
 
