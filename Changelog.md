@@ -41,7 +41,7 @@
   * [SRAM LED Blink](https://github.com/afska/piugba/wiki/Admin#sram-led-blink)
 - Arcade improvements:
   * Added [Double charts](https://github.com/afska/piugba/wiki/Admin#arcade-charts) support inside *Single player* mode
-  * Added a [mark as deffective](https://github.com/afska/piugba/wiki/Admin#mark-a-song-as-defective-in-arcade-modes) option for broken charts
+  * Added a [mark as defective](https://github.com/afska/piugba/wiki/Admin#mark-a-song-as-defective-in-arcade-modes) option for broken charts
   * Added *Reduce* mod variant: *MICRO*
 - Added save file reset options
 
