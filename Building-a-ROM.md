@@ -95,7 +95,7 @@ The message will be shown before the song and all the mods will be applied **onl
 
 ## Reassigning levels
 
-If you don't like how the importer [assigned](https://github.com/afska/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set it manually:
+If you don't like how the importer [assigned](https://github.com/afska/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set them manually:
 - Play the song in the Arcade mode and choose 3 levels
 - Find those 3 charts in the SSC file and change their `#DIFFICULTY` SSC tag to `NORMAL`, `HARD`, or `CRAZY`
 
