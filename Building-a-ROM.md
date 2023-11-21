@@ -1,7 +1,7 @@
 # (1) Install
 
 - Install the required dependencies listed in [README.md](https://github.com/afska/piugba#install). Though the instructions are made for *Windows*, all the tools are available for *Linux* distributions. VSCode is not necessary if you don't plan to change the code.
-- Check if everything is working correctly running `./scripts/toolchain/check.sh`
+- Check if everything is working correctly by running `./scripts/toolchain/check.sh`
 - Run `ffmpeg -v`, it should say version `3.3.3`. If it doesn't, add the _ffmpeg_ executable included in `scripts/toolchain/programs` at the start of your `PATH` environment variable 
 
 # (2) Import songs
@@ -15,7 +15,7 @@
 
 ### Campaign vs Arcade builds
 
-:warning: Keep in mind that to build full ROMs (with campaign mode), your songs need to have at least 3 charts for Normal, Hard and Crazy. Otherwise, you will get a **cannot_autoset_difficulty** error. If you don't care about campaign mode, just run `make import ARCADE=true` and in the next step, use one of the arcade prebuilt ROMs.
+:warning: Keep in mind that to build full ROMs (with Campaign mode), your songs need to have at least 3 charts for Normal, Hard and Crazy. Otherwise, you will get a **cannot_autoset_difficulty** error. If you don't care about Campaign mode, just run `make import ARCADE=true` and in the next step, use one of the Arcade prebuilt ROMs.
 
 ### The ROM ID
 
@@ -54,7 +54,7 @@ To fix that, you can calculate a new offset in-game when running in **developmen
 
 ## Automatic apply
 
-You can automate the previous process creating a `offsets.pofs` file in the songs' directory:
+You can automate the previous process by creating a `offsets.pofs` file in the songs' directory:
 
 ```
 SoNg TiTlE 1[s13]=-40
@@ -76,7 +76,7 @@ the song[s18]=-100
 
 # Arcade builds
 
-If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
+If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **Arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
 
 ```
 make import ARCADE=true
@@ -91,12 +91,12 @@ The import script generates a list with all the songs and their assigned levels,
 
 If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/afska/piugba/wiki/SSC-format#example).
 
-The message will be shown before the song and all the mods will be applied **only in CAMPAIGN mode**.
+The message will be shown before the song and all the mods will be applied **only in Campaign mode**.
 
 ## Reassigning levels
 
 If you don't like how the importer [assigned](https://github.com/afska/piugba/wiki/Autoimporting-songs#level-to-difficulty) difficulty levels to a particular song, you can set it manually:
-- Play the song in the arcade mode and choose 3 levels
+- Play the song in the Arcade mode and choose 3 levels
 - Find those 3 charts in the SSC file and change their `#DIFFICULTY` SSC tag to `NORMAL`, `HARD`, or `CRAZY`
 
 ## Reordering songs
