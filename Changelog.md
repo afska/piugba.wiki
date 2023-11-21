@@ -1,4 +1,5 @@
-*All versions from v1.3.0 onwards are savefile-compatible. Don't mix versions in multiplayer sessions.*
+- 💾 *All versions are savefile-compatible (newer versions can use save files from older versions, but not the other way around).*
+- 🔗  *Don't mix versions in multiplayer sessions.*
 
 # v1.6.*
 
