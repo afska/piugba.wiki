@@ -61,7 +61,7 @@ SoNg TiTlE 1[s13]=-40
 song title 2[s06]=-16
 really broken song[s19]=-48
 really broken song[s21]=80
-really broken song[s22]=-32
+really broken song[d22]=-32
 really broken song[s23]=0
 song title 3[s08]=-16
 ```
@@ -74,7 +74,7 @@ The importer will read this file and apply corrections to the final ROM. It'll a
 the song[s18]=-100
 ```
 
-...and since s12 and d23 have the same *original offset*, they'll also receive the same -100ms correction, unless you specify a custom one in the offsets file. Double chart corrections can't be set directly with this method.
+...and since s12 and d23 have the same *original offset*, they'll also receive the same -100ms correction, unless you specify a custom one in the offsets file.
 
 # Arcade builds
 
