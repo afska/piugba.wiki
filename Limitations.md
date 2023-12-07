@@ -12,7 +12,7 @@
   * Negative timing segments (e.g. negative speed or bpm)
     * _Negative bpm will make the importer fail, but negative speeds are just ignored._
   * Progressive scrolls (`#SCROLLS` segments with a value != from 0 or 1)
-    * _These are *emulated* as regular speed changes. It doesn't have the same effect, but it fixes some issues._
+    * _These are *emulated* as regular speed changes. It doesn't have the same effect, but it works better than ignoring them._
   * Weird event types like:
     * `L`/`4` (lift/roll head)
       * _These will make the importer fail and ignore the entire chart._
