@@ -87,13 +87,13 @@ make restart ENV=production ARCADE=true
 
 # Campaign builds
 
-## Adding bosses
+## Adding bosses manually
 
 The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/afska/piugba/wiki/Song-order#complexity-index-%CE%A9).
 
-If you want, you can make the last song of each level a "boss fight", by using the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/afska/piugba/wiki/SSC-format#example).
+By default, it makes the last song of each level a "boss fight", setting the BOSS channel and adding some mods. You can customize your ROM by disabling auto-bosses (`make import BOSS=false`) and adding the tags by yourself.
 
-The message will be shown before the song and all the mods will be applied **only in Campaign mode**.
+You need to use the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/afska/piugba/wiki/SSC-format#example). The message will be shown before the song and all the mods will be applied **only in Campaign mode**.
 
 ## Reassigning levels
 
