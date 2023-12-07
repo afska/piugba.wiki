@@ -96,7 +96,7 @@ Event | param | param2 | param3
 `SET_FAKE` | fake enabled (1 or 0) | - | -
 `SET_TEMPO` | bpm | scroll bpm change (\*1) | autovelocity factor (\*2)
 `SET_TICKCOUNT` | tick count | - | -
-`STOP` | stop length in ms | judgeable (1 or 0) | -
+`STOP` | stop length in ms | async (1 or 0) | -
 `WARP` | warp length in ms | - | -
 
 - (\*1) scroll bpm *(low 16 bits)* / how many frames it should take *(high 16 bits)*
