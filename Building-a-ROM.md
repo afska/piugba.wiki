@@ -105,4 +105,3 @@ If you don't like how the importer [assigned](https://github.com/afska/piugba/wi
 
 To reorder a song at a difficulty level, the easiest way is to use a `#PIUGBA_ORDER` SSC tag to override the song's `#METER` (level). This will keep the song's level untouched and use the new order tag when sorting.
 
-If you don't want the importer to order the songs by level, run `make import SORT=dir` and it'll use the alphabetical order of directories. Keep in mind that doing this will create the same setlist for the three difficulty levels.
