@@ -87,7 +87,7 @@ make restart ENV=production ARCADE=true
 
 # Campaign builds
 
-## Adding bosses manually
+## Adding bosses
 
 The import script generates a list with all the songs and their assigned levels, sorted by level and [complexity](https://github.com/afska/piugba/wiki/Song-order#complexity-index-%CE%A9).
 
