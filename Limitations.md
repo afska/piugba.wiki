@@ -14,9 +14,9 @@
   * Progressive scrolls (`#SCROLLS` segments with a value != from 0 or 1)
     * _These are *emulated* as regular speed changes. It doesn't have the same effect, but it fixes some issues._
   * Weird event types like:
-    * `L`/`4` (lift/rollHead)
+    * `L`/`4` (lift/roll head)
       * _These will make the importer fail and ignore the entire chart._
-    * `M`/`K`/`S`/`V`/`H` (mines/autoKeysound/sudden/vanish/hidden)
+    * `M`/`K`/`S`/`V`/`H` (mines/auto keysound/sudden/vanish/hidden)
       * _These are ignored and interpreted as `0`._
     * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (advanced syntax) -> `{note type|attribute|fake flag|reserved flag}`
       * _This is partially supported. If the fake flag is on, the note will be `F`, otherwise it'll be `{note type}`._
