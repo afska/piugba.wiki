@@ -1,4 +1,8 @@
-*All versions are savefile-compatible. Don't mix versions in multiplayer sessions.*
+### Compatibility
+
+- _All versions are savefile-compatible._
+- _Don't mix versions in multiplayer sessions._
+- _Don't mix_ `*.pius` files or `*.gbfs` libraries of different versions.
 
 # v1.6.*
 
