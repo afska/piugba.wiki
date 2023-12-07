@@ -10,13 +10,13 @@
   * 4.551 minutes *(2 audio chunks per frame, 15-bit value for audio sync)*
 - **Unsupported SSC features:**
   * Negative timing segments (e.g. negative speed or bpm)
+    * _Negative bpm will make the importer fail, but negative speeds are just ignored._
   * Progressive scrolls (`#SCROLLS` segments with a value != from 0 or 1)
+    * _These are *emulated* as regular speed changes. It doesn't have the same effect, but it fixes some issues._
   * Weird event types like:
-    * `L` and `4` ("lift" and "roll head")
+    * `L`/`4` (lift/rollHead)
       * _These will make the importer fail and ignore the entire chart._
-    * `M` and `K` ("mines" and "auto keysound")
+    * `M`/`K`/`S`/`V`/`H` (mines/autoKeysound/sudden/vanish/hidden)
       * _These are ignored and interpreted as `0`._
-    * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (wtf1) -> `{note type|attribute|fake flag|reserved flag}`
+    * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (advanced syntax) -> `{note type|attribute|fake flag|reserved flag}`
       * _This is partially supported. If the fake flag is on, the note will be `F`, otherwise it'll be `{note type}`._
-    * `xxYY000000` (wtf2)
-      * _This will make the importer fail and ignore the entire chart._
