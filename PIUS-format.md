@@ -5,6 +5,7 @@
 
 enum Channel { ORIGINAL, KPOP, WORLD };
 enum DifficultyLevel { NORMAL, HARD, CRAZY, NUMERIC };
+enum ChartType { SINGLE_CHART, DOUBLE_CHART, DOUBLE_COOP_CHART };
 enum EventType {
   SET_FAKE,
   NOTE,
@@ -30,9 +31,9 @@ typedef struct {
   u8 pixelate;     //   0x4C
   u8 jump;         //   0x4D
   u8 reduce;       //   0x4E
-  u8 decolorize;   //   0x4F
-  u8 randomSpeed;  //   0x50
-  u8 ___;          //   0x51 (unused)
+  u8 bounce;       //   0x4F
+  u8 colorFilter;  //   0x50
+  u8 speedHack;    //   0x51
   u8 hasMessage;   //   0x52
   char* message;   //   0x53 (optional - 107 bytes - including \0)
 
@@ -50,11 +51,20 @@ typedef struct {
 typedef struct {
   DifficultyLevel difficulty;  // u8
   u8 level;                    // (0~99)
-  bool isDouble;
+  char variant;    // '\0' or 'a', 'b', 'c', etc. for repeated levels
+  ChartType type;  // u8
 
   u32 eventChunkSize;
+
+  u32 rythmEventCount;
+  Event* rythmEvents;  // ("rythmEventCount" times)
+
   u32 eventCount;
   Event* events;  // ("eventCount" times)
+
+  // custom fields:
+  bool isDouble;  // type == ChartType::DOUBLE_CHART ||
+                  // type == ChartType::DOUBLE_COOP_CHART
 } Chart;
 
 typedef struct {
@@ -70,7 +80,7 @@ typedef struct {
   u32 param;
   u32 param2;
   u32 param3;
-  // (params are not present in note-related events)
+  // (params are not included in most note-related events)
 
   // custom fields:
   u32 index = 0;
@@ -82,8 +92,12 @@ typedef struct {
 
 Event | param | param2 | param3
 --- | --- | --- | ---
+`HOLD_START` | hold length in ms (or 0) | - | -
 `SET_FAKE` | fake enabled (1 or 0) | - | -
-`SET_TEMPO` | bpm | scroll bpm | how many frames it should take
+`SET_TEMPO` | bpm | scroll bpm change (\*1) | autovelocity factor (\*2)
 `SET_TICKCOUNT` | tick count | - | -
 `STOP` | stop length in ms | judgeable (1 or 0) | -
 `WARP` | warp length in ms | - | -
+
+- (\*1) scroll bpm *(low 16 bits)* / how many frames it should take *(high 16 bits)*
+- (\*2) autovelocity slowdown factor *(0xffffffff * a number between 0 and 1)*
