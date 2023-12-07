@@ -39,6 +39,6 @@ If your flash cart turns a LED on when the game is saving (such as the _EverDriv
 
 ## Mark a song as defective in ARCADE modes
 
-If you are playing someone else's ROM and find a song/chart that doesn't work well, you can mark it as defective, so the next time you'll remember that you shouldn't play that chart.
+If you find a song/chart that doesn't work well, you can mark it as defective, so the next time you'll remember that you shouldn't play that chart.
 
 To do it, hold **START** + **SELECT** right after you confirm the song (while the pixel animation is still playing). If you do it right, the game will return to the selection screen and show an X over the song's thumbnail.
