@@ -6,8 +6,11 @@
 - **Maximum songs per ROM:** 99
 - **Maximum ROM size:** 32MB
 - **Numeric difficulty range:** 0~99
-- **Maximum song duration (in multiplayer mode):**
-  * 4.551 minutes *(2 audio chunks per frame, 15-bit value for audio sync)*
+- **Maximum song duration:**
+  * Single player:
+    * 139.81 minutes *(31 bits for event timestamps)*
+  * Multiplayer:
+    * 4.55 minutes *(2 audio chunks per frame, 15-bit value for audio sync)*
 - **Unsupported SSC features:**
   * Negative timing segments (e.g. negative speed or bpm)
     * _Negative bpm will make the importer fail, but negative speeds are just ignored._
