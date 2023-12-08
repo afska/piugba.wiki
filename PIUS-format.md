@@ -39,13 +39,6 @@ typedef struct {
 
   u8 chartCount;  // 0x53 if no message, 0xBE otherwise (u8)
   Chart* charts;  // 0x54 if no message, 0xBF otherwise ("chartCount" times)
-
-  // custom fields:
-  u32 index;
-  std::string audioPath;
-  std::string backgroundTilesPath;
-  std::string backgroundPalettePath;
-  std::string backgroundMapPath;
 } Song;
 
 typedef struct {
@@ -61,10 +54,6 @@ typedef struct {
 
   u32 eventCount;
   Event* events;  // ("eventCount" times)
-
-  // custom fields:
-  bool isDouble;  // type == ChartType::DOUBLE_CHART ||
-                  // type == ChartType::DOUBLE_COOP_CHART
 } Chart;
 
 typedef struct {
@@ -81,10 +70,6 @@ typedef struct {
   u32 param2;
   u32 param3;
   // (params are not included in most note-related events)
-
-  // custom fields:
-  u32 index = 0;
-  bool handled[GAME_MAX_PLAYERS];
 } Event;
 ```
 
