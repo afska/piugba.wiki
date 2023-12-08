@@ -100,4 +100,4 @@ Event | param | param2 | param3
 `WARP` | warp length in ms | - | -
 
 - (\*1) scroll bpm *(low 16 bits)* / how many frames it should take *(high 16 bits)*
-- (\*2) autovelocity slowdown factor *(0xffffffff * a number between 0 and 1)*
+- (\*2) slowdown factor, only used in the AutoVelocity mod *(0xffffffff * a number between 0 and 1)*
