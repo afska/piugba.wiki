@@ -68,11 +68,11 @@ typedef struct {
 } Chart;
 
 typedef struct {
-  int timestamp;  // in ms
-  u8 data;
+  u32 timestampAndData;
   /*  {
-        [bits 0-2] type (see EventType)
-        [bits 3-7] data (5-bit array with the arrows)
+        [bits 0-23]  timestamp (signed int)
+        [bits 24-26] type (see EventType)
+        [bits 27-31] data (5-bit array with the arrows)
       }
   */
   u8 data2;  // another 5-bit arrow array (only present in double charts)
