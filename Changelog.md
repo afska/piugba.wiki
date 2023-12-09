@@ -72,8 +72,8 @@
 **New features:**
 - Multiplayer modes via Link Cable
   * VS battles
-	* Same chart (judge by score)
-	* Different charts (judge by %)
+	* Same chart (judgement by score)
+	* Different charts (judgement by %)
   * Coop with double, 10-panel charts
 - Arcade mode's improvements:
   * Progress record (best grades now appear on each chart)
