@@ -21,7 +21,7 @@
   - VS mode now makes the winner's life bar bounce during gameplay to enhance competitiveness
   - Now players don't have to set the difficulty level after each song; the game remembers
 - Impossible mode
-  - It now uses the *AutoMod*/*INSANE*, *+1 rate*, and *mirror steps* mods.
+  - It now uses the *AutoMod*/*INSANE*, *+1 rate*, and *mirror steps* mods
   
 **Engine fixes:**
 - This build fixes ~32768 corner cases related to chart reading, increasing overall compatibility (specially with gimmick charts)
