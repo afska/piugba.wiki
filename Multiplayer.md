@@ -17,4 +17,4 @@ Once the host selects a difficulty level, the guest can opt to play a different 
 
 In this mode, the players play together a Double chart and share the score.
 
-Playing this mode is the only practical way of wining the charts labeled with **;)**, as these are exclusive co-op charts.
+Playing this mode is the only practical way of winning the charts labeled with **;)**, as these are exclusive co-op charts.
