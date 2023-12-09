@@ -58,14 +58,14 @@
 
 **Graphical improvements:**
 - Improved screen transitions
-- Now the selection screen background looks cleaner (less dithering below the lights)
+- Cleaner selection screen background (less dithering below the lights)
 
 **Bugfixes:**
 - Fixed random crash due to invalid read after winning a song
 - Fixed random crash due to a memory leak during screen transitions
 - Fixed metronome. It was sometimes blinking on weak beats
+- *Random steps* is now more humanly usable, since it tries to avoid repeated notes
 - Now the random is more random
-- Now *Random steps* is more humanly usable, since it tries to avoid repeated notes
 
 # v1.3.0
 
@@ -78,7 +78,7 @@
 - Arcade mode improvements
   * Progress record (best grades now appear on each chart)
   * Death report (when 'Stage Break' is off, you can now see when you died)
-  * Now the last available song you have in Campaign is also unlocked (this is useful if you got stuck and need to use the *Training* mod)
+  * Now, the last available song you have in Campaign is also unlocked. This is useful if you got stuck and need to use the *Training* mod
 - *Training* mod
   * Change songs' playback speed
   * Fast-forward to the most difficult part
@@ -104,7 +104,7 @@
 **Build process updates:**
 - Arcade-only builds
 - Added offsets file support to automatically patch songs
-- Now pre-built ROMs are provided in the Releases section, for an easier import process
+- Pre-built ROMs are now provided in the Releases section, for an easier import process
   
 **Removed mods:**
 - Extra judgement
