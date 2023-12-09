@@ -112,7 +112,7 @@
 # v1.2.0
 
 - Added 6x multiplier
-- New mods: *LINEAR' *Jump* & *Reduce*. The *Impossible* mode now uses them
+- New mods: *LINEAR* *Jump* & *Reduce*. The *Impossible* mode now uses them
 - Improved library's automatic scrolling
 - Decreased max life bar mosaic in the *Pixelate* mod
 - Added ROM name support
