@@ -86,28 +86,28 @@
   * Alters screen colors
   
 **Impossible mode changes:**
-  * Added *Rate* = *+1*
-  * Added *Decolorize* = *GRAY*
-  * Disabled *Reduce* mod
+- Added *Rate* = *+1*
+- Added *Decolorize* = *GRAY*
+- Disabled *Reduce* mod
 
 **Engine improvements:**
-  * Added fake taps (`F` events) support
-  * Big SSC simfile support. *PIUS* files are now parsed partially, so the game doesn't crash on songs with a lot of charts
-  * Faster chart reading routines
-  * If a song lags, now it just slows down the game, without any weird audio glitches
+- Added fake taps (`F` events) support
+- Big SSC simfile support. *PIUS* files are now parsed partially, so the game doesn't crash on songs with a lot of charts
+- Faster chart reading routines
+- If a song lags, now it just slows down the game, without any weird audio glitches
 
 **Misc. changes:**
-  * New default background type: *FULL DARK*
-  * The Controls scene now shows alternative layouts. *L* is promoted as the upper-left arrow
-  * Added a 'back' button to the Calibration scene
+- New default background type: *FULL DARK*
+- The Controls scene now shows alternative layouts. *L* is promoted as the upper-left arrow
+- Added a 'back' button to the Calibration scene
 
 **Build process updates:**
-  * Arcade-only builds
-  * Added offsets file support to automatically patch songs
-  * Now pre-built ROMs are provided in the Releases section, for an easier import process
+- Arcade-only builds
+- Added offsets file support to automatically patch songs
+- Now pre-built ROMs are provided in the Releases section, for an easier import process
   
 **Removed mods:**
-  * Extra judgement
+- Extra judgement
 
 # v1.2.0
 
