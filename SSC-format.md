@@ -13,6 +13,8 @@ Field | Type | Description
 
 Field | Type | Description
 --- | --- | ---
+`NOTEDATA` | Empty | The `#NOTEDATA:;` indicates the start of a chart. It should be empty.
+`STEPSTYPE` | One of `pump-single`, `pump-double`, `pump-couple`, `pump-routine` | Indicates the type of chart. Single uses 5 arrows and the others 10 arrows. Couple/Routine are co-op charts.
 `DESCRIPTION` | *String* | Name of the chart. Used by the importer
 `DIFFICULTY` | One of `NORMAL`, `HARD`, `CRAZY`, `NUMERIC` | Named difficulty level
 `METER` | *Int* | Numeric difficulty level
@@ -93,7 +95,9 @@ The maximum is 25 cols,
 # Other chart properties can be here, e.g.: BPMS, STOPS, etc.
 # They serve as a default value when a chart doesn't include them
 
-//---------------pump-single - chart name ----------------
+//---------------pump-single - s8----------------
+#NOTEDATA:;
+#STEPSTYPE:pump-single;
 #DESCRIPTION:s8 Pro;
 #DIFFICULTY:NUMERIC;
 #METER:8;
@@ -139,7 +143,9 @@ The maximum is 25 cols,
 00000
 00300
 
-//---------------pump-single - another chart ----------------
+//---------------pump-single - s19----------------
+#NOTEDATA:;
+#STEPSTYPE:pump-single;
 #DESCRIPTION:s19;
 #DIFFICULTY:CRAZY;
 #METER:19;
