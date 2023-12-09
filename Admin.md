@@ -2,15 +2,16 @@
 
 To open the Admin Menu, press *START+SELECT+L+R* in the Start Screen:
 
-![main menu](https://user-images.githubusercontent.com/1631752/113548626-3fb7b780-95c6-11eb-9043-f2b734c816a9.png)
+![start](https://github.com/afska/piugba/assets/1631752/c55f7584-fca5-459d-8a82-e4f8e9fc3cec)
 
 Then, you'll see something like this:
 
-![admin menu](https://user-images.githubusercontent.com/1631752/113548819-958c5f80-95c6-11eb-941a-595c93a910a1.png)
+![admin](https://github.com/afska/piugba/assets/1631752/7552eff0-c514-4c68-a593-dcc687fb3bee)
 
-## Arcade charts
+## Navigation style
 
-When using **DOUBLE**, the **ARCADE** mode will offer 10-panel charts to play in single-player mode.
+- When using **GBA** style (the default value), you'll navigate through menus like in any other GBA game (D-pad to move, A to confirm).
+- If you switch to **PIU** style, you'll use a similar layout to the arcade cabinets (↙️↘️ to move, 🟨 to confirm).
 
 ## Rumble
 
