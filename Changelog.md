@@ -1,6 +1,6 @@
 ### Compatibility
 
-- _All versions are savefile-compatible._
+- _New versions are compatible with old savefiles._
 - _Don't mix versions in multiplayer sessions._
 - _Don't mix_ `*.pius` files or `*.gbfs` libraries of different versions.
 
