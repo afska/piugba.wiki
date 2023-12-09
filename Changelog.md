@@ -2,7 +2,7 @@
 
 - _New versions are compatible with old savefiles._
 - _Don't mix versions in multiplayer sessions._
-- _Don't mix_ `*.pius` files or `*.gbfs` libraries from different versions._
+- _Don't mix `*.pius` files or `*.gbfs` libraries from different versions._
 
 # v1.6.*
 
