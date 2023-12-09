@@ -13,7 +13,7 @@ Field | Type | Description
 
 Field | Type | Description
 --- | --- | ---
-`NOTEDATA` | Empty | The `#NOTEDATA:;` indicates the start of a chart. It should be empty.
+`NOTEDATA` | *Empty* | The `#NOTEDATA:;` indicates the start of a chart. It should be empty.
 `STEPSTYPE` | One of `pump-single`, `pump-double`, `pump-couple`, `pump-routine` | Indicates the type of chart. Single uses 5 arrows and the others 10 arrows. Couple/Routine are co-op charts.
 `DESCRIPTION` | *String* | Name of the chart. Used by the importer
 `DIFFICULTY` | One of `NORMAL`, `HARD`, `CRAZY`, `NUMERIC` | Named difficulty level
