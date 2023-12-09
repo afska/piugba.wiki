@@ -43,8 +43,8 @@
   * [Rumble](https://github.com/afska/piugba/wiki/Admin#rumble)
   * [I/O SD Blink](https://github.com/afska/piugba/wiki/Admin#io-sd-blink)
   * [SRAM LED Blink](https://github.com/afska/piugba/wiki/Admin#sram-led-blink)
-- Arcade improvements:
-  * Added [Double charts](https://github.com/afska/piugba/wiki/Admin#arcade-charts) support inside *Single player* mode
+- Arcade mode improvements
+  * Added [Double charts](https://github.com/afska/piugba/wiki/Admin) support inside *Single player* mode
   * Added a [mark as defective](https://github.com/afska/piugba/wiki/Admin#mark-a-song-as-defective-in-arcade-modes) option for broken charts
   * Added *Reduce* mod variant: *MICRO*
 - Added save file reset options
@@ -75,7 +75,7 @@
 	* Same chart (judgement by score)
 	* Different charts (judgement by %)
   * Coop with double, 10-panel charts
-- Arcade mode's improvements:
+- Arcade mode improvements
   * Progress record (best grades now appear on each chart)
   * Death report (when 'Stage Break' is off, you can now see when you died)
   * Now the last available song you have in Campaign is also unlocked (this is useful if you got stuck and need to use the *Training* mod)
