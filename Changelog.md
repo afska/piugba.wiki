@@ -1,8 +1,99 @@
-### Compatibility
+# v1.7.*
 
-- _New versions are compatible with old savefiles._
-- _Don't mix versions in multiplayer sessions._
-- _Don't mix `*.pius` files or `*.gbfs` libraries from different versions._
+*(this will be released Soon™)*
+
+**New features:**
+- Menu controls
+  - Menus can now be navigated using two key layouts: *GBA style* (new), and *PIU style*.
+  - *GBA style* feels more natural, as it's how most GBA games work (navigate with arrows and confirm with A).
+  - The default layout was changed to *GBA style*, but it can be changed using the [Admin menu](https://github.com/afska/piugba/wiki/Admin#navigation-style)
+- Single-player Arcade mode
+  - Double charts can now be selected directly using the level change buttons
+  - Added *AutoVelocity*, under the *Speed hacks* mod (replaces *Random speeds*). *AutoVelocity* ignores the multiplier and sets a regular scroll BPM for all songs
+  - Added *Color filter* mod (replaces *Decolorize*), with 16 different filters to alter game's background and sprites
+  - Added *Bounce* mod, which makes the arrows (and/or its receptors) bounce
+  - Added *AutoMod* mod, which randomly combines all mods every 1~4 beats
+  - Modified *LINEAR* and *MICRO* variants of *Jump*/*Reduce* mods to move the game area rhythmically
+  - Consecutive charts with the same numeric level now have a subindex to differentiate them
+  - Enabled mods are now highlighted to easily identify which ones are in use
+  - Added a warning to let users know when the current mods won't let them save their Dance Grades
+- Multiplayer Arcade mode
+  - VS mode now makes the winner's life bar bounce during gameplay to enhance competitiveness
+  - Now players don't have to set the difficulty level after each song; the game remembers
+- Impossible mode
+  - It now uses the *AutoMod*/*INSANE*, *+1 rate*, and *mirror steps* mods.
+  
+**Engine fixes:**
+- This build fixes ~32768 corner cases related to chart reading, increasing overall compatibility (specially with gimmick charts)
+- Added mid-note BPM changes support. This fixes a lot of out-of-sync charts
+- Important *ASYNC_STOP* events rewrite. This fixes multiple bugs where *ASYNC_STOP*s caused the chart to end up completely out of sync, with a broken metronome, or with infinite holds
+- BPM changes and arrow predictions are now executed even if the chart has stopped
+- The importer now ensures that every *HOLD_START* will have a subsequent *HOLD_END*. Now most of the start events have their duration pre-assigned, so no chart should show broken holds again
+- Events inside *WARP* sections are no longer ignored by the importer, as they are important for gimmick charts. Instead, these are ignored during the judgement phase, to avoid unfair MISSes
+- `#SCROLLS` segments are now emulated as regular speed changes. It doesn't have the same effect, but it works better than ignoring them
+- Using a lower `FAST_BPM_WARP` constant also fixed some songs
+- Fixed a corner case where a Scroll BPM change could be ignored until the player manually adjusts the multiplier
+- Removed frame skip in chart reading code, which fixes some glitches in gimmick charts
+- Precision of hold arrow judging was adjusted
+
+**Engine improvements:**
+- Added co-op chart support: `pump-couple` and `pump-routine`
+- SSC parsing is now more robust, ignoring comments and finding charts using `#NOTEDATA:;` tags
+- The importer can now automatically add BOSS levels when creating *Campaign* builds
+- Unsupported `S`, `V` and `H` events are now individually ignored instead of ignoring the whole chart
+- Unsupported negative `#SPEEDS` are now individually ignored instead of ignoring the whole chart
+
+**Optimizations:**
+- Optimized IWRAM code, making everything faster and preventing slowdowns in complex charts
+- Reduced memory access and CPU usage during gameplay
+- Significantly reduced latency in multiplayer sessions (both wired and wireless)
+- Significantly reduced CPU consumption in multiplayer sessions
+- Reduced base ROM size by removing dead *gba-sprite-engine* code
+- Reduced final ROM size by optimizing space in the `PIUS` format
+
+**Misc. changes:**
+- Pressing L and R in menus now lets the player change the option in any direction
+- Finishing the game now takes user to the updated Home screen
+- *SUDDEN_DEATH* was renamed to *DEATH*
+- The *FAST* Background blink mode was removed
+- The keys tutorial was moved from song 1 to song 0
+- Holding *START* before entering a multiplayer mode will now set the communication mode to Wireless Host
+- Wireless multiplayer will now use a slightly higher timeout value
+- Library autoscroll can now be used in multiplayer
+
+**Build process updates:**
+- Support for double chart offsets in `offset.pofs` files
+- Fixed some errors with the parsing of *chart* vs *global* properties
+- Fixed an error that caused `complexity` to be zero if the charts didn't have a `#LASTSECONDHINT`
+- Using a *Campaign* build with an *Arcade* library will now show a proper error when running the ROM (instead of crashing).
+- Reusing `romid.u32` while changing the song count will now throw a proper error instead of building an incorrect ROM file
+- Fixed `make package` silently failing when the output ROM file was in use
+- All errors thrown by the importer now have more details
+
+**Graphical improvements:**
+- Song screen
+  - Fake *HOLD_FILL* notes now look fake (dedicated sprite)
+- Home screen
+  - Increased demo chart complexity when some of the campaign modes are completed
+- Multiplayer/Connecting screen
+  - Added a 'transmitting' animated icon
+- Selection screen
+  - *DOUBLE* mode now has its own color palette, to easily identify what type of charts we're seeing
+  - Added 'transmitting' animated icons. On the host side, it will show two 'sending' icons over the lights. On the client side, a 'receiving' icon at the corner
+- Dance Grade screen
+  - Updated winner message in VS multiplayer mode for clarity
+
+**Bugfixes:**
+- Fixed a random DMA lockup on hardware
+- Fixed a glitch where changing the multiplier before the first *SET_TEMPO* event would cause the Scroll BPM to be set to 0, making initial arrows *appear* from nowhere
+- Fixed a glitch where correctly judged arrows would pass through receptors when using the *Reduce* mod
+- Fixed a glitch during transitions where the Selection screen could show garbage for one frame
+- Fixed a bug where *I/O SD blink* time was tied to the value of the -now deprecated- *Background blink* speed setting
+- Fixed a bug related to numeric level synchronization (again) in multiplayer sessions
+- Fixed a bug where *SRAM LED blink*/*ON HIT* was also blinking with other player's arrows
+- Fixed a bug where other player's *WARP*s were causing the local screen to blink using the pixel effect
+- Fixed a bug where multiplier changes were not synchronized correctly in multiplayer sessions
+- Fixed a bug where pixel blinks in level selection were not synchronized correctly during multiplayer sessions
 
 # v1.6.*
 
