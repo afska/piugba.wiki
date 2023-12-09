@@ -20,7 +20,7 @@
 ### The ROM ID
 
 The import process generates a file in `src/data/content/songs/romid.u32`.
-Next time you run `make import`, it'll reuse that file and the generated ROM will be savefile-compatible.
+Next time you run `make import`, it'll reuse that file and the generated ROM will be savefile-compatible (and multiplayer-compatible).
 
 ⚠️ If you change the number of songs or its order, you must delete it, or the song count will be wrong and you will get a **song\_count\_doesnt\_match\_rom_id** error.
 
