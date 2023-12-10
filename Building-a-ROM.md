@@ -65,7 +65,10 @@ really broken song[d22]=-32
 really broken song[s23]=0
 really broken song[d99]=delete
 song title 3[s08]=-16
+song title 3[m07]=-20
 ```
+
+(`s` means **single**, `d` means **double**, `m` means **multiplayer**)
 
 The importer will read this file and apply corrections to the final ROM. It'll also copy the corrected offsets to similar charts that share the same original offset. For example: if a song has three charts (s12, s18, and d23) with offset=-2.21, but when you play you realize that it's off by 100 milliseconds, you can set the correction for one of them:
 
