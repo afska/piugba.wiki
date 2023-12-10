@@ -66,7 +66,7 @@ really broken song[s23]=0
 song title 3[s08]=-16
 ```
 
-(always use **two digits**, e.g. `s08` instead of `s8`)
+The name is case-insensitive but has to match the one that appears in the importer's output. Always use **two digits**, e.g. `s08` instead of `s8`.
 
 The importer will read this file and apply corrections to the final ROM. It'll also copy the corrected offsets to similar charts that share the same original offset. For example: if a song has three charts (s12, s18, and d23) with offset=-2.21, but when you play you realize that it's off by 100 milliseconds, you can set the correction for one of them:
 
