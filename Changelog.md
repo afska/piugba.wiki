@@ -40,6 +40,7 @@
 - Fixed a corner case where a Scroll BPM change could be ignored until the player manually adjusts the multiplier
 - Removed frame skip in chart reading code, which fixes some glitches in gimmick charts
 - Precision of hold arrow judging was adjusted
+- The default time it takes to change the scroll BPM was adjusted
 
 **Engine improvements:**
 - Added co-op chart support: `pump-couple` and `pump-routine`
