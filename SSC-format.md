@@ -15,7 +15,7 @@ Field | Type | Description
 --- | --- | ---
 `NOTEDATA` | *Empty* | The `#NOTEDATA:;` indicates the start of a chart. It should be empty.
 `STEPSTYPE` | One of `pump-single`, `pump-double`, `pump-couple`, `pump-routine` | Indicates the type of chart. Single uses 5 arrows and the others 10 arrows. Couple/Routine are co-op charts.
-`DESCRIPTION` | *String* | Name of the chart. Used by the importer. If this contains the word `half`, **the chart will be ignored**!
+`DESCRIPTION` | *String* | Name of the chart, used by the importer. If this field contains the word `half`, **the chart will be ignored**!
 `DIFFICULTY` | One of `NORMAL`, `HARD`, `CRAZY`, `NUMERIC` | Named difficulty level
 `METER` | *Int* | Numeric difficulty level
 `PIUGBA_ORDER` | *Int* | *(Optional)* `METER` override for sorting purposes
