@@ -63,10 +63,9 @@ really broken song[s19]=-48
 really broken song[s21]=80
 really broken song[d22]=-32
 really broken song[s23]=0
+really broken song[d99]=delete
 song title 3[s08]=-16
 ```
-
-The name is case-insensitive but has to match the one that appears in the importer's output. Always use **two digits**, e.g. `s08` instead of `s8`.
 
 The importer will read this file and apply corrections to the final ROM. It'll also copy the corrected offsets to similar charts that share the same original offset. For example: if a song has three charts (s12, s18, and d23) with offset=-2.21, but when you play you realize that it's off by 100 milliseconds, you can set the correction for one of them:
 
@@ -75,6 +74,10 @@ the song[s18]=-100
 ```
 
 ...and since s12 and d23 have the same *original offset*, they'll also receive the same -100ms correction, unless you specify a custom one in the offsets file.
+
+- The name is case-insensitive but has to **match** the one that appears in the importer's output
+- Always use **two digits** for the level, e.g. `s08` instead of `s8`
+- You can use the **delete** keyword to remove a broken chart
 
 # Arcade builds
 
