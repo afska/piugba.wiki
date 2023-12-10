@@ -67,7 +67,7 @@
 - Library autoscroll can now be used in multiplayer
 
 **Build process updates:**
-- Support for double chart offsets in [offset.pofs](https://github.com/afska/piugba/wiki/Building-a-ROM#automatic-apply) files
+- Support for double chart offsets and `delete` keyword in [offset.pofs](https://github.com/afska/piugba/wiki/Building-a-ROM#automatic-apply) files
 - Fixed some errors with the parsing of *chart* vs *global* properties
 - Fixed an error that caused `complexity` to be zero if the charts didn't have a `#LASTSECONDHINT`
 - Using a *Campaign* build with an *Arcade* library will now show a proper error when running the ROM (instead of crashing).
