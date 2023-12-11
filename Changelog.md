@@ -10,7 +10,7 @@
 **New features:**
 - Menu controls
   - Menus can now be navigated using two key layouts: *GBA style* (new), and *PIU style*
-  - *GBA style* feels more natural, as it's how most GBA games work (navigate with arrows and confirm with A).
+  - *GBA style* feels more natural, as it's how most GBA games work (navigate with arrows and confirm with A)
   - The default layout was changed to *GBA style*, but it can be changed using the [Admin menu](https://github.com/afska/piugba/wiki/Admin#navigation-style)
 - Single-player Arcade mode
   - Double charts can now be selected directly using the level change buttons
@@ -38,7 +38,7 @@
 - `#SCROLLS` segments are now emulated as regular speed changes. It doesn't have the same effect, but it works better than ignoring them
 - Using a lower `FAST_BPM_WARP` constant also fixed some songs
 - Fixed a corner case where a Scroll BPM change could be ignored until the player manually adjusts the multiplier
-- Fixed a corner case with *SET_FAKE* events which caused some fake notes to appear as regular notes
+- Fixed a corner case with fake segments events which caused some fake notes to appear as regular notes
 - Removed frame skip in chart reading code, which fixes some glitches in gimmick charts
 - Precision of hold arrow judging was adjusted
 - The default time it takes to change the scroll BPM was adjusted
@@ -72,7 +72,7 @@
 - Support for double/multiplayer chart offsets, subindex, and `delete` keyword in [offset.pofs](https://github.com/afska/piugba/wiki/Building-a-ROM#automatic-apply) files
 - Fixed some errors with the parsing of *chart* vs *global* properties
 - Fixed an error that caused `complexity` to be zero if the charts didn't have a `#LASTSECONDHINT`
-- Using a *Campaign* build with an *Arcade* library will now show a proper error when running the ROM (instead of crashing).
+- Using a *Campaign* build with an *Arcade* library will now show a proper error when running the ROM (instead of crashing)
 - Reusing `romid.u32` while changing the song count will now throw a proper error instead of building an incorrect ROM file
 - Fixed `make package` silently failing when the output ROM file was in use
 - All errors thrown by the importer now have more details
