@@ -7,7 +7,6 @@ enum Channel { ORIGINAL, KPOP, WORLD };
 enum DifficultyLevel { NORMAL, HARD, CRAZY, NUMERIC };
 enum ChartType { SINGLE_CHART, DOUBLE_CHART, DOUBLE_COOP_CHART };
 enum EventType {
-  SET_FAKE,
   NOTE,
   HOLD_START,
   HOLD_END,
@@ -79,7 +78,6 @@ typedef struct {
 Event | param | param2 | param3
 --- | --- | --- | ---
 `HOLD_START` | hold length in ms (or 0) | - | -
-`SET_FAKE` | fake enabled (1 or 0) | - | -
 `SET_TEMPO` | bpm | scroll bpm change (\*1) | autovelocity factor (\*2)
 `SET_TICKCOUNT` | tick count | - | -
 `STOP` | stop length in ms | async (1 or 0) | async stopped time (\*3)
