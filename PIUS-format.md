@@ -57,9 +57,10 @@ typedef struct {
 } Chart;
 
 typedef struct {
-  u32 timestampAndData;
+  // u32 timestampAndData;
   /*  {
-        [bits 0-23]  timestamp (signed int)
+        [bit 0]      is fake (only note types)
+        [bits 1-23]  timestamp (signed int)
         [bits 24-26] type (see EventType)
         [bits 27-31] data (5-bit array with the arrows)
       }
