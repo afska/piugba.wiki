@@ -67,6 +67,7 @@
 - Holding *START* before entering a multiplayer mode will now set the communication mode to Wireless Host
 - Wireless multiplayer will now use a slightly higher timeout value
 - Library autoscroll can now be used in multiplayer
+- Added save file validation code
 
 **Build process updates:**
 - Support for double/multiplayer chart offsets, subindex, and `delete` keyword in [offset.pofs](https://github.com/afska/piugba/wiki/Building-a-ROM#automatic-apply) files
