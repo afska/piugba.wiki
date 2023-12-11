@@ -81,7 +81,7 @@ the song[s18]=-100
 
 - The name is case-insensitive but has to **match** the one that appears in the importer's output
 - You can use the **delete** keyword to remove a broken chart
-- You can add an optional subindex like `d99[1]` to specify what level-99 chart you are targeting
+- You can add an **optional subindex** like `d99[1]` to specify what level-99 chart you are targeting
 
 # Arcade builds
 
