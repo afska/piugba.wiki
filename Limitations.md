@@ -8,7 +8,7 @@
 - **Numeric difficulty range:** 0~99
 - **Maximum song duration:**
   * Single player:
-    * 60 minutes *(24 bits for event timestamps, but limited to 1 hour by the importer)*
+    * 60 minutes *(23 bits for event timestamps, but limited to 1 hour by the importer)*
   * Multiplayer:
     * 4.55 minutes *(2 audio chunks per frame, 15-bit value for audio sync)*
 - **Unsupported SSC features:**
