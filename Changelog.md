@@ -48,7 +48,6 @@
 **Engine improvements:**
 - Added co-op chart support: `pump-couple` and `pump-routine`
 - SSC parsing is now more robust, ignoring comments and finding charts using `#NOTEDATA:;` tags
-- The importer can now automatically add BOSS levels when creating *Campaign* builds
 - Unsupported `S`, `V` and `H` events are now individually ignored instead of ignoring the whole chart
 - Unsupported negative `#SPEEDS` are now individually ignored instead of ignoring the whole chart
 - Fast (between 4 frames) consecutive notes of the same type are now converted to fake taps, as these are very hard to hit on the GBA
@@ -74,6 +73,7 @@
 
 **Build process updates:**
 - Support for double/multiplayer chart offsets, subindex, and `delete` keyword in [offset.pofs](https://github.com/afska/piugba/wiki/Building-a-ROM#automatic-apply) files
+- The importer can now automatically add BOSS levels when creating *Campaign* builds
 - Fixed some errors with the parsing of *chart* vs *global* properties
 - Fixed an error that caused `complexity` to be zero if the charts didn't have a `#LASTSECONDHINT`
 - Using a *Campaign* build with an *Arcade* library will now show a proper error when running the ROM (instead of crashing)
