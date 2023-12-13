@@ -28,7 +28,7 @@
 - Impossible mode
   - It now uses the *AutoMod*/*INSANE*, *+1 rate*, and *mirror steps* mods
 - Admin menu
-  - Added a menu to set up custom offsets for each song/level. This feature is useful if you're playing a non-tested song pack and encounter an out-of-sync song. Now, you can add +/- 8ms offsets, which will be recorded in the save file and applied during playback.
+  - Added a menu to set up custom offsets for each song/level. This feature is useful if you're playing a non-tested song pack and encounter an out-of-sync song. Now, you can add +/- 8ms offsets, which will be recorded in the save file and applied when playing.
   
 **Engine fixes:**
 - This build fixes ~32768 corner cases related to chart reading, increasing overall compatibility (specially with gimmick charts)
