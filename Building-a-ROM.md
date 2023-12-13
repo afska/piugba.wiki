@@ -83,10 +83,6 @@ the song[s18]=-100
 - You can use the **delete** keyword to remove a broken chart
 - You can add an **optional subindex** like `d99[1]` to specify what level-99 chart you are targeting
 
-## In-game custom offsets
-
-You can also set custom offsets, enabling **Offset editing** in the [Admin menu](https://github.com/afska/piugba/wiki/Admin). On the Song Selection screen, use *SELECT + L/R* to adjust the chart offset. The offsets will be recorded in the save file.
-
 # Arcade builds
 
 If you want to quickly import songs without setting up a chart for each difficulty level, you might want to create an **Arcade build**. Just add `ARCADE=true` to both your importing and compilation commands. Example:
