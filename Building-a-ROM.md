@@ -85,7 +85,7 @@ the song[s18]=-100
 
 ## In-game custom offsets
 
-You can also set custom offsets in **production mode**, via the [Admin menu](https://github.com/afska/piugba/wiki/Admin). During the Song Selection screen, use SELECT + L/R. The offsets will be recorded in the save file.
+You can also set custom offsets, enabling **Offset editing** in the [Admin menu](https://github.com/afska/piugba/wiki/Admin). On the Song Selection screen, use *SELECT + L/R* to adjust the chart offset. The offsets will be recorded in the save file.
 
 # Arcade builds
 
