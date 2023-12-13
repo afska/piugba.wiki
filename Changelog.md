@@ -50,7 +50,6 @@
 - SSC parsing is now more robust, ignoring comments and finding charts using `#NOTEDATA:;` tags
 - Unsupported `S`, `V` and `H` events are now individually ignored instead of ignoring the whole chart
 - Unsupported negative `#SPEEDS` are now individually ignored instead of ignoring the whole chart
-- Fast (between 4 frames) consecutive notes of the same type are now converted to fake taps, as these are very hard to hit on the GBA
 
 **Optimizations:**
 - Optimized IWRAM code, making everything faster and preventing slowdowns in complex charts
