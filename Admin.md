@@ -38,6 +38,12 @@ For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins
 
 If your flash cart turns a LED on when the game is saving (such as the _EverDrive GBA X5_), you can make the ROM _save the game_ at the rhythm of the music to have a blinking light.
 
+## Configuring song offsets in ARCADE modes
+
+If a song/chart doesn't feel right or you're getting too many greats/goods instead of perfects, it may be out of sync. To fix that, you can enable **Offset editing**.
+
+Once enabled, use *SELECT + L/R* on the Song Selection screen to adjust the chart offset, which will be recorded in the save file.
+
 ## Mark a song as defective in ARCADE modes
 
 If you find a song/chart that doesn't work well, you can mark it as defective, so the next time you'll remember that you shouldn't play that chart.
