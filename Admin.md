@@ -6,7 +6,7 @@ To open the Admin Menu, press *START+SELECT+L+R* in the Start Screen:
 
 Then, you'll see something like this:
 
-![admin](https://github.com/afska/piugba/assets/1631752/7552eff0-c514-4c68-a593-dcc687fb3bee)
+![admin](https://github.com/afska/piugba/assets/1631752/9d56fc1b-7a2f-4260-901f-c2f29930fe11)
 
 ## Navigation style
 
