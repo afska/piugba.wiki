@@ -104,6 +104,7 @@
 - Fixed a bug where other player's *WARP*s were causing the local screen to blink using the pixel effect
 - Fixed a bug where multiplier changes were not synchronized correctly in multiplayer sessions
 - Fixed a bug where pixel blinks in level selection were not synchronized correctly during multiplayer sessions
+- Fixed a bug where using fast-forward in training mode would cause a subsequent multiplier change to be ignored
 
 # v1.6.*
 
