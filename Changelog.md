@@ -43,7 +43,7 @@
 - Fixed a corner case with fake segments events which caused some fake notes to appear as regular notes
 - Removed frame skip in chart reading code, which fixes some glitches in gimmick charts
 - Precision of hold arrow judging was adjusted
-- The default scroll BPM change speed was adjusted (100 => 150) and a lower arrow speed limit was set (1px/frame)
+- The default scroll BPM change speed was adjusted *(100 => 150)* and a lower arrow speed limit was set *(1px/frame)*
 
 **Engine improvements:**
 - Added co-op chart support: `pump-couple` and `pump-routine`
