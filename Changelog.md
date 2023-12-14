@@ -38,6 +38,7 @@
 - The importer now ensures that every *HOLD_START* will have a subsequent *HOLD_END*. Now most of the start events have their duration pre-assigned, so no chart should show broken holds again
 - Events inside *WARP* sections are no longer ignored by the importer, as they are important for gimmick charts. Instead, these are ignored during the judgement phase, to avoid unfair MISSes
 - `#SCROLLS` segments are now emulated as regular speed changes. It doesn't have the same effect, but it works better than ignoring them
+- MISSes are now judged by timing instead of by their Y coordinate. This is important when using low multiplier / speed values.
 - Using a lower `FAST_BPM_WARP` constant also fixed some songs
 - Fixed a corner case where a Scroll BPM change could be ignored until the player manually adjusts the multiplier
 - Fixed a corner case with fake segments events which caused some fake notes to appear as regular notes
