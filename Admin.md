@@ -42,7 +42,7 @@ If your flash cart turns a LED on when the game is saving (such as the _EverDriv
 
 If a song/chart doesn't feel right or you're getting too many greats/goods instead of perfects, it may be out of sync. To fix that, you can enable **Offset editing**.
 
-Once enabled, use *SELECT + L/R* on the Song Selection screen to adjust the chart offset, which will be recorded in the save file.
+Once enabled, use *SELECT + L/R* on the Song Selection screen to adjust the chart offset, which will be recorded in the save file. In this mode, you can see which charts have different offsets, as they are labeled as 'a', 'b', etc.
 
 ## Mark a song as defective in ARCADE modes
 
