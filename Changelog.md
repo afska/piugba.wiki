@@ -56,7 +56,7 @@
 **Optimizations:**
 - Optimized IWRAM code, making everything faster and preventing slowdowns in complex charts
 - Reduced memory access and CPU usage during gameplay
-- Updated [gba-link-connection v6](https://github.com/afska/gba-link-connection/releases/tag/v6.0.0)
+- Updated [gba-link-connection](https://github.com/afska/gba-link-connection) to v6
   - Significantly reduced latency in multiplayer sessions (both wired and wireless)
   - Significantly reduced CPU consumption in multiplayer sessions
 - Reduced base ROM size by removing dead [gba-sprite-engine](https://github.com/afska/gba-sprite-engine) code
