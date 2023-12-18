@@ -1,6 +1,6 @@
 # Timing windows
 
-Provided that a frame is `16.73322954 ms` long, these are the timing windows the game use:
+Provided that a frame is `16.73322954 ms` long, these are the timing windows the game uses:
 
 - [0, 2] frames: **PERFECT**
 - [2, 4] frames: **GREAT**
