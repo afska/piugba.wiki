@@ -21,5 +21,5 @@
       * _These will make the importer fail and ignore the entire chart._
     * `M`/`K`/`S`/`V`/`H` (mines/auto keysound/sudden/vanish/hidden)
       * _These are ignored and interpreted as `0`._
-    * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (advanced syntax) -> `{note type|attribute|fake flag|reserved flag}`
-      * _This is partially supported. If the fake flag is on, the note will be `F`, otherwise it'll be `{note type}`._
+    * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (advanced syntax) -> `{note type|appearance|fake flag|reserved flag}`
+      * _This is partially supported. If the `fake flag` is `1` or `appearance` is `h`, the note will be `F`, otherwise it'll be `{note type}`._
