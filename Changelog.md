@@ -56,7 +56,7 @@
 **Optimizations:**
 - Optimized IWRAM code, making everything faster and preventing slowdowns in complex charts
 - Reduced memory access and CPU usage during gameplay
-- Significantly reduced latency in multiplayer sessions (both wired and wireless)
+- Significantly reduced latency in multiplayer sessions (both wired and wireless), thanks to [gba-link-connection v6](https://github.com/afska/gba-link-connection)
 - Significantly reduced CPU consumption in multiplayer sessions
 - Reduced base ROM size by removing dead *gba-sprite-engine* code
 - Reduced final ROM size by optimizing space in the `PIUS` format
@@ -131,7 +131,7 @@
     - Support
 
 **Bugfixes:**
-- Fixed *gba-link-connection*'s packet loss: now, multiplayer scores will always be in sync after a game
+- Fixed [gba-link-connection](https://github.com/afska/gba-link-connection)'s packet loss: now, multiplayer scores will always be in sync after a game
 - Fixed errors where individual difficulty levels could get out of sync in multiplayer sessions
 - Fixed glitch when confirming a song selection while crossing a page
 - Fixed admin menu key combo handling
