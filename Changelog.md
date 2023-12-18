@@ -75,7 +75,7 @@
 - Added save file validation code
 
 **Build process updates:**
-- Support for double/multiplayer chart offsets, subindex, and `delete` keyword in [offset.pofs](https://github.com/afska/piugba/wiki/Building-a-ROM#automatic-apply) files
+- Support for double/multiplayer chart offsets, subindex, and `delete` keyword in [offset.pofs](https://github.com/afska/piugba/wiki/Building-a-ROM#correcting-offsets) files
 - The importer can now automatically add BOSS levels when creating *Campaign* builds
 - Fixed some errors with the parsing of *chart* vs *global* properties
 - Fixed an error that caused `complexity` to be zero if the charts didn't have a `#LASTSECONDHINT`
