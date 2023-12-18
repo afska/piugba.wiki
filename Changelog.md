@@ -31,7 +31,7 @@
   - Added a menu to set up custom offsets for each song/level. This feature is useful if you're playing a non-tested song pack and encounter an out-of-sync song. Now, you can add +/- 8ms offsets, which will be recorded in the save file and applied when playing.
   
 **Engine fixes:**
-- This build fixes ~32768 corner cases related to chart reading, increasing overall compatibility (specially with gimmick charts)
+- This build fixes ~32768 corner cases related to chart reading, increasing overall compatibility (specially with **gimmick charts**)
 - Added mid-note BPM changes support. This fixes a lot of out-of-sync charts
 - Important *ASYNC_STOP* events rewrite. This fixes multiple bugs where *ASYNC_STOP*s caused the chart to end up completely out of sync, with a broken metronome, or with infinite holds
 - BPM changes and arrow predictions are now executed even if the chart has stopped
