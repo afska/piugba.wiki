@@ -40,9 +40,9 @@
 - `#SCROLLS` segments are now emulated as regular speed changes. It doesn't have the same effect, but it works better than ignoring them. This fixes songs with a broken multiplier
 - MISSes are now judged by timing instead of by their Y coordinate. This is important when using low multiplier / speed values.
 - Using a lower `FAST_BPM_WARP` constant also fixed some songs
-- Fixed a corner case where a Scroll BPM change could be ignored until the player manually adjusts the multiplier
 - Fixed a corner case with fake segments events which caused some fake notes to appear as regular notes
 - Removed frame skip in chart reading code, which fixes some glitches in gimmick charts
+- Fixed a corner case where a Scroll BPM change could be ignored until the player manually adjusts the multiplier
 - Equivalent keys (like RIGHT and B for CENTER) now trigger new keypress events even when the other key is already pressed. This makes single-note trills easier
 - Precision of hold arrow judging was adjusted
 - The default scroll BPM change speed was adjusted *(100 => 150)* and a lower arrow speed limit was set *(1px/frame)*
