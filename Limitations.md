@@ -22,4 +22,4 @@
     * `M`/`K`/`S`/`V`/`H` (mines/auto keysound/sudden/vanish/hidden)
       * _These are ignored and interpreted as `0`._
     * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (advanced syntax) -> `{note type|appearance|fake flag|reserved flag}`
-      * _This is partially supported. If the `fake flag` is `1` or `appearance` is `h`, the note will be `F`, otherwise it'll be `{note type}`._
+      * _This is partially supported. If the `fake flag` is `1`, the note will be `F`, otherwise it'll be `{note type}`._
