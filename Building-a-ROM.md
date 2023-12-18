@@ -80,6 +80,8 @@ the song[s18]=-100
 - You can use the **delete** keyword to remove a broken chart
 - You can add an **optional subindex** like `d99[1]` to specify which level-99 chart you are targeting
 
+**Save and run `make reimport`** to import the song library again without recompiling.
+
 ## Hard way (editing SSC files manually)
 
 To do it manually, run the game in **development mode**:
