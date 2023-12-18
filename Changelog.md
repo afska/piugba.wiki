@@ -33,7 +33,7 @@
 **Engine fixes:**
 - This build fixes ~32768 corner cases related to chart reading, increasing overall compatibility (specially with **gimmick charts**)
 - Added mid-note BPM changes support. This fixes a lot of out-of-sync charts
-- Important *ASYNC_STOP* events rewrite. This fixes multiple bugs where *ASYNC_STOP*s caused the chart to end up completely out of sync, with a broken metronome, or with infinite holds
+- Important *ASYNC_STOP* events (aka setting `#SCROLLS` to `0`) rewrite. This fixes multiple bugs where *ASYNC_STOP*s caused the chart to end up completely out of sync, with a broken metronome, or with infinite holds
 - BPM changes and arrow predictions are now executed even if the chart has stopped
 - The importer now ensures that every *HOLD_START* will have a subsequent *HOLD_END*. Now most of the start events have their duration pre-assigned, so no chart should show broken holds again
 - Events inside *WARP* sections are no longer ignored by the importer, as they are important for gimmick charts. Instead, these are ignored during the judgement phase, to avoid unfair MISSes
