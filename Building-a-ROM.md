@@ -42,19 +42,16 @@ Next time you run `make import`, it'll reuse that file and the generated ROM wil
 
 # Correcting offsets
 
-If a song doesn't feel right or you're getting too many *greats*/*goods* instead of *perfects*, it may be out of sync.
+If a song doesn't feel right or you're getting too many *greats*/*goods* instead of *perfects*, it may be out of sync. To fix that, you can calculate a new offset when playing.
 
-To fix that, you can calculate a new offset in-game when running in **development mode**.
-- Use `B+START` and `B+SELECT` to apply -8ms and +8ms offsets (which will make arrows appear later and earlier, respectively)
-  * The current offset will appear as a fixed combo value (a red number means negative)
-- When you finish the song, remember the final offset in the combo value
-- Go to the song's file, look for the `#OFFSET` SSC tag, and add the offset you calculated (divided by 1000, so it's in seconds) to the current value. It will appear multiple times, one per chart. Only modify the chart you played
-  * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
-- Save and run `make reimport` to import the song library again without recompiling
+- ⚠️ If the arrows arrive **too soon**, you need a **negative** offset.
+- ⚠️ If the arrows arrive **too late**, you need a **positive** offset.
 
-## Automatic apply
+## Easy way (automatic apply)
 
-You can automate the previous process by creating a `offsets.pofs` file in the songs' directory:
+- Enable **Offset editing** in the [Admin menu](https://github.com/afska/piugba/wiki/Admin)
+- Use SELECT + L/R on the Song Selection screen to adjust the chart offset, which will be recorded in the save file. In this mode, you can see which charts have different offsets, as they are labeled as 'a', 'b', etc. If the charts are labeled as '!', it means that they all have the same offset.
+- Once all charts feel nice, create a file called `offsets.pofs` file in the songs' directory, with the following format:
 
 ```
 SoNg TiTlE 1[s13]=-40
@@ -81,7 +78,17 @@ the song[s18]=-100
 
 - The name is case-insensitive but has to **match** the one that appears in the importer's output
 - You can use the **delete** keyword to remove a broken chart
-- You can add an **optional subindex** like `d99[1]` to specify what level-99 chart you are targeting
+- You can add an **optional subindex** like `d99[1]` to specify which level-99 chart you are targeting
+
+## Hard way (editing SSC files manually)
+
+To do it manually, run the game in **development mode**:
+- Use `B+START` and `B+SELECT` to apply -8ms and +8ms offsets (which will make arrows appear later and earlier, respectively)
+  * The current offset will appear as a fixed combo value (a red number means negative)
+- When you finish the song, remember the final offset in the combo value
+- Go to the song's file, look for the `#OFFSET` SSC tag, and add the offset you calculated (divided by 1000, so it's in seconds) to the current value. It will appear multiple times, one per chart. Only modify the chart you played
+  * For example, if you corrected an s17 chart and ended up with a red combo value of 32: find the chart that says `#METER:17`, and look at its `#OFFSET`. If it has `#OFFSET:-0.145500`, you must set `-0.145500 + (-32/1000)` as the new offset ⇒ `#OFFSET:-0.177500`
+- Save and run `make reimport` to import the song library again without recompiling
 
 # Arcade builds
 
