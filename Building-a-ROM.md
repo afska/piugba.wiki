@@ -76,9 +76,9 @@ the song[s18]=-100
 
 ...and since s12 and d23 have the same *original offset*, they'll also receive the same -100ms correction, unless you specify a custom one in the offsets file.
 
-- The name is case-insensitive but has to **match** the one that appears in the importer's output
-- You can use the **delete** keyword to remove a broken chart
-- You can add an **optional subindex** like `d99[1]` to specify which level-99 chart you are targeting
+- The name is case-insensitive but has to **match** the one that appears in the importer's output (the name shown in the game).
+- You can use the **delete** keyword to remove a broken chart.
+- You can add an **optional subindex** like `d99[1]` to specify which level-99 chart you are targeting.
 
 **Save and run `make reimport`** to import the song library again without recompiling.
 
