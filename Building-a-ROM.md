@@ -10,7 +10,7 @@
   - one `.mp3` file with the **song**
   - one `.png` file with the **background**
   - one `.ssc` file with the **charts**
-- *Optionally, add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters).*
+- **Recommended:** Add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters).
 - Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
 
 ### Campaign vs Arcade builds
