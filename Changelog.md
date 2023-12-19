@@ -64,6 +64,7 @@
 
 **Misc. changes:**
 - Pressing L and R in menus now lets the player change the option in any direction
+- You can now exit any menu using either *START* or *SELECT*
 - Finishing the game now takes user to the updated Home screen
 - Rumble is now disabled during fast-forward (Training Mode)
 - *SUDDEN_DEATH* was renamed to *DEATH*
