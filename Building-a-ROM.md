@@ -82,6 +82,16 @@ the song[s18]=-100
 
 **Save and run `make reimport`** to import the song library again without recompiling.
 
+### Automatic offsets.pofs
+
+If you don't feel like writing the `offsets.pofs` file manually, you can dump your save file to your songs directory as `offsets.sav` and run:
+
+```
+node scripts/importer/src/helpers/dumpOffsetsFromSaveFile.js
+```
+
+It will print the offset corrections automatically, based on your custom offsets.
+
 ## Hard way (editing SSC files manually)
 
 To do it manually, run the game in **development mode**:
