@@ -5,14 +5,14 @@
 
 # v1.7.*
 
-*(this will be released Soon™)*
-
 **New features:**
 - Menu controls
+  - ![demo3](https://i.imgur.com/KFRisl1.gif)
   - Menus can now be navigated using two key layouts: *GBA style* (new), and *PIU style*
   - *GBA style* feels more natural, as it's how most GBA games work (navigate with arrows and confirm with A)
   - The default layout was changed to *GBA style*, but it can be changed using the [Admin menu](https://github.com/afska/piugba/wiki/Admin#navigation-style)
 - Single-player Arcade mode
+  - ![demo4](https://i.imgur.com/yFCJ6uO.gif)
   - Double charts can now be selected directly using the level change buttons
   - Added *AutoVelocity*, under the *Speed hacks* mod (replaces *Random speeds*). *AutoVelocity* ignores the multiplier and sets a regular scroll BPM for all songs
   - Added *Color filter* mod (replaces *Decolorize*), with 16 different filters to alter game's background and sprites
@@ -23,11 +23,14 @@
   - Enabled mods are now highlighted to easily identify which ones are in use
   - Added a warning to let users know when the current mods won't let them save their Dance Grades
 - Multiplayer Arcade mode
+  - ![demo11](https://i.imgur.com/m4D0HYn.gif)
   - VS mode now makes the winner's life bar bounce during gameplay to enhance competitiveness
   - Now players don't have to set the difficulty level after each song; the game remembers
 - Impossible mode
+  - ![demo12](https://i.imgur.com/o8DS4Xb.gif)
   - It now uses the *AutoMod*/*INSANE*, *+1 rate*, and *mirror steps* mods
 - Admin menu
+  - ![offsets](https://i.imgur.com/N4vklWZ.gif)
   - Added a menu to set up custom offsets for each song/level. This feature is useful if you're playing a non-tested song pack and encounter an out-of-sync song. Now, you can add +/- 8ms offsets, which will be recorded in the save file and applied when playing.
   
 **Engine fixes:**
