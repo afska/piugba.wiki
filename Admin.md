@@ -11,7 +11,7 @@ Then, you'll see something like this:
 ## Navigation style
 
 - When using **GBA** style (the default value), you'll navigate through menus like in any other GBA game (D-pad to move, A to confirm).
-- If you switch to **PIU** style, you'll use a similar layout to the arcade cabinets (↙️↘️ to move, 🟨 to confirm).
+- If you switch to **PIU** style, you'll use a layout similar to the arcade cabinets (↙️↘️ to move, 🟨 to confirm).
 
 ## Rumble
 
