@@ -13,7 +13,7 @@
     * 4.55 minutes *(2 audio chunks per frame, 15-bit value for audio sync)*
 - **Unsupported SSC features:**
   * Negative timing segments (e.g. negative speed or bpm)
-    * _Negative bpm will make the importer fail, but negative speeds are just ignored._
+    * _Negative bpm/scroll will make the importer fail, but negative speeds are just ignored._
   * Progressive scrolls (`#SCROLLS` segments with a value != from 0 or 1)
     * _These are *emulated* as regular speed changes. It doesn't have the same effect, but it works better than ignoring them._
     * _Real scroll support is out of the scope for this project, as it would be very resource-intensive for the GBA._
