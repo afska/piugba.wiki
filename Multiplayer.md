@@ -13,7 +13,7 @@ The game will indicate at all times who is winning by making the winning player'
 
 Once the host selects a difficulty level, the guest can opt to play a different level. In that case, the evaluation will be based on percentages instead of absolute values.
 
-# Coop mode
+# COOP mode
 
 In this mode, the players play together a Double chart and share the score.
 
