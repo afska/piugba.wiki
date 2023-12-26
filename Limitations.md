@@ -24,3 +24,5 @@
       * _These are ignored and interpreted as `0`._
     * `{1|v|1|0}{1|v|1|0}{1|v|1|0}{1|v|1|0}1` (advanced syntax) -> `{note type|appearance|fake flag|reserved flag}`
       * _This is partially supported. If the `fake flag` is `1`, the note will be `F`, otherwise it'll be `{note type}`._
+    * `00{10a}0{10a}{10a}0{10a}00` / `00{207}00` (wtf)
+      * _These will make the importer fail and ignore the entire chart._
