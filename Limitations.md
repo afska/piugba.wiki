@@ -10,7 +10,7 @@
   * Single player:
     * 60 minutes *(23 bits for event timestamps, but limited to 1 hour by the importer)*
   * Multiplayer:
-    * 4.55 minutes *(2 audio chunks per frame, 15-bit value for audio sync)*
+    * 4 minutes and 33 seconds *(2 audio chunks per frame, 15-bit value for audio sync)*
 - **Unsupported SSC features:**
   * Negative timing segments (e.g. negative speed or bpm)
     * _Negative bpm/scroll will make the importer fail, but negative speeds are just ignored._
