@@ -7,7 +7,7 @@
 
 **New features:**
 - Menu controls
-  - ![demo3](https://i.imgur.com/KFRisl1.gif)
+  - ![demo3](https://i.imgur.com/FJzNbrp.gif)
   - Menus can now be navigated using two key layouts: *GBA style* (new), and *PIU style*
   - *GBA style* feels more natural, as it's how most GBA games work (navigate with arrows and confirm with A)
   - The default layout was changed to *GBA style*, but it can be changed using the [Admin menu](https://github.com/afska/piugba/wiki/Admin#navigation-style)
