@@ -113,6 +113,13 @@
 - Fixed a bug where multiplier changes were not synchronized correctly in multiplayer sessions
 - Fixed a bug where pixel blinks in level selection were not synchronized correctly during multiplayer sessions
 - Fixed a bug where using fast-forward in training mode would cause a subsequent multiplier change to be ignored
+- _(v1.5.1)_ Fixed a bug in the importer which caused a few songs (with redundant `#WARPS` and `#BPMS:...=...=1000000`) to warp two times
+- _(v1.5.1)_ Fixed offset dump script
+- _(v1.5.1)_ Fixed a glitch where the life bar could blink at max level when returning from negative to positive value
+- _(v1.5.1)_ Fixed a glitch where the controls screen was animating one of the center buttons at double speed
+- _(v1.5.1)_ Fixed R button sprite orientation, which had its corner pointing to the left
+- _(v1.5.1)_ Fixed center idle sprite contrast, which in some consoles appeared too bright compared to the others
+
 
 # v1.6.*
 
@@ -208,8 +215,8 @@
 
 **Misc. changes:**
 - New default background type: *FULL DARK*
-- The Controls scene now shows alternative layouts. *L* is promoted as the upper-left arrow
-- Added a 'back' button to the Calibration scene
+- The Controls screen now shows alternative layouts. *L* is promoted as the upper-left arrow
+- Added a 'back' button to the Calibration screen
 
 **Build process updates:**
 - Arcade-only builds
