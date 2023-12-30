@@ -113,12 +113,11 @@
 - Fixed a bug where multiplier changes were not synchronized correctly in multiplayer sessions
 - Fixed a bug where pixel blinks in level selection were not synchronized correctly during multiplayer sessions
 - Fixed a bug where using fast-forward in training mode would cause a subsequent multiplier change to be ignored
-- _(v1.5.1)_ Fixed a bug in the importer which caused a few songs (with redundant `#WARPS` and `#BPMS:...=...=1000000`) to warp two times
-- _(v1.5.1)_ Fixed offset dump script
+- _(v1.5.1)_ Fixed a bug in the importer which caused a few songs (with redundant `#WARPS` and `#BPMS:...=...=1000000`) to warp twice
 - _(v1.5.1)_ Fixed a glitch where the life bar could blink at max level when returning from negative to positive value
 - _(v1.5.1)_ Fixed a glitch where the controls screen was animating one of the center buttons at double speed
-- _(v1.5.1)_ Fixed R button sprite orientation, which had its corner pointing to the left
-- _(v1.5.1)_ Fixed center idle sprite contrast, which in some consoles appeared too bright compared to the others
+- _(v1.5.1)_ Adjusted the orientation of the R button sprite, which previously had its corner pointing to the left
+- _(v1.5.1)_ Adjusted the contrast of the center idle sprite, which appeared too bright on some consoles compared to other sprites
 
 
 # v1.6.*
