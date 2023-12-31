@@ -7,14 +7,15 @@
 
 # VS mode
 
-In this mode, the players battle against each other. The one with higher score wins.
-
-The game will indicate at all times who is winning by making the winning player's life bar bounce.
-
-Once the host selects a difficulty level, the guest can opt to play a different level. In that case, the evaluation will be based on percentages instead of absolute values.
+- In this mode, the players battle against each other. The one with higher score wins.
+- If both players die, a Stage Break will be triggered.
+- The game will indicate at all times who is winning by making the winning player's life bar bounce.
+- Once the host selects a difficulty level, the guest can opt to play a different level. In that case, the evaluation will change:
+  - VS mode - same levels: The judgement is based on [points](https://github.com/afska/piugba/wiki/Scoring-system#points). If one player dies, it stops adding points.
+  - VS mode - different levels: The judgement is based on [dance grade percentage](https://github.com/afska/piugba/wiki/Scoring-system#dance-grade). Dying is not relevant in this mode.
 
 # COOP mode
 
-In this mode, the players play together a Double chart and share the score.
-
-Playing this mode is the only practical way of winning the charts labeled with **;)**, as these are exclusive co-op charts.
+- In this mode, the players play together a Double chart and share the score.
+- Multiplier changes are shared.
+- Playing this mode is the only practical way of winning the charts labeled with **;)**, as these are exclusive co-op charts.
