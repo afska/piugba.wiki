@@ -3,6 +3,27 @@
 - _Don't mix versions in multiplayer sessions._
 - _Don't mix *.pius files or *.gbfs libraries from different versions._
 
+# v1.8.*
+
+**New features:**
+- Added a new challenge when completing the campaign mode 👀
+- Arcade modes now store Dance Grades by index instead of by level. This allows saving different scores for charts that have the same numeric level (e.g. `s19-a`, `s19-b`)
+
+**Misc. changes:**
+- *Stage Break* = *DEATH* will now display the life bar at minimum level and ignore *BAD*s in the judgement phase
+- Bubbles in the Home Screen will 'regenerate' when leaving a submenu
+- Removed pixel blinking effect from the Home Screen
+
+**Optimizations:**
+- Now charts use static EWRAM to prevent crashes due to allocation failures
+- Updated [gba-link-connection](https://github.com/afska/gba-link-connection) to v6.0.3, which fixes potential autopairing issues (e.g. two couples trying to create two separate sessions via Wireless Adapter)
+
+**Bugfixes:**
+- Now the game remembers the page/song when switching between campaign and the challenge (e.g. impossible) modes
+- Fixed a small memory leak after playing a song
+- Fixed a bug with the random number generator that was causing the last value of a range to be ignored
+- Fixed a glitch where the user could enter the "Audio lag" option and navigate to the previous/next option during the transition
+
 # v1.7.*
 
 **New features:**
