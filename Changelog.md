@@ -11,6 +11,7 @@
 
 **Misc. changes:**
 - *Stage Break* = *DEATH* will now display the life bar at minimum level and ignore *BAD*s in the judgement phase
+- Now the game remembers the page/song when switching between campaign and the challenge (e.g. impossible) modes
 - Bubbles in the Home Screen will 'regenerate' when leaving a submenu
 - Removed pixel blinking effect from the Home Screen
 
@@ -19,7 +20,6 @@
 - Updated [gba-link-connection](https://github.com/afska/gba-link-connection) to v6.0.3, which fixes potential autopairing issues (e.g. two couples trying to create two separate sessions via Wireless Adapter)
 
 **Bugfixes:**
-- Now the game remembers the page/song when switching between campaign and the challenge (e.g. impossible) modes
 - Fixed a small memory leak after playing a song
 - Fixed a bug with the random number generator that was causing the last value of a range to be ignored
 - Fixed a glitch where the user could enter the "Audio lag" option and navigate to the previous/next option during the transition
