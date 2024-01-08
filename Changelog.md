@@ -6,7 +6,7 @@
 # v1.8.*
 
 **New features:**
-- Added a new challenge when completing the campaign mode 👀
+- Added a new challenge mode when completing the campaign mode 👀
 - Arcade modes now store Dance Grades by index instead of by level. This allows saving different scores for charts that have the same numeric level (e.g. `s19-a`, `s19-b`)
 
 **Misc. changes:**
