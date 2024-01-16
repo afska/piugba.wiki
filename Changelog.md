@@ -24,6 +24,7 @@
 - Fixed a bug with the random number generator that was causing the last value of a range to be ignored
 - Fixed a glitch where the user could enter the "Audio lag" option and navigate to the previous/next option during the transition
 - _(v1.8.1)_ Added small fixes and adjustments to the new challenge mode
+- _(v1.8.2)_ The wireless adapter is now put in low consumption mode when not in use
 
 # v1.7.*
 
