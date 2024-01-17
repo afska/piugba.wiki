@@ -1,3 +1,9 @@
+# TL;DR
+
+- Get a Windows machine and download [the portable song importer](https://github.com/afska/piugba/releases/download/v1.8.2/piugba-v1.8.2-importer-win.zip)
+- Extract the ZIP file into a folder
+- Drag and drop a folder with StepMania/Step** songs to the .bat file
+
 # (1) Install
 
 - Install the required dependencies listed in [README.md](https://github.com/afska/piugba#install). Though the instructions are made for *Windows*, all the tools are available for *Linux* distributions. VSCode is not necessary if you don't plan to change the code.
