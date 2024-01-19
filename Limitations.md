@@ -12,8 +12,8 @@
   * Multiplayer:
     * 4 minutes and 33 seconds *(2 audio chunks per frame, 15-bit value for audio sync)*
 - **Maximum # of events per chart:**
-  * **Rythm events:** 1000 (*BPM changes* and *Tick counts*)
-  * **Regular events:** 3000
+  * **Rythm events:** 750 (*BPM changes* and *Tick counts*)
+  * **Regular events:** 2500
 - **Unsupported SSC features:**
   * Negative timing segments (e.g. negative speed or bpm)
     * _Negative bpm/scroll will make the importer fail, but negative speeds are just ignored._
