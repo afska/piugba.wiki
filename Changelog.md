@@ -25,7 +25,7 @@
 - Fixed a glitch where the user could enter the "Audio lag" option and navigate to the previous/next option during the transition
 - _(v1.8.1)_ Added small fixes and adjustments to the new challenge mode
 - _(v1.8.2)_ The Wireless Adapter is now put in low consumption mode when not in use
-- _(v1.8.3)_ General system stability improvements to enhance the user's experience
+- _(v1.8.3)_ General system stability improvements to enhance the user's experience 😅
 - _(v1.8.3)_ Fixed *Rate* = *+1* mod in Impossible mode (_v1.8.0_ regression)
 - _(v1.8.3)_ Fixed 'mark as defective' combo being enabled during challenge mode
 - _(v1.8.3)_ The challenge mode now displays the current song
