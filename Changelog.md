@@ -31,6 +31,9 @@
 - _(v1.8.3)_ The challenge mode now displays the current song
 - _(v1.8.3)_ If the Arcade library matches the selected difficulty level of the Campaign mode (most common case), the game now remembers the selected song when switching between modes
 - _(v1.8.3)_ The importer is now provided as a portable Windows executable
+- _(v1.8.4)_ _Huh..._ all this time prefetch was disabled. Well, free performance boost!
+- _(v1.8.4)_ The sprite limit was increased from 50 to 90
+- _(v1.8.4)_ The *Bounce* mod now uses a slightly less aggressive curve
 
 # v1.7.*
 
