@@ -1,6 +1,6 @@
 # TL;DR
 
-- Get a **Windows** machine and download [the portable song importer](https://github.com/afska/piugba/releases/download/v1.8.3/piugba-v1.8.3-importer-win.zip)
+- Get a **Windows** machine and download [the portable song importer](https://github.com/afska/piugba/releases/download/v1.8.4/piugba-v1.8.4-importer-win.zip)
 - **Extract** the ZIP file into a folder
 - **Drag and drop** a folder with StepMania/StepF2 songs to the **.bat file**
   * The path to the folder **cannot contain space characters**
