@@ -34,6 +34,7 @@
 - _(v1.8.4)_ _Huh..._ all this time prefetch was disabled. Well, free performance boost!
 - _(v1.8.4)_ The sprite limit was increased from 50 to 90
 - _(v1.8.4)_ The *Bounce* mod now uses a slightly less aggressive curve
+- _(v1.8.4)_ Fixed an importer bug which could cause subindexes to appear in situations where they shouldn't (e.g. deleting level-99 charts via offsets.pofs)
 
 # v1.7.*
 
