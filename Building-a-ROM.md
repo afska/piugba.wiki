@@ -1,12 +1,10 @@
 # TL;DR
 
-> This is the easiest way!
-
-- 💻 Get a **Windows** machine and download [the portable song importer](https://github.com/afska/piugba/releases/download/v1.8.4/piugba-v1.8.4-importer-win.zip)
-- 📂 **Extract** the ZIP file into a folder
-- 📦 **Drag and drop** a folder with StepMania/StepF2 songs to the **.bat file**
-  * ⚠ The path to the folder **cannot contain space characters**
-- ✔ Your **ROM** will be `piugba.out.gba`
+- Get a **Windows** machine and download [the portable song importer](https://github.com/afska/piugba/releases/download/v1.8.4/piugba-v1.8.4-importer-win.zip)
+- **Extract** the ZIP file into a folder
+- **Drag and drop** a folder with StepMania/StepF2 songs to the **.bat file**
+  * The path to the folder **cannot contain space characters**
+- Your **ROM** will be `piugba.out.gba`
 
 # (1) Install
 
@@ -17,16 +15,11 @@
 # (2) Import songs
 
 - Create in `src/data/content/songs` one folder per song, including:
-  - one `.mp3` file with the **song** (`flac`/`ogg` also work)
+  - one `.mp3` file with the **song**
   - one `.png` file with the **background**
   - one `.ssc` file with the **charts**
-- *Optional:* If you want to support [background videos](https://github.com/afska/piugba-temp/wiki/Admin#background-videos), add a `src/data/content/songs/_videos` folder with `.mpg` files (`mpeg`/`mp4` also work)
-  - Each file name must match the **song** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`)
-- **Recommended:** Add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters)
+- **Recommended:** Add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters).
 - Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
-  - _To include background videos, run `make import VIDEOENABLE=true` instead_
-
-The import process runs one song at a time, allowing users to spot errors and observe results for each track, though this method can be slow. Once you've verified everything works as expected, you can speed up the process by using `make import FAST=true`.
 
 ### Campaign vs Arcade builds
 
@@ -50,7 +43,7 @@ Next time you run `make import`, it'll reuse that file and the generated ROM wil
 
 - Compile game assets:
   * `make assets`
-    * This will generate a folder with *compiled sprites*, located at `src/data/content/_compiled_sprites`
+    * This will generate a folder with *compiled sprites*, located in `src/data/content/_compiled_sprites`
 - Compile/package the game:
   * `make restart ENV=production` *(or `make restart` for development)*
 - Fix possible compilation/linker errors.
@@ -145,4 +138,3 @@ If you don't like how the importer [assigned](https://github.com/afska/piugba/wi
 ## Reordering songs
 
 To reorder a song at a difficulty level, the easiest way is to use a `#PIUGBA_ORDER` SSC tag to override the song's `#METER` (level). This will keep the song's level untouched and use the new order tag when sorting.
-
