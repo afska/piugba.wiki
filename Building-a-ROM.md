@@ -17,9 +17,11 @@
 # (2) Import songs
 
 - Create in `src/data/content/songs` one folder per song, including:
-  - one `.mp3` file with the **song**
+  - one `.mp3` file with the **song** (`flac`/`ogg` also work)
   - one `.png` file with the **background**
   - one `.ssc` file with the **charts**
+- *Optional:* If you want to support [background videos](https://github.com/afska/piugba-temp/wiki/Admin#background-videos), add a `src/data/content/songs/_videos` folder with `.mpg` files (`mpeg`/`mp4` also work).
+  - Each file name must much the **song** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`).
 - **Recommended:** Add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters).
 - Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
 
