@@ -6,7 +6,7 @@
 - 📂 **Extract** the ZIP file into a folder
 - 📦 **Drag and drop** a folder with StepMania/StepF2 songs to the **.bat file**
   * ⚠ The path to the folder **cannot contain space characters**
-  * ⚠ The songs folder has to be **inside** the importer folder
+  * ⚠ The songs folder has to be **inside** the importer folder (same directory as the .bat file)
 - ✔ Your **ROM** will be `piugba.out.gba`
 
 # (1) Install
