@@ -1,11 +1,11 @@
 # About piuGBA
 
+- [[Admin]]
 - [[Building a ROM]]
 - [[SSC format]]
 - [[PIUS format]]
 - [[Autoimporting songs]]
 - [[Song order]]
-- [[Admin]]
 - [[Multiplayer]]
 - [[Limitations]]
 - [[Changelog]]
