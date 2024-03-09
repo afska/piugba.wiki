@@ -3,6 +3,48 @@
 - _Don't mix versions in multiplayer sessions._
 - _Don't mix *.pius files or *.gbfs libraries from different versions._
 
+# v1.9.*
+
+![videos](https://i.imgur.com/fGGFvAj.gif)
+
+**New features:**
+- The game can now display [Background videos](https://github.com/afska/piugba/wiki/Admin#background-videos) by reading them from the flash cart's SD card! (*EverDrive* exclusive feature)
+- Added [PS/2 keyboard](https://github.com/afska/piugba/wiki/Admin#ps2-input) support via Link Port
+- Added [Rumble](https://github.com/afska/piugba/wiki/Admin#rumble) support via Link Port, for cartridges without Rumble
+- Added a *FixedVelocity* speed hack that ignores mid-game multiplier changes. Grade saving is disabled while this mod is active
+- Added more post-game content after completing challenges
+
+**Optimizations:**
+- Rearranged game loop for better usage of VDraw time
+- Moved lots of functions to IWRAM
+- Added optional [EWRAM overclock](https://github.com/afska/piugba/wiki/Admin#ewram-overclock)
+- Removed unused features from [gba-sprite-engine](https://github.com/afska/gba-sprite-engine)
+
+**Graphical improvements:**
+- You can now move the instructor's body when pressing keys in the Controls screen
+- Manually improved Home screen and Selection screen color conversion
+
+**Misc. changes:**
+- *Challenge* mode now uses *FixedVelocity*.
+- *Rumble* is now enabled by default
+- The Settings screen now shows the trigger buttons and teaches users how to enter the Admin menu
+- The *NIGHT* color filter was replaced with a new *ETHEREAL* filter, which looks nicer
+- *Pixelate* = *FIXED* will now use one less mosaic level so the life bar content is readable
+- The _A+B+START+SELECT_ combo is now ignored in multiplayer sessions (except for cancelling the song) to prevent involuntary disconnects
+- The Link Cable multiplayer has now a slightly higher timeout to handle the case where one console has background videos and the other doesn't
+
+**Build process updates:**
+- Added a `--fast` option to the importer to use async I/O (~2x faster)
+- Adding global offset support
+- Added configuration options to the portable song importer
+- The importer now forces the expected node version
+- Improved build error messages
+
+**Bugfixes:**
+- Reduced life bar's blink speed to once every 2 frames to make it more visible on some GBA displays
+- Fixed occasional audio clicks during multiplayer sessions by enabling nested interrupts for VBlank
+- Fixed occasional audio glitches during screen transitions
+
 # v1.8.*
 
 **New features:**
@@ -12,8 +54,8 @@
 **Misc. changes:**
 - *Stage Break* = *DEATH* will now display the life bar at minimum level and ignore *BAD*s in the judgement phase
 - Now the game remembers the page/song when switching between campaign and the challenge (e.g. impossible) modes
-- Bubbles in the Home Screen will 'regenerate' when leaving a submenu
-- Removed pixel blinking effect from the Home Screen
+- Bubbles in the Home screen will 'regenerate' when leaving a submenu
+- Removed pixel blinking effect from the Home screen
 
 **Optimizations:**
 - Now charts use static EWRAM to prevent crashes due to allocation failures
@@ -148,7 +190,7 @@
 - Fixed a bug where using fast-forward in training mode would cause a subsequent multiplier change to be ignored
 - _(v1.7.1)_ Fixed a bug in the importer which caused a few songs (with redundant `#WARPS` and `#BPMS:...=1000000`) to warp twice
 - _(v1.7.1)_ Fixed a glitch where the life bar could blink at max level when returning from negative to positive value
-- _(v1.7.1)_ Fixed a glitch where the controls screen was animating one of the center buttons at double speed
+- _(v1.7.1)_ Fixed a glitch where the Controls screen was animating one of the center buttons at double speed
 - _(v1.7.1)_ Adjusted the orientation of the R button sprite, which previously had its corner pointing to the left
 - _(v1.7.1)_ Adjusted the contrast of the center idle sprite, which appeared too bright on some consoles compared to other sprites
 
@@ -207,7 +249,7 @@
 
 **Graphical improvements:**
 - Improved screen transitions
-- Cleaner selection screen background (less dithering below the lights)
+- Cleaner Selection screen background (less dithering below the lights)
 
 **Bugfixes:**
 - Fixed random crash due to invalid read after winning a song
