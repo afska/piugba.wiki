@@ -7,6 +7,7 @@ Field | Type | Description
 `ARTIST` | *String* | Author of the song
 `SONGCATEGORY` | One of `ORIGINAL`, `K-POP`, `WORLD MUSIC` | Channel of the song
 `LASTSECONDHINT` | *Number* | *(Optional)* Timestamp (in seconds) when the song ends. Used when songs have a trailing silence
+`BGCHANGES` | *Custom* | *(Optional)* Used to calculate video offset (see below)
 `PIUGBA` | *Object* | *(Optional)* Custom configuration of the song. See the example below
 
 # Chart properties
@@ -62,6 +63,22 @@ Valid note types are 4th, 8th, 12th, 16th, 24th, 32nd, 48th, 64th, and 192nd. Ea
 * `3` – Hold tail
 * `F` - Fake tap
 
+### `#BGCHANGES`
+
+This can be a list of multiple videos / backgrounds, e.g.:
+
+```
+#BGCHANGES:-10000.000=black.mpg=1.000=1=0=1===CrossFade==,
+-4.100=123.mpg=1.000=0=0=0=StretchNoLoop====,
+99999=-nosongbg-=1.000=0=0=0;
+```
+
+The important parts are:
+- `123.mpg` (name of the video file, has to match the audio file name)
+- `-4.100` (video offset in **beats**). If negative, the first BPM of `#BPMS` is used to translate it to seconds. Negative means the video starts earlier (relative to song start).
+
+The rest of the fields (playback rate, effect, transitions, etc.) are ignored.
+
 # Example
 
 ```
@@ -72,6 +89,9 @@ Valid note types are 4th, 8th, 12th, 16th, 24th, 32nd, 48th, 64th, and 192nd. Ea
 #LASTSECONDHINT:99.002441;
 #SAMPLESTART:27.322994;
 #SAMPLELENGTH:15.000004;
+#BGCHANGES:-0.300=123.mpg=1.000=0=0=0=StretchNoLoop====,
+99999=-nosongbg-=1.000=0=0=0 // don't automatically add -songbackground-
+;
 
 #PIUGBA:
 APPLY_TO=101,,,
