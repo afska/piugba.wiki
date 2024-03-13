@@ -44,6 +44,8 @@
 - Reduced life bar's blink speed to once every 2 frames to make it more visible on some GBA displays
 - Fixed occasional audio clicks during multiplayer sessions by enabling nested interrupts for VBlank
 - Fixed occasional audio glitches during screen transitions
+- _(v1.9.1)_ Improved SD card reading error messages
+- _(v1.9.1)_ Fixed a glitch where Rumble would remain enabled after failing a song on a new beat
 
 # v1.8.*
 
