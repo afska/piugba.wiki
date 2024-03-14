@@ -12,6 +12,8 @@
   * Multiplayer:
     * 4 minutes and 33 seconds *(2 audio chunks per frame, 15-bit value for audio sync)*
 - **Maximum # of events per chart:** 3250
+- **Max combo**: 999
+  * *Beyond 999, the game will continue to add to the score without displaying a higher combo number.*
 - **Unsupported SSC features:**
   * Negative timing segments (e.g. negative speed or bpm)
     * _Negative bpm/scroll will make the importer fail, but negative speeds are just ignored._
