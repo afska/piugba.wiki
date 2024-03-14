@@ -1,7 +1,7 @@
 **piuGBA** has the following limitations:
 
 - **Maximum on-screen arrows:**
-  * 50 arrow sprites
+  * 90 arrow sprites
   * 10 hold arrows per player
 - **Maximum songs per ROM:** 99
 - **Maximum ROM size:** 32MB
