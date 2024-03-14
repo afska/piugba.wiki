@@ -50,7 +50,7 @@ This function integrates the game with an **EverDrive** flash cart, so it reads 
 - If you downloaded a ROM that contains a video pack, you should have a `piuGBA_videos` folder.
   * Put the `piuGBA_videos` folder in the root of your SD card.
     * Make sure the file system is **FAT32**.
-    * You can hide it so it doesn't appear in the EverDrive menu.
+    * You can hide the folder so it doesn't appear in the EverDrive menu.
   * Enable **Background videos** in the Admin Menu.
 - If you are the ROM creator, you put video files in a `_videos` folder inside your songs folder.
   * Each file name must match the **song** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`).
