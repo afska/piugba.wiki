@@ -53,7 +53,7 @@ This function integrates the game with an **EverDrive** flash cart, so it reads 
     * You can hide the folder so it doesn't appear in the EverDrive menu.
   * Enable **Background videos** in the Admin Menu.
 - If you are the ROM creator, you put video files in a `_videos` folder inside your songs folder.
-  * Each file name must match the **song** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`).
+  * Each file name must match the **audio file** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`).
   * Run `make import VIDEOENABLE=true`, which will create the `piuGBA_videos` folder with the processed files.
   * You should distribute the `piuGBA_videos` folder with your ROM.
 
