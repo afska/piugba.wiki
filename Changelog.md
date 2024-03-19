@@ -45,7 +45,7 @@
 - Fixed occasional audio clicks during multiplayer sessions by enabling nested interrupts for VBlank
 - Fixed occasional audio glitches during screen transitions
 
-**Patches::**
+**Patches:**
 - _(v1.9.1)_ Improved SD card reading error messages
 - _(v1.9.1)_ Fixed a glitch where Rumble would remain enabled after failing a song on a new beat
 
@@ -70,7 +70,7 @@
 - Fixed a bug with the random number generator that was causing the last value of a range to be ignored
 - Fixed a glitch where the user could enter the "Audio lag" option and navigate to the previous/next option during the transition
 
-**Patches::**
+**Patches:**
 - _(v1.8.1)_ Added small fixes and adjustments to the new challenge mode
 - _(v1.8.2)_ The Wireless Adapter is now put in low consumption mode when not in use
 - _(v1.8.3)_ General system stability improvements to enhance the user's experience 😅
@@ -195,7 +195,7 @@
 - Fixed a bug where pixel blinks in level selection were not synchronized correctly during multiplayer sessions
 - Fixed a bug where using fast-forward in training mode would cause a subsequent multiplier change to be ignored
 
-**Patches::**
+**Patches:**
 - _(v1.7.1)_ Fixed a bug in the importer which caused a few songs (with redundant `#WARPS` and `#BPMS:...=1000000`) to warp twice
 - _(v1.7.1)_ Fixed a glitch where the life bar could blink at max level when returning from negative to positive value
 - _(v1.7.1)_ Fixed a glitch where the Controls screen was animating one of the center buttons at double speed
@@ -214,7 +214,7 @@
 - *Decolorize* mod now also mutates life bars
 - Fixed arrow holders blinking one frame late
 
-**Patches::**
+**Patches:**
 - _(v1.6.1)_ Fixed small glitch where fake taps were displaying the wrong tile
 
 # v1.5.*
@@ -232,7 +232,7 @@
 - Fixed glitch when confirming a song selection while crossing a page
 - Fixed admin menu key combo handling
 
-**Patches::**
+**Patches:**
 - _(v1.5.1)_ Fixed random crash in wireless multiplayer sessions due to audio DMA conflicts with serial IRQs
 - _(v1.5.1)_ Fixed wireless multiplayer slowdowns by moving time-critical code to IWRAM
 - _(v1.5.2)_ Fixed graphical glitch when the initial multiplier is set to 6x
