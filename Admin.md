@@ -49,6 +49,7 @@ If your flash cart turns a LED on when the game is saving (such as the _EverDriv
 This function integrates the game with an **EverDrive** flash cart, so it reads background videos directly from the SD card. Here's how it works:
 - If you downloaded a ROM that contains a video pack, you should have a `piuGBA_videos` folder.
   * Put the `piuGBA_videos` folder in the root of your SD card.
+    * Use an SD card with at least UHS-I speed for optimal performance.
     * Make sure the file system is **FAT32**.
     * You can hide the folder so it doesn't appear in the EverDrive menu.
   * Enable **Background videos** in the Admin Menu.
