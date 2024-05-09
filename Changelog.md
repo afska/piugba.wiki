@@ -1,14 +1,44 @@
 ### Compatibility
 - _New versions are compatible with old savefiles._
+  * _(some settings might be reset after upgrading)_
 - _Don't mix versions in multiplayer sessions._
 - _Don't mix *.pius files or *.gbfs libraries from different versions._
 
-# v1.9.*
+# v1.10.*
 
-![videos](https://i.imgur.com/fGGFvAj.gif)
+![hq](https://i.imgur.com/9D3H3DO.gif)
 
 **New features:**
-- The game can now display [Background videos](https://github.com/afska/piugba/wiki/Admin#background-videos) by reading them from the flash cart's SD card! (*EverDrive* exclusive feature)
+- The game can now play [High-quality audio](https://github.com/afska/piugba/wiki/Admin#hq-audio--video) by reading uncompressed PCM files from the flash cart's SD card!
+- Added support for _EZ Flash Omega_ flash carts when using **Background videos** and **High-quality audio**
+- Added support for SD cards formatted in exFAT
+- Added *Modern* theme
+- Added *Rewind* functionality to *Training mode*, useful to practice difficult parts
+- Added [Rumble options](https://github.com/afska/piugba/wiki/Admin#rumble-options)
+- Added [Global offset](https://github.com/afska/piugba/wiki/Admin#configuring-song-offsets-in-arcade-modes) option
+
+**Graphical improvements:**
+- Important sprite rework, supporting multiple themes
+- Added scaling effect to in-game score
+- Added scaling effect to Stage Break animation
+- Added scaling effect to S grades
+
+**Misc. changes:**
+- Improved handling of SELECT key to quit multiplayer sessions
+- Adjusted fade time when confirming songs
+- *Background blink* can now be disabled in multiplayer
+- Multiplayer battles can now be tied
+
+**Build process updates:**
+- Added OPUS and JPEG support to the importer
+
+**Bugfixes:**
+- Fixed pending audio glitches (e.g. when navigating to the next page after confirming a song)
+
+# v1.9.*
+
+**New features:**
+- The game can now display [Background videos](https://github.com/afska/piugba/wiki/Admin#hq-audio--video) by reading them from the flash cart's SD card! (_EverDrive_ exclusive feature)
 - Added [PS/2 keyboard](https://github.com/afska/piugba/wiki/Admin#ps2-input) support via Link Port
 - Added [Rumble](https://github.com/afska/piugba/wiki/Admin#rumble) support via Link Port, for cartridges without Rumble
 - Added a *FixedVelocity* speed hack that ignores mid-game multiplier changes. Grade saving is disabled while this mod is active
@@ -150,7 +180,7 @@
 - Pressing L and R in menus now lets the player change the option in any direction
 - You can now exit any menu using either *START* or *SELECT*
 - Finishing the game now takes user to the updated Home screen
-- Rumble is now disabled during fast-forward (Training Mode)
+- Rumble is now disabled during fast-forward (Training mode)
 - *SUDDEN_DEATH* was renamed to *DEATH*
 - The *FAST* Background blink mode was removed
 - The keys tutorial was moved from song 1 to song 0
@@ -193,7 +223,7 @@
 - Fixed a bug where other player's *WARP*s were causing the local screen to blink using the pixel effect
 - Fixed a bug where multiplier changes were not synchronized correctly in multiplayer sessions
 - Fixed a bug where pixel blinks in level selection were not synchronized correctly during multiplayer sessions
-- Fixed a bug where using fast-forward in training mode would cause a subsequent multiplier change to be ignored
+- Fixed a bug where using fast-forward in Training mode would cause a subsequent multiplier change to be ignored
 
 **Patches:**
 - _(v1.7.1)_ Fixed a bug in the importer which caused a few songs (with redundant `#WARPS` and `#BPMS:...=1000000`) to warp twice
