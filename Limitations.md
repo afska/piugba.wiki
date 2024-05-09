@@ -1,7 +1,7 @@
 **piuGBA** has the following limitations:
 
 - **Maximum on-screen arrows:**
-  * 90 arrow sprites
+  * 80 arrow sprites
   * 10 hold arrows per player
 - **Max combo**: 999
   * *Beyond 999, the game will continue to add to the score without displaying a higher combo number.*
