@@ -66,7 +66,7 @@ This function integrates the game with a flash cart, so it reads **high-quality 
 
 🤝 **Flash cart compatibility**:
 - _EverDrive GBA X5_: ✔️ Tested and working.
-- _EverDrive Mini_: ✔️  Tested and working.
+- _EverDrive GBA Mini_: ✔️  Tested and working.
 - _EZ Flash Omega Definitive Edition_: ✔️  Tested and working.
 - _EZ Flash Omega_: ⚠️ Not tested; some users have reported failures with SD cards that are slower than recommended. There are no reports confirming whether it works at all with the recommended SD card.
 
