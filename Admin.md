@@ -64,13 +64,13 @@ This function integrates the game with a flash cart, so it reads **high-quality 
 ⚠ When using the _EZ Flash Omega_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
   * This means, if you don't add the `piuGBA_audio` folder, you will see an error message when trying to load a song.
 
-🤝 **Compatible flash carts** are:
-- _EverDrive GBA X5_
-- _EverDrive GBA Mini_
-- _EZ Flash Omega_
-- _EZ Flash Omega Definitive Edition_
+🤝 **Flash cart compatibility**:
+- _EverDrive GBA X5_: ✔️ Tested and working.
+- _EverDrive GBA Mini_: ❓ Not tested, but it should work.
+- _EZ Flash Omega Definitive Edition_: ✔️  Tested and working.
+- _EZ Flash Omega_: ⚠️ Not tested; some players reported that it didn’t work when using slower than recommended SD cards. There are no reports confirming it works, even with the recommended card.
 
-(tested with a 128GB microSD card)
+(everything was tested with a 128GB microSD card)
 
 ## EWRAM overclock
 
