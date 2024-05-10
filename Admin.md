@@ -55,13 +55,13 @@ This function integrates the game with a flash cart, so it reads **high-quality 
     * You can **hide** the folders so they don't appear in the flash cart menu.
     * **All files are optional**: If a file is missing, the game will use a static image (in case of _background videos_) or default audio (in case of _high-quality audio_).
   * Enable **HQ (audio / video)** in the Admin Menu.
-  * ⚠ _If you use an EZ Flash Omega, refer to the **warning** below_.
+  * ⚠ _If you use an EZ Flash Omega/OmegaDE, refer to the **warning** below_.
 - If you are **the ROM creator**, you put video files in a `_videos` folder inside your songs folder.
   * Each file name must match the **audio file** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`).
   * Run `make import HQAUDIOENABLE=true VIDEOENABLE=true`, which will generate the `piuGBA_audios` and `piuGBA_videos` folders with the processed files.
   * You should distribute the generated folders with your ROM.
 
-⚠ When using the _EZ Flash Omega_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
+⚠ When using the _EZ Flash Omega/OmegaDE_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
   * This means, if you don't add the `piuGBA_audio` folder, you will see an error message when trying to load a song.
 
 🤝 **Flash cart compatibility**:
