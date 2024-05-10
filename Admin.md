@@ -133,7 +133,7 @@ To do it, hold **START** + **SELECT** right after you confirm the song (while th
 ## Conflicts
 
 Due to hardware limitations, some options conflict with others:
-- On _EZ Flash Omega_:
+- On _EZ Flash Omega/OmegaDE_:
   * _Background videos_ will be temporarily disabled during _Multiplayer mode_ or _Training mode_.
   * _High-quality audio_ won't be available on menus or outside normal gameplay.
 - _High-quality audio_ won't be used on _Multiplayer mode_ or when _Training mode_ is active.
