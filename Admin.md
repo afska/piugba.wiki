@@ -68,7 +68,7 @@ This function integrates the game with a flash cart, so it reads **high-quality 
 - _EverDrive GBA X5_: ✔️ Tested and working.
 - _EverDrive GBA Mini_: ✔️  Tested and working.
 - _EZ Flash Omega Definitive Edition_: ✔️  Tested and working.
-- _EZ Flash Omega_: ⚠️ Some users have reported failures (black screen / mount error) with this card. Unfortunately, only the _Definitive Edition_ seems to work.
+- _EZ Flash Omega_: ❌ Some users have reported failures (black screen / mount error) with this card. Unfortunately, only the _Definitive Edition_ seems to work.
 
 (everything was tested with a 128GB microSD card)
 
