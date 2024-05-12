@@ -47,7 +47,7 @@ _(aka HQ mode)_
 
 ![hq](https://i.imgur.com/9D3H3DO.gif)
 
-This function integrates the game with a flash cart, so it reads **high-quality audio** and **background videos** directly from the SD card.
+This function integrates the game with a flash cart (see supported cartridges below), so it reads **high-quality audio** and **background videos** directly from the SD card.
 - If you **downloaded a ROM** that contains an audio/video pack, you should have two folders.
   * Put the `piuGBA_audios` and `piuGBA_videos` folders in the **root of your SD card**.
     * Use at least a **UHS-I U3 A2 V30 card** (e.g. _SanDisk Extreme_ <img src="https://github.com/afska/piugba/assets/1631752/594cc9aa-e4e4-48a7-a0c2-01f2e5092f5c" alt="uhs3" width="16" height="14"> <img src="https://github.com/afska/piugba/assets/1631752/32216421-84ee-4edf-93ae-c31d620c0dd1" alt="a2" width="24" height="16"> <img src="https://github.com/afska/piugba/assets/1631752/889d841a-92c3-4ece-a666-fc200c91929a" alt="v30" width="32" height="16">) for optimal performance.
