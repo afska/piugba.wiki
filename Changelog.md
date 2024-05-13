@@ -10,7 +10,7 @@
 
 **New features:**
 - The game can now play [High-quality audio](https://github.com/afska/piugba/wiki/Admin#hq-audio--video) by reading uncompressed PCM files from the flash cart's SD card!
-- Added support for _EZ Flash Omega_ flash carts when using **Background videos** and **High-quality audio**
+- Added support for _EZ Flash Omega Definitive Edition_ flash carts when using **Background videos** and **High-quality audio**
 - Added support for SD cards formatted in exFAT
 - Added *Modern* theme
 - Added *Rewind* functionality to *Training mode*, useful to practice difficult parts
