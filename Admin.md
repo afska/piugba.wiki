@@ -72,7 +72,7 @@ This function integrates the game with a flash cart, so it reads **high-quality 
 
 (everything was tested with a 128GB microSD card)
 
-### EZ Flash Omega Patch
+### EZ Flash Omega patch
 
 Regular _EZ Flash Omega_ users need to patch the ROM in order to use HQ mode. If you have the _Definitive Edition_, you don't need this!
 
