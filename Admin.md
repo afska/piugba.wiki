@@ -65,8 +65,8 @@ This function integrates the game with a flash cart, so it reads **high-quality 
   * This means, if you don't add the `piuGBA_audio` folder, you will see an error message when trying to load a song.
 
 🤝 **Flash cart compatibility**:
-- _EverDrive GBA X5_: ✔️ Tested and working.
 - _EverDrive GBA Mini_: ✔️  Tested and working.
+- _EverDrive GBA X5_: ✔️ Tested and working.
 - _EZ Flash Omega Definitive Edition_: ✔️  Tested and working.
 - _EZ Flash Omega_: ⚠️ Works, but patching is required, see below.
 
