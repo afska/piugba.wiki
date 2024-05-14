@@ -1,15 +1,15 @@
 # About piuGBA
 
-- [[Admin]]
-- [[Multiplayer]]
-- [[Building a ROM]]
-- [[SSC format]]
-- [[PIUS format]]
-- [[Autoimporting songs]]
-- [[Song order]]
-- [[Limitations]]
-- [[Changelog]]
+- [[Admin]]: How to use advanced in-game options and hardware integrations.
+- [[Multiplayer]]: How to use multiplayer modes.
+- [[Building a ROM]]: How to build a ROM with your own songs.
+- [[SSC format]]: SSC format description.
+- [[PIUS format]]: PIUS format (compiled SSC files) description.
+- [[Autoimporting songs]]: Campaign Mode documentation about difficulty levels.
+- [[Song order]]: Campaign Mode documentation about song order.
+- [[Limitations]]: A comprehensive list of all game limitations.
+- [[Changelog]]: The version history.
 
 # About PIU
-- [[Scoring system]]
-- [[Scroll speed]]
+- [[Scoring system]]: How PIU scores work.
+- [[Scroll speed]]: How PIU scroll speed works.
