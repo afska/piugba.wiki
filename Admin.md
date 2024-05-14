@@ -55,22 +55,37 @@ This function integrates the game with a flash cart, so it reads **high-quality 
     * You can **hide** the folders so they don't appear in the flash cart menu.
     * **All files are optional**: If a file is missing, the game will use a static image (in case of _background videos_) or default audio (in case of _high-quality audio_).
   * Enable **HQ (audio / video)** in the Admin Menu.
-  * ⚠ _If you use an EZ Flash Omega Definitive Edition, refer to the **warning** below_.
+  * ⚠ _If you use an EZ Flash Omega/OmegaDE, refer to the **warning** below_.
 - If you are **the ROM creator**, you put video files in a `_videos` folder inside your songs folder.
   * Each file name must match the **audio file** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`).
   * Run `make import HQAUDIOENABLE=true VIDEOENABLE=true`, which will generate the `piuGBA_audios` and `piuGBA_videos` folders with the processed files.
   * You should distribute the generated folders with your ROM.
 
-⚠ When using the _EZ Flash Omega Definitive Edition_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
+⚠ When using the _EZ Flash Omega/OmegaDE_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
   * This means, if you don't add the `piuGBA_audio` folder, you will see an error message when trying to load a song.
 
 🤝 **Flash cart compatibility**:
 - _EverDrive GBA X5_: ✔️ Tested and working.
 - _EverDrive GBA Mini_: ✔️  Tested and working.
 - _EZ Flash Omega Definitive Edition_: ✔️  Tested and working.
-- _EZ Flash Omega_: ❌ Some users have reported failures (black screen / mount error) with this flash cart. Unfortunately, only the _Definitive Edition_ seems to work.
+- _EZ Flash Omega_: ⚠️ Works, but patching is required, see below.
 
 (everything was tested with a 128GB microSD card)
+
+### EZ Flash Omega Patch
+
+Regular _EZ Flash Omega_ users need to patch the ROM in order to use HQ mode. If you have the _Definitive Edition_, you don't need this!
+
+- Download the files named `piugba.ezfo.full.prod.ips` and `piugba.ezfo.arcade.prod.ips` from the [GitHub release](https://github.com/afska/piugba/releases). 
+- Go to https://afska.github.io/RomPatcher.js
+- Select the ROM you want to patch.
+- Select the appropriate patch file (if it's a Campaign ROM, use the `full` variant; if not, use the `arcade` variant).
+- Download the patched ROM.
+
+If the patch was applied correctly, you'll see an `[EZFO]` label under the version number in the Admin Menu.
+This patch sets the ROM speed a bit slower and removes automatic save backup so the cartridge doesn't crash when using HQ mode. The only two issues/consequences of this are:
+- You might experience some audio popping.
+- **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and exit to the song selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
 
 ## EWRAM overclock
 
