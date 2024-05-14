@@ -4,7 +4,7 @@
 - [[Multiplayer]]: How to use multiplayer modes.
 - [[Building a ROM]]: How to build a ROM with your own songs.
 - [[SSC format]]: SSC format description.
-- [[PIUS format]]: PIUS format (compiled SSC files) description.
+- [[PIUS format]]: PIUS (_compiled SSC files_) format description.
 - [[Autoimporting songs]]: Campaign Mode documentation about difficulty levels.
 - [[Song order]]: Campaign Mode documentation about song order.
 - [[Limitations]]: A comprehensive list of all game limitations.
