@@ -95,7 +95,7 @@ Activating *HQ mode* will also enable *EWRAM overclock*, as it's required for ru
 
 ⚠️ This won't cause any effect on a *GB Micro* or *NDS*. It won't crash, but the overclock won't be applied either so videos might cause lag on multiplayer.
 
-⚠️ A very small percentage of GBA SPs can crash using this setting, and thus, *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`.
+⚠️ A very small percentage of GBA SPs can crash using this setting, and thus, *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and always backup your save file.
 
 ## PS/2 input
 
