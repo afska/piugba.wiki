@@ -91,7 +91,7 @@ This patch sets the ROM speed a bit slower and removes automatic save backup so 
 
 This pushes the GBA's external RAM to its **fastest speed**, which could potentially help when running more extreme charts. While not necessary for standard gameplay, this feature future-proofs the game for upcoming, more complex content.
 
-Activating *HQ mode* will also enable *EWRAM overclock*, as it's required for running videos and multiplayer code simultaneously.
+Activating *HQ mode* will also force *EWRAM overclock*, as it's required for running videos and multiplayer code simultaneously.
 
 ⚠️ This won't cause any effect on a *GB Micro* or *NDS*. It won't crash, but the overclock won't be applied either so videos might cause lag on multiplayer.
 
