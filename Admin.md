@@ -93,7 +93,7 @@ This pushes the GBA's external RAM to its **fastest speed**, which could potenti
 
 Activating *HQ mode* will also force *EWRAM overclock*, as it's required for running videos and multiplayer code simultaneously.
 
-⚠️ This won't cause any effect on a *GB Micro* or *NDS*. It won't crash, but the overclock won't be applied either so videos might cause lag on multiplayer.
+⚠️ This won't cause any effect on a *GB Micro*. It won't crash, but the overclock won't be applied either so videos might cause lag on multiplayer.
 
 ⚠️ A very small percentage of GBA SPs can crash using this setting, and thus, *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and always backup your save file.
 
