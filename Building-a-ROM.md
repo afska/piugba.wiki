@@ -151,4 +151,4 @@ To reorder a song at a difficulty level, the easiest way is to use a `#PIUGBA_OR
 
 ## Bonus songs (remixes)
 
-You can put bonus songs in a folder named `_bonus` inside your regular `songs` folder, and these will be available after finishing the *DeathMix* challenge.
+You can put bonus songs in a folder named `_bonus` inside your regular `songs` directory, and these will be available after finishing the *DeathMix* challenge.
