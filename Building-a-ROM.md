@@ -137,7 +137,7 @@ The import script generates a list with all the songs and their assigned levels,
 
 By default, it makes the last song of each level a "boss fight", setting the BOSS channel and adding some mods. You can customize your ROM by disabling auto-bosses (`make import BOSS=false`) and adding the tags by yourself.
 
-You need to use the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/afska/piugba/wiki/SSC-format#example). The message will be shown before the song and all the mods will be applied **only in Campaign mode**.
+To do it manually, you need to use the custom `#PIUGBA` SSC tag. See the example in [SSC format](https://github.com/afska/piugba/wiki/SSC-format#example). The message will be shown before the song and all the mods will be applied **only in Campaign mode**.
 
 ## Reassigning levels
 
