@@ -76,7 +76,7 @@ If a song doesn't feel right or you're getting too many *greats*/*goods* instead
 
 - Enable **Offset editing** in the [Admin menu](https://github.com/afska/piugba/wiki/Admin).
 - Use SELECT + L/R on the Song Selection screen to adjust the chart offset, which will be recorded in the save file. In this mode, you can see which charts have different offsets, as they are labeled as 'a', 'b', etc. If the charts are labeled as '!', it means that they all have the same offset.
-- Once all charts feel OK, create a file called `offsets.pofs` file in the songs' directory, with the following format:
+- Once all charts feel OK, create a file called `offsets.pofs` file in the `songs` directory, with the following format:
 
 ```
 SoNg TiTlE 1[s13]=-40
