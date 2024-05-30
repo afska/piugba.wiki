@@ -117,7 +117,7 @@ If you don't feel like writing the `offsets.pofs` file manually, you can dump yo
 node scripts/importer/src/helpers/dumpOffsetsFromSaveFile.js
 ```
 
-It will print the offset corrections automatically, based on your custom offsets.
+It will print the offset corrections automatically, based on your custom offsets, so you can copy that to `offset.pofs`.
 
 ## Hard way (editing SSC files manually)
 
