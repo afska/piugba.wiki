@@ -21,7 +21,7 @@
   - one `.png` file with the **background**
   - one `.ssc` file with the **charts**
 - *Optional:* If you want to support [background videos](https://github.com/afska/piugba/wiki/Admin#hq-audio--video), add a `src/data/content/songs/_videos` folder with `.mpg` files (`mpeg`/`mp4` also work)
-  - Each file name must match the **song** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`)
+  - Each file name must match the **audio file** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`)
 - **Recommended:** Add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters)
 - Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
   - _To include high-quality audio, add `HQAUDIOENABLE=true`_
