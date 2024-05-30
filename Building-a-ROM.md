@@ -111,7 +111,7 @@ the song[s18]=-100
 
 ### Automatic offsets.pofs
 
-If you don't feel like writing the `offsets.pofs` file manually, you can dump your save file to your songs directory as `offsets.sav` and run:
+If you don't feel like writing the `offsets.pofs` file manually, you can dump your save file to your `songs` directory as `offsets.sav` and run:
 
 ```
 node scripts/importer/src/helpers/dumpOffsetsFromSaveFile.js
