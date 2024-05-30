@@ -54,7 +54,7 @@ Next time you run `make import`, it'll reuse that file and the generated ROM wil
     * This will generate a folder with *compiled sprites*, located at `src/data/content/_compiled_sprites`
 - Compile/package the game:
   * `make restart ENV=production` *(or `make restart` for development)*
-- Fix possible compilation/linker errors.
+- Fix possible compilation/link errors, though this should not happen if you used the exact versions of everything mentioned in the README file.
 
 # Arcade builds
 
