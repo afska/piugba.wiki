@@ -56,10 +56,11 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
     * ![microSD](https://github.com/afska/piugba/assets/1631752/f543aa52-a830-4f44-9232-bf93f9021868)
   * You can **hide** the folders so they don't appear in the flash cart menu.
   * **All files are optional**: If a file is missing, the game will use a static image (in case of _background videos_) or default audio (in case of _high-quality audio_).
-- **Backup** your save file :)
+- **Backup** your save file 🙂
 - Enable **HQ (audio / video)** in the Admin Menu.
 - ⚠ When using the _EZ Flash Omega/OmegaDE_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
   * This means, if you don't add the `piuGBA_audio` folder, you will see an error message when trying to load a song.
+- ⚠ If you use the regular _EZ Flash Omega_ cartridge (not the _Definitive Edition_), keep reading!
 
 🤝 **Flash cart compatibility**:
 - _EverDrive GBA Mini_: ✔️  Tested and working.
@@ -71,7 +72,7 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
 
 ### EZ Flash Omega patch
 
-Regular _EZ Flash Omega_ users need to patch the ROM in order to use HQ mode. If you have the _Definitive Edition_, you don't need this!
+Regular _EZ Flash Omega_ users need to patch the ROM in order to use *HQ mode*. If you have the _Definitive Edition_, you don't need this!
 
 - Download the files named `piugba.ezfo.full.prod.ips` and `piugba.ezfo.arcade.prod.ips` from the [GitHub release](https://github.com/afska/piugba/releases). 
 - Go to https://afska.github.io/RomPatcher.js
@@ -80,7 +81,7 @@ Regular _EZ Flash Omega_ users need to patch the ROM in order to use HQ mode. If
 - Download the patched ROM.
 
 If the patch was applied correctly, you'll see an `[EZFO]` label under the version number in the Admin Menu.
-This patch sets the ROM speed a bit slower and removes automatic save backup so the cartridge doesn't crash when using HQ mode. The only two issues/consequences of this are:
+This patch sets the ROM speed a bit slower and removes automatic save backup so the cartridge doesn't crash when using *HQ mode*. The only two issues/consequences of this are:
 - You might experience some audio popping.
 - **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and exit to the song selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
 
@@ -88,11 +89,11 @@ This patch sets the ROM speed a bit slower and removes automatic save backup so 
 
 This pushes the GBA's external RAM to its **fastest speed**, which could potentially help when running more extreme charts. While not necessary for standard gameplay, this feature future-proofs the game for upcoming, more complex content.
 
-Activating *HQ mode* will also force *EWRAM overclock*, as it's required for running videos and multiplayer code simultaneously.
+Activating *HQ mode* will also force *EWRAM overclock*, providing a bit of extra CPU time to ensure smooth performance.
 
-⚠️ This won't cause any effect on a *GB Micro*. It won't crash, but the overclock won't be applied either so videos might cause lag on multiplayer.
+⚠️ This won't cause any effect on a *GB Micro*. It won't crash, but the overclock won't be applied either, so *HQ mode* might lag depending on the card and how you use the game (for example, multiplayer requires more CPU).
 
-⚠️ A very small percentage of *GBA SPs* can crash using this setting, and thus, *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and always backup your save file.
+⚠️ A very small percentage of *GBA SPs* can crash using this setting, and thus, *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and **always backup your save file**.
 
 ## PS/2 input
 
@@ -151,7 +152,6 @@ Due to hardware limitations, some options conflict with others:
   * _Background videos_ will be temporarily disabled during _Multiplayer mode_ or _Training mode_.
   * _High-quality audio_ won't be available on menus or outside normal gameplay.
 - _High-quality audio_ won't be used on _Multiplayer mode_ or when _Training mode_ is active.
-- _Background videos_ might lag on the _GB Micro_ when using _Multiplayer mode_.
 - _Cartridge Rumble_ may not work when _HQ mode_ is active; flash carts don't like this.
 - _SRAM LED Blink_ won't work when _HQ mode_ is active; the LED will be always ON since the GBA will be accessing the _SD card_ at all times.
 - _Link Port (I/O)_ integrations (like Blink or Rumble) won't work on _Multiplayer mode_, as the Link Port will be used for communication.
