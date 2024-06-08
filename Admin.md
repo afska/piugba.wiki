@@ -93,7 +93,7 @@ Activating *HQ mode* will also force *EWRAM overclock*, providing a bit of extra
 
 ⚠️ This won't cause any effect on a *GB Micro*. It won't crash, but the overclock won't be applied either, so *HQ mode* might lag depending on the card and how you use the game (for example, multiplayer requires more CPU).
 
-⚠️ A very small percentage of *GBA SPs* can crash using this setting, and thus, *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and **always backup your save file**.
+💥 A very small percentage of *GBA SPs* can crash using this setting, and thus, *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and **always backup your save file**.
 
 ## PS/2 input
 
