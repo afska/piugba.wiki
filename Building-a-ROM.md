@@ -26,6 +26,7 @@
 - Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
   - _To include high-quality audio, add `HQAUDIOENABLE=true`_
   - _To include background videos, add `VIDEOENABLE=true`_
+  - These extra options will generate two folders called `piuGBA_audios` and `piuGBA_videos`. You should distribute them with your ROM (see [HQ mode](https://github.com/afska/piugba/wiki/Admin#hq-audio--video))
 
 The import process runs one song at a time, allowing users to spot errors and observe results for each track, though this method can be slow. Once you've verified everything works as expected, you can speed up the process by using `make import FAST=true`.
 
