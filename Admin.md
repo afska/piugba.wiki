@@ -58,7 +58,7 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
   * **All files are optional**: If a file is missing, the game will use a static image (in case of _background videos_) or default audio (in case of _high-quality audio_).
 - **Backup** your save file :)
 - Enable **HQ (audio / video)** in the Admin Menu.
-- ⚠ _When using the EZ Flash Omega/OmegaDE cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
+- ⚠ When using the EZ Flash Omega/OmegaDE cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
   * This means, if you don't add the `piuGBA_audio` folder, you will see an error message when trying to load a song.
 
 🤝 **Flash cart compatibility**:
