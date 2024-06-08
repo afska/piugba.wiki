@@ -58,7 +58,7 @@ typedef struct {
 } Chart;
 
 typedef struct {
-  // u32 timestampAndData;
+  u32 timestampAndData;
   /*  {
         [bit 0]      is fake (only note types)
         [bits 1-23]  timestamp (signed int)
