@@ -56,7 +56,7 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
     * ![microSD](https://github.com/afska/piugba/assets/1631752/f543aa52-a830-4f44-9232-bf93f9021868)
   * You can **hide** the folders so they don't appear in the flash cart menu.
   * **All files are optional**: If a file is missing, the game will use a static image (in case of _background videos_) or default audio (in case of _high-quality audio_).
-- **Backup** your save file 🙂
+- **Back up** your save file 🙂
 - Enable **HQ (audio / video)** in the Admin Menu.
 - ⚠ When using the _EZ Flash Omega/OmegaDE_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
   * This means, if you don't add the `piuGBA_audio` folder, you will see an error message when trying to load a song.
@@ -81,7 +81,7 @@ Regular _EZ Flash Omega_ users need to patch the ROM in order to use *HQ mode*. 
 - Download the patched ROM.
 
 If the patch was applied correctly, you'll see an `[EZFO]` label under the version number in the Admin Menu.
-This patch sets the ROM speed a bit slower and removes automatic save backup so the cartridge doesn't crash when using *HQ mode*. The only two issues/consequences of this are:
+This patch sets the ROM speed a bit slower and removes automatic save backups so the cartridge doesn't crash when using *HQ mode*. The only two issues/consequences of this are:
 - You might experience some audio popping.
 - **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and exit to the song selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
 
@@ -91,9 +91,9 @@ This pushes the GBA's external RAM to its **fastest speed**, which could potenti
 
 Activating *HQ mode* will also force *EWRAM overclock*, providing a bit of extra CPU time to ensure smooth performance.
 
-⚠️ This setting won't cause any effect on a *GB Micro*. It won't crash, but the overclock won't be applied either, so *HQ mode* might lag depending on the card and how you use the game (for example, multiplayer requires more CPU).
+⚠️ This setting won't have any effect on a *GB Micro*. It won't crash, but the overclock won't be applied either, so *HQ mode* might lag depending on the card and how you use the game (for example, multiplayer requires more CPU).
 
-💥 A very small percentage of *GBA SPs* (the latest models) can crash using this setting, and thus, *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and **always backup your save file**.
+💥 A very small percentage of *GBA SPs* (the latest models) can crash using this setting, and thus *HQ mode*. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and **always back up your save file**.
 
 ## PS/2 input
 
