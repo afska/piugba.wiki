@@ -73,13 +73,14 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
 
 Regular _EZ Flash Omega_ users need to patch the ROM in order to use *HQ mode*. If you have the _Definitive Edition_, you don't need this!
 
-- Download the files named `piugba.ezfo.full.prod.ips` and `piugba.ezfo.arcade.prod.ips` from the [GitHub release](https://github.com/afska/piugba/releases). 
+- Get the file `piugba.patches.zip` from the [GitHub release](https://github.com/afska/piugba/releases).
+  * Extract the files `patch_ezfo_hqmode.full.prod.ips` and `patch_ezfo_hqmode.arcade.prod.ips`
 - Go to https://afska.github.io/RomPatcher.js
 - Select the ROM you want to patch.
 - Select the appropriate patch file (if it's a Campaign ROM, use the `full` variant; if not, use the `arcade` variant).
 - Download the patched ROM.
 
-If the patch was applied correctly, you'll see an `[EZFO]` label under the version number in the Admin Menu.
+If the patch was applied correctly, you'll see an `[EZFO: HQMODE]` label under the version number in the Admin Menu.
 This patch sets the ROM speed a bit slower and removes automatic save backups so the cartridge doesn't crash when using *HQ mode*. The only two issues/consequences of this are:
 - You might experience some audio popping.
 - **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and exit to the song selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
