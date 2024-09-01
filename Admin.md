@@ -114,7 +114,7 @@ Yes, you can connect a **PS/2 keyboard** to your GBA and play using it. Here's a
 - In *Single* mode, any pad will work
 - Start is mapped to **enter** and **numpad +**
 - Select is mapped to **backspace** and **numpad -**
-- Soft reset is mapped to **esc** and **supr**
+- Soft reset is mapped to **esc** and **delete**
 - On Training mode, you can use **left** to slow down, **right** to speed up, **up** for fast-forward, and **down** for rewind
 
 > Using an external keyboard can introduce a bit of _input lag_. Make sure to calibrate the audio in the Settings menu.
