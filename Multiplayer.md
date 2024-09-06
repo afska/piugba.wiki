@@ -2,7 +2,7 @@
 - When using a **Link Cable**, the console with the _1P end_ of the cable will be the host. **The host always selects the song**.
 - When using **Wireless Adapters**, the consoles connect to each other automatically.
   - If you want to play as host, hold **START** before entering a multiplayer mode (the screen will display: _Connecting... [wireless / host]_ instead of the regular message).
-  - If none of the players use the **START** button, a host is randomly picked.
+  - If none of the players uses the **START** button, a host is randomly picked.
 - Any player can abort a song by pressing **A+B+START+SELECT**.
 
 # VS mode
