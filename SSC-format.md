@@ -25,7 +25,7 @@ Field | Type | Description
 `SPEEDS` | *Quad Dictionary* | Speed factors that affect display BPM.<br><br>**Beat** =><br>**Percent** (scroll factor) =><br>**Delay** (a value of 1 will make it linearly scale from the current scroll speed to the new one in 1 beat/second) =><br>**Unit** (0 = delay is in beats, 1 = delay is in seconds)
 `TICKCOUNTS` | *Dictionary* | Affects how often a hold note will fire a combo tick. The figure will be 4 * the number (i.e. 2 means one tick every 8th note, 4 means one tick every 16th note)<br><br>**Beat** => **Multiplier**
 `STOPS` | *Dictionary* | Completely stops the scrolling and affects all the next events.<br><br>**Beat** => **Length** (in seconds)
-`DELAYS` | *Dictionary* | Same as `STOPS` (_on piuGBA_)
+`DELAYS` | *Dictionary* | Same as `STOPS` (_in piuGBA_)
 `SCROLLS` | *Dictionary* | Sets the scrolling ON or OFF, without affecting all the next events. Used to fake stops (also called "async stops").<br><br>**Beat** => **Enabled** (0 = no, 1 = yes)
 `WARPS` | *Dictionary* | Teleports to another part of the chart.<br><br>**Beat** => **Jump** (in beats)
 `FAKES` | *Dictionary* | Notes during this segment won't be counted for or against players.<br><br>**Beat** => **Length** (in beats)
