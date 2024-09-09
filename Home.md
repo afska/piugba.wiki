@@ -7,6 +7,7 @@
 - [[PIUS format]]: PIUS (_compiled SSC files_) format description.
 - [[Autoimporting songs]]: Campaign Mode documentation about difficulty levels.
 - [[Song order]]: Campaign Mode documentation about song order.
+- [[Save file]]: Details about the save file format.
 - [[Limitations]]: A comprehensive list of all game limitations.
 - [[Changelog]]: The version history.
 
