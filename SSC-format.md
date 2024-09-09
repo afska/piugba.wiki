@@ -86,7 +86,7 @@ The rest of the fields (playback rate, effect, transitions, etc.) are ignored.
 When the importer finds multiplayer note events like `XxYyZz`, a chart divider (`&`), or more than 30 "suspicious" events (arrows that are too distant to each other), it converts the chart to multiplayer. These are labeled as `;)` in the Arcade section and require using the multiplayer modes.
 
 - When using `XxYyZz` events, both players need to hit the note.
-- When using a chart divider (`&`), events are not merged, so if one player hits the note perfectly and the other doesn't, the result will be 1 PERFECT + 1 MISS, instead of 1 MISS.
+- When using a chart divider (`&`), events are not merged, so if one player hits the note perfectly and the other doesn't, the result will be 1 *PERFECT* + 1 *MISS*, instead of just 1 *MISS*.
 
 # Example
 
