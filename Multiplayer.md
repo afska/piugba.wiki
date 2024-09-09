@@ -18,4 +18,4 @@
 
 - In this mode, the players play together a Double chart and share the score.
 - Multiplier changes are shared.
-- Playing this mode is the only practical way of winning the charts labeled with **;)**, as these are exclusive co-op charts.
+- Playing this mode is the only practical way of winning the charts labeled with **;)**, as these are exclusive [co-op charts](https://github.com/afska/piugba/wiki/SSC-format#co-op-charts).
