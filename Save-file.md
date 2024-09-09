@@ -2,7 +2,7 @@
 
 ## Format
 
-The save file format has changed 999 times already, so reading [SaveFile.h](https://github.com/afska/piugba/blob/master/src/gameplay/save/SaveFile.h) will always be the most accurate option.
+The save file format has changed 999 times already, so reading [SaveFile.h](https://github.com/afska/piugba/blob/master/src/gameplay/save/SaveFile.h) will always provide the most accurate information.
 
 ## Migrations
 
