@@ -62,6 +62,8 @@ Valid note types are 4th, 8th, 12th, 16th, 24th, 32nd, 48th, 64th, and 192nd. Ea
 * `2` – Hold head
 * `3` – Hold tail
 * `F` - Fake tap
+* `X`, `Y`, `Z` - Multiplayer (co-op chart) normal note
+* `x`, `y`, `z` - Multiplayer (co-op chart) hold head
 
 ### `#BGCHANGES`
 
@@ -78,6 +80,13 @@ The important parts are:
 - `-4.100` (video offset in **beats**). If negative, the first BPM of `#BPMS` is used to translate it to seconds. Negative means the video starts earlier (relative to song start).
 
 The rest of the fields (playback rate, effect, transitions, etc.) are ignored.
+
+### Co-op charts
+
+Where the importer finds multiplayer note events like `XxYyZz`, a chart divider (`&`), or more than 30 "suspicious" events (arrows that are too distant to each other), it converts the chart to multiplayer. These are labeled as `;)` in the Arcade section and require using the multiplayer modes.
+
+- When using `XxYyZz` events, both players need to hit the note.
+- When using a chart divider (`&`), events are not merged, so if one player hits the note perfectly and the other doesn't, the result will be 1 PERFECT + 1 MISS, instead of 1 MISS.
 
 # Example
 
