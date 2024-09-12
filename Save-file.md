@@ -12,14 +12,15 @@ The **code** is a bitfield that indicates what parts of the save file were affec
 
 ```
 FEDCBA9876543210
-      ||||||||||- Settings
-      |||||||||-- Memory (selected song/difficulty)
-      ||||||||--- Campaign/Impossible progress
-      |||||||---- State (current game mode, playing state)
-      ||||||----- Arcade grades
-      |||||------ Admin settings
-      ||||------- Mods
-      |||-------- Custom offsets
-      ||--------- Migrated legacy arcade progress (v1) to current (v2)
-      |---------- DeathMix progress
+     |||||||||||- Settings
+     ||||||||||-- Memory (selected song/difficulty)
+     |||||||||--- Campaign/Impossible progress
+     ||||||||---- State (current game mode, playing state)
+     |||||||----- Arcade grades
+     ||||||------ Admin settings
+     |||||------- Mods
+     ||||-------- Custom offsets
+     |||--------- Migrated legacy arcade progress (v1) to current (v2)
+     ||---------- DeathMix progress
+     |----------- Stats
 ```
