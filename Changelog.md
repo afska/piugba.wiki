@@ -1,8 +1,75 @@
 ### Compatibility
-- _New versions are compatible with old savefiles._
-  * _(some settings might be reset after upgrading)_
-- _Don't mix versions in multiplayer sessions._
-- _Don't mix *.pius files or *.gbfs libraries from different versions._
+- New versions are compatible with old save files. Always **backup** before updating!
+  * _Some settings might be reset._
+- Don't mix versions in multiplayer sessions.
+- Don't mix *.pius files or *.gbfs libraries from different versions.
+
+# v1.11.*
+
+**New features:**
+- Rumble now works on mGBA. The new default rumble options give more consistent results with different cartridges
+- Added a *Progress* screen that displays some stats and game completion %
+- Added a *Shuffle* mode to *Arcade* builds
+- Added 4-digit support for combo and score numbers
+- Grades obtained in Campaign mode are now saved into the Arcade mode as well
+- When scrolling through Arcade mode, chart levels are now selected in a more intuitive way: the game will remember the last selected level (e.g. s19) and try to select the closest chart for each song, until the level is changed again
+- The numeric level won't be reset anymore when switching from Campaign to Arcade
+- The selected song won't be reset anymore when switching from Arcade to Campaign, if they use the same library
+- In Multiplayer VS battles:
+  * The screen now displays both players' selected levels
+  * The host and guest levels are now completely independent of each other
+- Added the song, artist, and level to Dance Grade screen for score posting
+
+**Engine improvements:**
+- Now the engine doesn't have to measure how many frames each beat takes, it receives that information via the importing process. This makes rumble work immediately after any BPM change, instead of having to wait 1 beat to start
+- Improved PS/2 input key handling by making each keypress event last at least one frame
+- Adjusted audio lag corrections when using the rate mod (better measure)
+
+**Graphical improvements:**
+- Updated text font by adding borders
+- Added fire animation to Boss channel
+- Added alternative Dance Break sprites for *Modern* theme
+- Improved original Dance Break sprites in *Classic* theme
+
+**Misc. changes:**
+- The numbers below the Selection screen now indicate the selected song instead of the total game progress
+- In *Training mode*, using rewind when no point is saved now saves a first rewind point
+- Renamed "Link Cable" to "Link Adapter" in the co-op message to also include Wireless Adapter support
+- Renamed "Connecting..." with more clear instructions for multiplayer
+- Holding *L* when entering a multiplayer mode will now force cabled mode
+- Holding *R* when entering a multiplayer mode will now force wireless host mode
+- EWRAM overclock is now independent from HQ mode, as it can crash on some GBA SP units
+- In-game actions like changing the multiplier or using the *Training mode* hotkeys now display a more obvious hint
+- The screen now turns black during soft reset
+- Updated foreground palette colors for Double
+- Improved random seeding process
+
+**Optimizations:**
+- Now the importer LZ77 compresses all backgrounds, saving ~1.5 MB for extra songs
+- The engine now uses 26 KB less of static EWRAM
+- Reducing life bar rendering CPU usage
+- Updated [gba-link-connection](https://github.com/afska/gba-link-connection) to v7.0.1
+- Updated [libugba](https://github.com/AntonioND/libugba) to v0.3.0
+
+**Build process updates:**
+- The portable song importer now supports spaces in paths and dragging from any location
+- Added containerized builds with Docker, which simplifies a lot the building process
+- Partial builds are now working again
+- The importer now shows the right total value when importing bonus songs
+- Added mGBA logs support in development
+- Added profiling functions in development
+- Switched to a more portable Makefile for Linux builds
+- Empty builds now display their build variant
+- The `MODE=manual` importer option was removed
+
+**Bugfixes:**
+- Fixed false negative in _EverDrive_ detection (HQ mode)
+- Fixed a graphical glitch where the game would show sprites and text in inconsistent state when using HQ audio and a slow microSD card
+- Removed VBlank wait on Selection scene if Double charts are selected (fixes audio glitches)
+- The multiplayer screen now ensures the Wireless Adapter is gracefully deactivated (put in low consumption mode), disallowing the soft reset combo
+- Multiplayer code now behaves correctly if the send buffer is full, which is very unlikely, but just in case
+- Fixed a bug related to soft reset behaving weirdly after losing a challenge
+- Fixed a rare bug in the `patch_ezfo_hqmode` version where the game wouldn't store the custom offsets for Double charts after saving
 
 # v1.10.*
 
@@ -82,12 +149,12 @@
 # v1.8.*
 
 **New features:**
-- Added a new challenge mode when completing the campaign mode 👀
+- Added a new challenge mode when completing the Campaign mode 👀
 - Arcade modes now store Dance Grades by index instead of by level. This allows saving different scores for charts that have the same numeric level (e.g. `s19-a`, `s19-b`)
 
 **Misc. changes:**
 - *Stage Break* = *DEATH* will now display the life bar at minimum level and ignore *BAD*s in the judgement phase
-- Now the game remembers the page/song when switching between campaign and the challenge (e.g. impossible) modes
+- Now the game remembers the page/song when switching between Campaign and the Challenge (e.g. Impossible) modes
 - Bubbles in the Home screen will 'regenerate' when leaving a submenu
 - Removed pixel blinking effect from the Home screen
 
@@ -203,7 +270,7 @@
 - Song screen
   - Fake *HOLD_FILL* notes now look fake (dedicated sprite)
 - Home screen
-  - Increased demo chart complexity when some of the campaign modes are completed
+  - Increased demo chart complexity when some of the Campaign modes are completed
 - Multiplayer/Connecting screen
   - Added a 'transmitting' animated icon
 - Selection screen
