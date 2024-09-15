@@ -80,11 +80,12 @@ typedef struct {
 Event | param | param2 | param3
 --- | --- | --- | ---
 `HOLD_START` | hold length in ms (or 0) | - | -
-`SET_TEMPO` | bpm | scroll bpm change (\*1) | autovelocity factor (\*2)
+`SET_TEMPO` | bpm and duration (\*1) | scroll bpm change (\*2) | autovelocity factor (\*3)
 `SET_TICKCOUNT` | tick count | - | -
-`STOP` | stop length in ms | async (1 or 0) | async stopped time (\*3)
+`STOP` | stop length in ms | async (1 or 0) | async stopped time (\*4)
 `WARP` | warp length in ms | - | -
 
-- (\*1) scroll bpm *(low 16 bits)* / how many frames it should take *(high 16 bits)*
-- (\*2) slowdown factor, only used in the AutoVelocity mod *(0xffffffff * a number between 0 and 1)*
-- (\*3) total amount of time spent in async stops (`#SCROLLS=...=0`)
+- (\*1) bpm *(low 20 bits)* / beat duration in frames *(high 12 bits)*
+- (\*2) scroll bpm *(low 16 bits)* / how many frames it should take *(high 16 bits)*
+- (\*3) slowdown factor, only used in the AutoVelocity mod *(0xffffffff * a number between 0 and 1)*
+- (\*4) total amount of time spent in async stops (`#SCROLLS=...=0`)
