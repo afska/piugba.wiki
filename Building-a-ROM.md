@@ -5,14 +5,19 @@
 - 💻 Get a **Windows** machine and download [the portable song importer](https://github.com/afska/piugba/releases/download/v1.10.0/piugba-v1.10.0-importer-win.zip)
 - 📂 **Extract** the ZIP file into a folder
 - 📦 **Drag and drop** a folder with StepMania/StepF2 songs to the **.bat file**
-  * ⚠ The path to the folder **cannot contain space characters**
 - ✔ Your **ROM** will be `piugba.out.gba`
 
 # (1) Install
 
-- Install the required dependencies listed in [README.md](https://github.com/afska/piugba#install). Though the instructions are made for *Windows*, all the tools are available for *Linux* distributions and *macOS*. VSCode is not necessary if you don't plan to change the code.
-- Check if everything is working correctly by running `./scripts/toolchain/check.sh`
-- Run `ffmpeg -v`, it should say version `3.3.3`.
+- If you are on Windows, install [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install)
+- Install [Docker](https://www.docker.com/) and:
+  * **Run**: `docker pull afska/piugba-dev`
+  * **Let's make a deal: From now on, _every time_ I say `make`, you read `./dockermake.sh`**
+    * For example: `make install` would be `./dockermake.sh install`
+- Install the importer dependencies:
+  * `make install`
+- Verify that everything is working correctly:
+  * `make check`
 
 # (2) Import songs
 
@@ -20,13 +25,13 @@
   - one `.mp3` file with the **song** (`flac`/`ogg` also work)
   - one `.png` file with the **background**
   - one `.ssc` file with the **charts**
-- *Optional:* If you want to support [background videos](https://github.com/afska/piugba/wiki/Admin#hq-audio--video), add a `src/data/content/songs/_videos` folder with `.mpg` files (`mpeg`/`mp4` also work)
-  - Each file name must match the **audio file** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`)
+- _Optional: If you want to support [background videos](https://github.com/afska/piugba/wiki/Admin#hq-audio--video), add a `src/data/content/songs/_videos` folder with `.mpg` files (`mpeg`/`mp4` also work)_
+  - _Each file name must match the **audio file** name (e.g. if the audio file is `101.MP3`, the video should be `101.MPG`)_
 - **Recommended:** Add a **ROM name** to `src/data/content/songs/romname.txt` and it'll appear on the start screen (maximum is 12 characters)
 - Run `make import` to create the **game's database** in `src/data/content/files.gbfs`
   - _To include high-quality audio, add `HQAUDIOENABLE=true`_
   - _To include background videos, add `VIDEOENABLE=true`_
-  - These extra options will generate two folders called `piuGBA_audios` and `piuGBA_videos`. You should distribute them with your ROM (see [HQ mode](https://github.com/afska/piugba/wiki/Admin#hq-audio--video))
+  - _These extra options will generate two folders called `piuGBA_audios` and `piuGBA_videos`. You should distribute them with your ROM (see [HQ mode](https://github.com/afska/piugba/wiki/Admin#hq-audio--video))_
 
 The import process runs one song at a time, allowing users to spot errors and observe results for each track, though this method can be slow. Once you've verified everything works as expected, you can speed up the process by using `make import FAST=true`.
 
@@ -46,7 +51,7 @@ Next time you run `make import`, it'll reuse that file and the generated ROM wil
 ## Easy way (package existing build)
 
 - Download a clean build from *Releases*, pick one variant, and copy that file to the project's root directory as `piugba.gba`
-- Run `make package`. The output will be `piugba.out.gba`
+- Run `make pkg`. The output will be `piugba.out.gba`
 
 ## Hard way (build from source)
 
@@ -54,8 +59,7 @@ Next time you run `make import`, it'll reuse that file and the generated ROM wil
   * `make assets`
     * This will generate a folder with *compiled sprites*, located at `src/data/content/_compiled_sprites`
 - Compile/package the game:
-  * `make restart ENV=production` *(or `make restart` for development)*
-- Fix possible compilation/link errors, though this should not happen if you used the exact versions of everything mentioned in the README file.
+  * `make rebuild ENV=production` *(or `make rebuild` for development)*
 
 # Arcade builds
 
