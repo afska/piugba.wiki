@@ -25,7 +25,7 @@ The windows are the same if the player presses a note before or after its time.
 - Life is a number between [-13, 100].
 - Initial life = 60.
 - If life is below -13, a **stage break** is triggered.
-- Each feedback increases or decreases life:
+- Each judgement increases or decreases life:
   * **PERFECT**: +1.5
   * **GREAT**: +1
   * **GOOD**: 0
