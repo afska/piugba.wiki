@@ -13,7 +13,7 @@ The windows are the same if the player presses a note before or after its time.
 # Combo
 
 - Each note adds 1 to the current combo.
-- Notes with more than one arrow (e.g. doubles) only count as 1.
+- Notes with more than one arrow (e.g. jumps) only count as 1.
 - **GOOD**s don't add to the combo.
 - **BAD**s and **MISS**es break combo.
 - Hold notes create only **PERFECT**s or **MISS**es, one per tick.
