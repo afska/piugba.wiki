@@ -2,7 +2,7 @@ Songs are sorted for each difficulty by *level*, in ascending order. When two so
 
 # Complexity index (Ω)
 
-Each note or hold note start event adds:
+Each "note" or "hold start" event adds:
 
 ```js
 const isJump = arrowCount > 1;
