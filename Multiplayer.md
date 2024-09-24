@@ -7,7 +7,7 @@
 - Any player can abort a song by pressing **A+B+START+SELECT**.
 - Any player can exit multiplayer mode by pressing **SELECT**.
 
-# VS mode
+## VS mode
 
 - In this mode, the players battle against each other. The one with higher score wins.
 - If both players die, a Stage Break will be triggered.
@@ -16,7 +16,7 @@
   - Same level: The judgement is based on [points](https://github.com/afska/piugba/wiki/Scoring-system#points). If one player dies, it stops adding points.
   - Different levels: The judgement is based on [dance grade percentage](https://github.com/afska/piugba/wiki/Scoring-system#dance-grade). Dying is not relevant in this mode.
 
-# COOP mode
+## COOP mode
 
 - In this mode, the players play together a Double chart and share the score.
 - Multiplier changes are shared.
