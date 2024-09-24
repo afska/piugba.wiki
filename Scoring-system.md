@@ -1,3 +1,5 @@
+> This is just an approximation used in piuGBA. Real PIU is slightly different!
+
 # Timing windows
 
 Provided that a frame is `16.73322954 ms` long, these are the timing windows the game uses:
