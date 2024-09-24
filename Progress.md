@@ -1,4 +1,4 @@
-When playing piuGBA, the game keeps track of some stats.
+When playing **piuGBA**, the game keeps track of some stats.
 
 ## General
 
