@@ -1,5 +1,3 @@
-# Admin Menu
-
 The Admin Menu contains **advanced options** and **hardware integrations**.
 
 To open it, press *L+R+START+SELECT* on the Start Screen:
