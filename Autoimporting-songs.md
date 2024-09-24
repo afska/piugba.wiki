@@ -2,13 +2,13 @@ Usually, SSC charts don't include a fixed `DIFFICULTY` tag with a value of `NORM
 
 => To detect how they'll be arranged in the **CAMPAIGN** mode, the importer script tries to guess the most appropriate levels.
 
-# Level to Difficulty
+## Level to Difficulty
 
 - `CRAZY`: Anything around 16~12 or >= 17
 - `HARD`: Anything around 11~7
 - `NORMAL`: Anything around 6~1
 
-# Affinity
+## Affinity
 
 Some charts are preferred over others.
 
