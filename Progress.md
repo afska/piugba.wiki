@@ -15,14 +15,12 @@ When playing piuGBA, the game keeps track of some stats.
 - **Max combo**: Maximum combo obtained.
 - **Highest level**: Highest numeric level completed.
 
-⚠ These records won't be updated if **grade saving** is disabled. That is:
+These records won't be updated in **Multiplayer VS** mode, or when **grade saving** is disabled. That is:
 - When _Stage break_ is OFF.
 - When the _FIXED VELOCITY_ speed hack is ON.
   - This also includes _DeathMix_ and _Shuffle_ modes, except for the _Max combo_ record.
 - When _Random steps_ is ON.
 - When _Training mode_ is ON.
-
-⚠ These records won't be updated in Multiplayer VS mode.
 
 ## Completion
 
