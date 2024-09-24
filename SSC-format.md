@@ -1,4 +1,4 @@
-> This is just how piuGBA uses SSC files. In StepMania, things are slightly different!
+> This is just how piuGBA interprets SSC files. In StepMania, things are slightly different!
 
 # Header properties
 
