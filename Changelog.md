@@ -71,6 +71,13 @@
 - Fixed a bug related to soft reset behaving weirdly after losing a challenge
 - Fixed a rare bug in the `patch_ezfo_hqmode` version where the game wouldn't store the custom offsets for Double charts after saving
 
+**Patches:**
+- _(v1.11.1)_ Moved _Stage passes_ on top of _Stage breaks_
+- _(v1.11.1)_ Stats are not saved anymore in Multiplayer VS mode
+- _(v1.11.1)_ Stats are not saved anymore when Grade saving is OFF
+- _(v1.11.1)_ Dance grades are not saved in Multiplayer VS mode anymore if the player didn't stage-pass
+- _(v1.11.1)_ The _Random steps_ mod now disables Grade saving
+
 # v1.10.*
 
 ![hq](https://i.imgur.com/9D3H3DO.gif)
