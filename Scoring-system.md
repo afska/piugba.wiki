@@ -2,11 +2,11 @@
 
 Provided that a frame is `16.73322954 ms` long, these are the timing windows the game uses:
 
-- [0, 2] frames: **PERFECT**
-- [2, 4] frames: **GREAT**
-- [4, 6] frames: **GOOD**
-- [6, 8] frames: **BAD**
-- \> 8 frames: **MISS**
+- [0, 2) frames: **PERFECT**
+- [2, 4) frames: **GREAT**
+- [4, 6) frames: **GOOD**
+- [6, 8) frames: **BAD**
+- \>= 8 frames: **MISS**
 
 The windows are the same if the player presses a note before or after its time.
 
