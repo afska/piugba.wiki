@@ -1,3 +1,5 @@
+> This is just how piuGBA uses SSC files. In StepMania, things are slightly different!
+
 # Header properties
 
 Field | Type | Description
