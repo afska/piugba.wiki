@@ -2,7 +2,7 @@
 
 > This is the easiest way!
 
-- 💻 Get a **Windows** machine and download [the portable song importer](https://github.com/afska/piugba/releases/download/v1.11.1/piugba-v1.11.1-importer-win.zip)
+- 💻 Get a **Windows** machine and download [the portable song importer](https://github.com/afska/piugba/releases/download/v1.11.2/piugba-v1.11.2-importer-win.zip)
 - 📂 **Extract** the ZIP file into a folder
 - 📦 **Drag and drop** a folder with StepMania/StepF2 songs to the **.bat file**
 - ✔ Your **ROM** will be `piugba.out.gba`
