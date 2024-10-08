@@ -77,6 +77,7 @@
 - _(v1.11.1)_ Stats are not saved anymore when Grade saving is OFF
 - _(v1.11.1)_ Dance grades are not saved in Multiplayer VS mode anymore if the player didn't stage-pass
 - _(v1.11.1)_ The _Random steps_ mod now disables Grade saving
+- _(v1.11.2)_ Disabled background compression in the Selection screen to avoid visual glitch
 
 # v1.10.*
 
