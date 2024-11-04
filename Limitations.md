@@ -3,8 +3,8 @@
 - **Maximum on-screen arrows:**
   * 78 arrow sprites
   * 10 hold arrows per player
-- **Maximum combo**: 999
-  * *Beyond 999, the game will continue to add to the score without displaying a higher combo number.*
+- **Maximum combo**: 9999
+  * *Beyond 9999, the game will continue to add to the score without displaying a higher combo number.*
 - **Maximum songs per ROM:** 99
 - **Maximum ROM size:** 32MB
 - **Numeric difficulty range:** 0~99
