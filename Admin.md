@@ -57,9 +57,9 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
 - Go to the **Admin Menu** by pressing *L+R+START+SELECT* on the Start Screen.
 - Enable **HQ (audio / video)**.
 - If you're playing on an *AGB-001* (first GBA model), enabling [EWRAM overclock](#ewram-overclock) can improve performance, which might be necessary when using videos in multiplayer sessions. This will likely work on most SP models as well, but use with caution, as it may cause the game to crash!
-- ⚠ When using the _EZ Flash Omega/OmegaDE_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
+- ⚠️ When using the _EZ Flash Omega/OmegaDE_ cartridge, **high-quality audio is required** if you also want to enable videos. This might seem like a contradiction, but using uncompressed audio actually helps performance, as the GBA won't have to decode GSM files which takes a large portion of the game loop.
   * This means, if you don't add the `piuGBA_audio` folder, you will see an error message when trying to load a song.
-- ⚠ If you use the regular _EZ Flash Omega_ cartridge (not the _Definitive Edition_), keep reading!
+- ⚠️ If you use the regular _EZ Flash Omega_ cartridge (not the _Definitive Edition_), keep reading!
 
 🤝 **Flash cart compatibility**:
 - _EverDrive GBA Mini_: ✔️  Tested and working.
