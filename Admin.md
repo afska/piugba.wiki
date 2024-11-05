@@ -117,7 +117,7 @@ Here's a connection diagram:
 - Soft reset is mapped to **esc** and **delete**
 - On Training mode, you can use **left** to slow down, **right** to speed up, **up** for fast-forward, and **down** for rewind
 
-> Using an external keyboard can introduce a bit of _input lag_. Make sure to calibrate the audio in the Settings menu.
+> Using an external input can introduce a bit of _input lag_. Make sure to calibrate the audio in the Settings menu.
 
 ## Rumble options
 
