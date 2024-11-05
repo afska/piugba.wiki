@@ -95,7 +95,9 @@ This setting pushes the GBA's external RAM to its **fastest speed**, which could
 
 ## PS/2 input
 
-Yes, you can connect a **PS/2 keyboard** to your GBA and play using it. Here's a connection diagram:
+Yes, you can connect a **PS/2 keyboard** (or even a dance pad!) to your GBA and play using it. This is specially useful if you want to play in a TV using a *GB Player*.
+
+Here's a connection diagram:
 
 ```
  ____________
