@@ -67,7 +67,7 @@ If you want to quickly import songs without setting up a chart for each difficul
 
 ```
 make import ARCADE=true
-make restart ENV=production ARCADE=true
+make rebuild ENV=production ARCADE=true
 ```
 
 # Correcting offsets
