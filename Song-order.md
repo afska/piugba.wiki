@@ -1,4 +1,4 @@
-Songs are sorted for each difficulty by *level*, in ascending order. When two songs have the same level, a **complexity index** (Ω) is used to determine which one should be first.
+Songs are sorted for each difficulty by *level*, in ascending order. When two songs have the same level, a **complexity index** (Ω) is used to determine which one should come first.
 
 ## Complexity index (Ω)
 
