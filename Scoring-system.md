@@ -58,9 +58,9 @@ percent = (
   + maxCombo * 0.05
 ) / totalNotes
 
-if (percent >= 0.95 && good + bad + miss == 0)
+if (percent >= 0.95 && goods + bads + misses == 0)
   "SS"
-else if (percent >= 0.95 && miss == 0)
+else if (percent >= 0.95 && misses == 0)
   "S"
 else if (percent >= 0.95)
   "A"
