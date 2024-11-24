@@ -3,13 +3,13 @@
   - If you want to force the cable mode, hold **L** before entering a multiplayer mode (the screen will display: _Connecting... [cable]_ instead of the regular message).
 - When using **Wireless Adapters**, the consoles connect to each other automatically.
   - If you want to play as host, hold **R** before entering a multiplayer mode (the screen will display: _Connecting... [wireless / host]_ instead of the regular message).
-  - If none of the players uses the **R** button, a host is randomly picked.
+  - If none of the players use the **R** button, a host is randomly picked.
 - Any player can abort a song by pressing **A+B+START+SELECT**.
 - Any player can exit multiplayer mode by pressing **SELECT**.
 
 ## VS mode
 
-- In this mode, the players battle against each other. The one with higher score wins.
+- In this mode, the players battle against each other. The one with the higher score wins.
 - If both players die, a Stage Break will be triggered.
 - The game will indicate at all times who is winning by making the winning player's life bar bounce.
 - The host and the guest can opt to play in different difficulty levels. In that case, the evaluation will change:
@@ -20,4 +20,4 @@
 
 - In this mode, the players play together a Double chart and share the score.
 - Multiplier changes are shared.
-- Playing this mode is the only practical way of winning the charts labeled with **;)**, as these are exclusive [co-op charts](https://github.com/afska/piugba/wiki/SSC-format#co-op-charts).
+- Playing this mode is the only practical way of completing the charts labeled with **;)**, as these are exclusive [co-op charts](https://github.com/afska/piugba/wiki/SSC-format#co-op-charts).
