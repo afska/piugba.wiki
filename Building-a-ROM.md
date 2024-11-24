@@ -44,7 +44,7 @@ The import process runs one song at a time, allowing users to spot errors and ob
 The import process generates a file in `src/data/content/songs/romid.u32`.
 Next time you run `make import`, it'll reuse that file and the generated ROM will be savefile-compatible (and multiplayer-compatible).
 
-⚠️ If you change the number of songs or its order, you must delete it, or the song count will be wrong and you will get a **song\_count\_doesnt\_match\_rom_id** error.
+⚠️ If you change the number of songs or their order, you must delete this file, or the song count will be wrong and you will get a **song\_count\_doesnt\_match\_rom_id** error.
 
 # (3) Compile
 
