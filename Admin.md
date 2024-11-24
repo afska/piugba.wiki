@@ -38,7 +38,7 @@ For example, one cool mod is to solder two LED strips to the `SD` and `GND` pins
 
 ## SRAM LED Blink
 
-If your flash cart turns an LED on when the game is saving (such as the _EverDrive GBA X5_), you can make the ROM **save the game** at the rhythm of the music to have a blinking light.
+If your flash cart turns an LED on when the game is saving (such as the _EverDrive GBA X5_), you can make the ROM **save the game** to the rhythm of the music to have a blinking light.
 
 ## HQ (audio / video)
 _(aka HQ mode)_
@@ -83,7 +83,7 @@ Regular _EZ Flash Omega_ users need to patch the ROM in order to use *HQ mode*. 
 If the patch was applied correctly, you'll see an `[EZFO: HQMODE]` label under the version number in the Admin Menu.
 This patch sets the ROM speed a bit slower and removes automatic save backups so the cartridge doesn't crash when using *HQ mode*. The only two issues/consequences of this are:
 - You might experience slow downs, though this actually depends on what microSD card you use.
-- **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and exit to the Song Selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
+- **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and return to the Song Selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
 
 ## EWRAM overclock
 
