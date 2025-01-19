@@ -28,8 +28,8 @@
 **Graphical improvements:**
 - Updated text font by adding borders
 - Added fire animation to Boss channel
-- Added alternative Dance Break sprites for *Modern* theme
-- Improved original Dance Break sprites in *Classic* theme
+- Added alternative Stage Break sprites for *Modern* theme
+- Improved original Stage Break sprites in *Classic* theme
 
 **Misc. changes:**
 - The numbers below the Selection screen now indicate the selected song instead of the total game progress
