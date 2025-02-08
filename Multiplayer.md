@@ -18,6 +18,7 @@
 
 ## COOP mode
 
-- In this mode, the players play together a Double chart and share the score.
+- In this mode, the players play a Double chart together and share the score.
 - Multiplier changes are shared.
 - Playing this mode is the only practical way of completing the charts labeled with **;)**, as these are exclusive [co-op charts](https://github.com/afska/piugba/wiki/SSC-format#co-op-charts).
+  * _Well, you can also play co-op charts using [PS/2 input](https://github.com/afska/piugba/wiki/Admin#ps2-input), but I wouldn't call that 'practical'_.
