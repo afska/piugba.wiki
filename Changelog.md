@@ -78,6 +78,11 @@
 - _(v1.11.1)_ Dance grades are not saved in Multiplayer VS mode anymore if the player didn't stage-pass
 - _(v1.11.1)_ The _Random steps_ mod now disables Grade saving
 - _(v1.11.2)_ Disabled background compression in the Selection screen to avoid visual glitch
+- _(v1.11.3)_ Supercard SD patch
+- _(v1.11.3)_ Updated [gba-link-connection](https://github.com/afska/gba-link-connection) to v8.0.0
+- _(v1.11.3)_ Improved multiplayer code (optimizations, audio sync)
+- _(v1.11.3)_ Fixed one more screen transition glitch
+- _(v1.11.3)_ Fixed audio glitch on slow microSD cards when using HQ mode
 
 # v1.10.*
 
