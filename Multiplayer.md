@@ -1,3 +1,5 @@
+> ⚠️ Remember, multiplayer only works if both consoles are running **the exact same version** of the game. Check this in the [Admin Menu](https://github.com/afska/piugba/wiki/Admin). ⚠️
+
 - In the multiplayer modes, you can use either a **Link Cable** or a pair of **Wireless Adapters** to connect the GBAs. The communication device is autodetected.
 - When using a **Link Cable**, the console with the _1P end_ of the cable will be the host. **The host always selects the song**.
   - If you want to force the cable mode, hold **L** before entering a multiplayer mode (the screen will display: _Connecting... [cable]_ instead of the regular message).
