@@ -1,4 +1,4 @@
-- All releases contain a `piugba.patches.zip` file with IPS patches that modify the game for certain devices/scenarios.
+- All releases contain a `piugba.patches.zip` file with IPS patches that adapt the game for certain devices/scenarios.
 - To apply them, [follow this guide](https://github.com/afska/piugba/wiki/Admin#ez-flash-omega-patch) that explains how to use `patch_ezfo_hqmode`.
 - **Never combine different patches!**
 
