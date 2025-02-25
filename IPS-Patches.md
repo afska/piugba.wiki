@@ -6,5 +6,5 @@
 
 - `patch_ezf3i1_rumble`: Enables **Rumble** in the *EZ Flash 3in1* cartridge.
 - `patch_ezfo_hqmode`: Makes **HQ mode** work in the regular *EZ Flash Omega* (not the *Definitive Edition*).
-- `patch_ioblink_custom`: Makes the [I/O SD Blink](https://github.com/afska/piugba/wiki/Admin#io-sd-blink) toggle the SD, SO, and SC pins.
-- `patch_supercard`: Makes the game work in a *Supercard SD* cartridge.
+- `patch_ioblink_custom`: Makes **I/O SD Blink** toggle the SD, SO, and SC pins.
+- `patch_supercard`: Makes the game **work** in a *Supercard SD* cartridge.
