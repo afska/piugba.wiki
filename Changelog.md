@@ -35,7 +35,7 @@
 - The numbers below the Selection screen now indicate the selected song instead of the total game progress
 - In *Training mode*, using rewind when no point is saved now saves a first rewind point
 - Renamed "Link Cable" to "Link Adapter" in the co-op message to also include Wireless Adapter support
-- Renamed "Connecting..." with more clear instructions for multiplayer
+- Reworded "Connecting..." message with more clear instructions for multiplayer
 - Holding *L* when entering a multiplayer mode will now force cabled mode
 - Holding *R* when entering a multiplayer mode will now force wireless host mode
 - EWRAM overclock is now independent from HQ mode, as it can crash on some GBA SP units
@@ -47,13 +47,13 @@
 **Optimizations:**
 - Now the importer LZ77 compresses all backgrounds, saving ~1.5 MB for extra songs
 - The engine now uses 26 KB less of static EWRAM
-- Reducing life bar rendering CPU usage
+- Reduced life bar rendering CPU usage
 - Updated [gba-link-connection](https://github.com/afska/gba-link-connection) to v7.0.1
 - Updated [libugba](https://github.com/AntonioND/libugba) to v0.3.0
 
 **Build process updates:**
 - The portable song importer now supports spaces in paths and dragging from any location
-- Added containerized builds with Docker, which simplifies a lot the building process
+- Added containerized builds with Docker, which simplifies the building process a lot
 - Partial builds are now working again
 - The importer now shows the right total value when importing bonus songs
 - Added mGBA logs support in development
