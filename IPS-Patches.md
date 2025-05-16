@@ -11,3 +11,4 @@
   * ⚠️ Needs manual saving. `A+B+START+SELECT` outside main gameplay saves the game.
 - `patch_ioblink_custom`: Makes **I/O SD Blink** toggle the SD, SO, and SC pins.
 - `patch_supercard`: Makes **the game** work in a *Supercard* cartridge.
+  * ⚠️ To save, perform a quick power cycle, go to the _SAVER_ tab, select the `.sav`, press A twice to confirm.
