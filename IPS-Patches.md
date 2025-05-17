@@ -11,4 +11,4 @@
 - `patch_supercard`: Makes **the game** work in a *Supercard* cartridge.
   * To save, perform a quick power cycle, go to the _SAVER_ tab, select the `.sav`, press A twice to confirm.
 
-**(\*)** Requires manual saving (`A+B+START+SELECT` outside main gameplay saves the game). Save file reset options may not work.
+**(\*)** Requires manual saving (`A+B+START+SELECT` outside a song saves the game). Save file reset options may not work.
