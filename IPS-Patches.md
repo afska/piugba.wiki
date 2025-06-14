@@ -4,11 +4,14 @@
 
 ## Patch list
 
+- `patch_ed_ps2hqmode` **(\*1)**: Enables the use of **PS/2 input** and **HQ mode** at the same time in *EverDrive* cartridges exclusively.
 - `patch_ezf3i1_rumble`: Enables **Rumble** in the *EZ Flash 3in1* cartridge.
-- `patch_ezfo_hqmode` **(\*)**: Makes **HQ mode** work in the regular *EZ Flash Omega* (not the *Definitive Edition*).
-- `patch_flash_saves` **(\*)**: Makes **flash saves** work in cartridges that need it.
+- `patch_ezfo_hqmode` **(\*2)**: Makes **HQ mode** work in the regular *EZ Flash Omega* (not the *Definitive Edition*).
+- `patch_flash_saves` **(\*2)**: Makes **flash saves** work in cartridges that need it.
 - `patch_ioblink_custom`: Makes **I/O SD Blink** toggle the SD, SO, and SC pins.
 - `patch_supercard`: Makes **the game** work in a *Supercard* cartridge.
   * To save, perform a quick power cycle, go to the _SAVER_ tab, select the `.sav`, press A twice to confirm.
 
-**(\*)** Requires manual saving (`A+B+START+SELECT` outside a song saves the game). Save file reset options may not work.
+**(\*1)** Performance of *Background videos* might be worse depending on the SD card. *HQ mode* will be disabled for all other carts.
+
+**(\*2)** Requires manual saving (`A+B+START+SELECT` outside a song saves the game). Save file reset options may not work.
