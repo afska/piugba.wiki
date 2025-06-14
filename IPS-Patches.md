@@ -12,6 +12,6 @@
 - `patch_supercard`: Makes **the game** work in a *Supercard* cartridge.
   * To save, perform a quick power cycle, go to the _SAVER_ tab, select the `.sav`, press A twice to confirm.
 
-**(\*1)** Performance of *Background videos* might be worse depending on the SD card. *HQ mode* will be disabled for all other carts.
+**(\*1)** Performance of *Background videos* might be worse depending on hardware/settings. *HQ mode* will be disabled for all other carts.
 
 **(\*2)** Requires manual saving (`A+B+START+SELECT` outside a song saves the game). Save file reset options may not work.
