@@ -157,4 +157,5 @@ Due to hardware limitations, some options conflict with others:
 - _SRAM LED Blink_ won't work when _HQ mode_ is active; the LED will be always ON since the GBA will be accessing the _SD card_ at all times.
 - _Link Port (I/O)_ integrations (like Blink or Rumble) won't work on _Multiplayer mode_, as the Link Port will be used for communication.
 - _PS/2 input_ and _HQ mode_ can't be enabled at the same time.
+  * ...unless you use an *EverDrive* and `patch_ed_ps2hqmode`! See [[IPS Patches]].
 - _Multiplayer mode_ cannot be used while _PS/2 input_ is enabled.
