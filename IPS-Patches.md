@@ -16,4 +16,4 @@
 
 **(\*1)** Performance of *Background videos* might be worse depending on hardware/settings. _Background videos_ will be temporarily disabled during _Multiplayer mode_ or _Training mode_. *HQ mode* will be disabled for all other carts.
 
-**(\*2)** Requires manual saving (`A+B+START+SELECT` outside a song saves the game). Save file reset options may not work.
+**(\*2)** Requires manual saving (`A+B+START+SELECT` outside a song saves the game).
