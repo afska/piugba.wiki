@@ -11,9 +11,12 @@
 - `patch_ezfo_hqmode` **(\*2)**: Makes **HQ mode** work in the regular *EZ Flash Omega* (not the *Definitive Edition*).
 - `patch_flash_saves` **(\*2)**: Makes **flash saves** work in cartridges that use *FLASH512* instead of *SRAM/FRAM*.
 - `patch_ioblink_custom`: Makes **I/O SD Blink** toggle the SD, SO, and SC pins.
+- `patch_rom_fastest` **(\*3)**: Sets the ROM speed to its **fastest setting**. Use it if *Background videos* lag.
 - `patch_supercard`: Makes **the game** work in a *Supercard* cartridge.
   * To save, perform a quick power cycle, go to the _SAVER_ tab, select the `.sav`, press A twice to confirm.
 
 **(\*1)** Performance of *Background videos* might be worse depending on hardware/settings. _Background videos_ will be temporarily disabled during _Multiplayer mode_ or _Training mode_. *HQ mode* will be disabled for all other carts.
 
 **(\*2)** Requires manual saving (`A+B+START+SELECT` outside a song saves the game).
+
+**(\*3)** Doesn't work on 3DS.
