@@ -13,7 +13,7 @@
 - `patch_flash_saves` **(\*)**: Makes **flash saves** work in cartridges that use *FLASH512* instead of *SRAM/FRAM*.
 - `patch_ioblink_custom`: Makes **I/O SD Blink** toggle the SD, SO, and SC pins.
 - `patch_rom_fastest`: Sets the ROM speed to its **fastest setting**. Use it if you experiment lag when using *Background videos*.
-  * Doesn't work on 3DS.
+  * Only works on flash carts that support *2,1 ROM waitstates* (e.g. *EverDrive*, *EZ Flash Omega Definitive Edition*).
 - `patch_supercard`: Makes **the game** work in a *Supercard* cartridge.
   * To save, perform a quick power cycle, go to the _SAVER_ tab, select the `.sav`, press A twice to confirm.
 
