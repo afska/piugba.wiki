@@ -11,6 +11,7 @@
 - [[Save file]]: Details about the save file format.
 - [[IPS Patches]]: Details about the provided IPS patches.
 - [[Limitations]]: A comprehensive list of all game limitations.
+- [[Known bugs]]: A list of all glitches known to be present.
 - [[Changelog]]: The version history.
 
 # About PIU
