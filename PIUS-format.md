@@ -1,4 +1,4 @@
-> SSC files get compiled to this format, which is easier to parse for the GBA!
+SSC files get compiled to this format, which is easier to parse for the GBA.
 
 # Definition
 
