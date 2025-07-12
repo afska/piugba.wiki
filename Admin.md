@@ -84,7 +84,7 @@ This patch sets the ROM speed a bit slower and removes automatic save backups so
 
 ### mGBA-fs patch
 
-Emulator users can use my [mGBA fork](https://github.com/afska/mgba-fs) to play using *HQ mode*.
+Emulator users can use my [mGBA fork](https://github.com/afska/mgba-fs) to play the game using *HQ mode*.
 
 - Install *mGBA-fs* by [downloading a release](https://github.com/afska/mgba-fs/releases) or compiling it yourself.
 - **Patch the ROM you want to play with `patch_emu_hqmode` using [this guide](https://github.com/afska/piugba/wiki/IPS-Patches#how-to-patch).**
