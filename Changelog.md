@@ -83,6 +83,9 @@
 - _(v1.11.3)_ Improved multiplayer code (optimizations, audio sync)
 - _(v1.11.3)_ Fixed one more screen transition glitch
 - _(v1.11.3)_ Fixed audio glitch on slow microSD cards when using HQ mode
+- _(v1.11.4)_ Added HQ mode support for [mGBA-fs](https://github.com/afska/mgba-fs)
+- _(v1.11.4)_ Fixed an OCD-triggering 3px sprite offset in Shuffle Mode screen
+- _(v1.11.4)_ Fixed an inconsistency in how the selected song is reset when changing difficulty levels in DeathMix screen
 
 # v1.10.*
 
