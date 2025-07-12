@@ -67,6 +67,7 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
 - _EverDrive GBA X5_: ✔️ Tested and working.
 - _EZ Flash Omega Definitive Edition_: ✔️  Tested and working.
 - _EZ Flash Omega_: ⚠️ Works, but patching is required, see below.
+- 
 
 > Everything was tested with the previously mentioned 128 GB microSD card.
 
@@ -74,14 +75,8 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
 
 Regular _EZ Flash Omega_ users need to patch the ROM in order to use *HQ mode*. If you have the _Definitive Edition_, you don't need this!
 
-- Get the file `piugba.patches.zip` from the [GitHub release](https://github.com/afska/piugba/releases).
-  * Extract the files `patch_ezfo_hqmode.full.prod.ips` and `patch_ezfo_hqmode.arcade.prod.ips`
-- Go to https://afska.github.io/RomPatcher.js
-- Select the ROM you want to patch.
-- Select the appropriate patch file (if it's a Campaign ROM, use the `full` variant; if not, use the `arcade` variant).
-- Download the patched ROM.
+**Patch the ROM you want to play with `patch_ezfo_hqmode` using [this guide](https://github.com/afska/piugba/wiki/IPS-Patches#how-to-patch).** If the patch was applied correctly, you'll see an `[EZFO: HQMODE]` label under the version number in the Admin Menu.
 
-If the patch was applied correctly, you'll see an `[EZFO: HQMODE]` label under the version number in the Admin Menu.
 This patch sets the ROM speed a bit slower and removes automatic save backups so the cartridge doesn't crash when using *HQ mode*. The only two issues/consequences of this are:
 - You might experience slow downs, though this actually depends on what microSD card you use.
 - **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and return to the Song Selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
