@@ -1,7 +1,6 @@
 > These are experimental things! Make sure you know what you are doing!
 
 - All releases contain a `piugba.patches.zip` file with IPS patches that adapt the game for certain devices/scenarios.
-- To apply them, [follow this guide](https://github.com/afska/piugba/wiki/Admin#ez-flash-omega-patch) that explains how to use `patch_ezfo_hqmode`.
 - **Never combine different patches!**
 
 ## Patch list
@@ -18,3 +17,14 @@
   * To save, perform a quick power cycle, go to the _SAVER_ tab, select the `.sav`, press A twice to confirm.
 
 **(\*)** Requires manual saving (`A+B+START+SELECT` outside a song saves the game).
+
+## How to patch
+
+- Get the file `piugba.patches.zip` from the [GitHub release](https://github.com/afska/piugba/releases).
+  * Extract the files `patch_{PATCHNAME}.full.prod.ips` and `patch_{PATCHNAME}.arcade.prod.ips`
+- Go to https://afska.github.io/RomPatcher.js
+- Select the ROM you want to patch.
+- Select the appropriate patch file (if it's a Campaign ROM, use the `full` variant; if not, use the `arcade` variant).
+- Download the patched ROM.
+
+If the patch was applied correctly, you'll see a label under the version number in the Admin Menu (for example: `[EZFO: HQMODE]`).
