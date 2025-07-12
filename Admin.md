@@ -75,11 +75,26 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
 
 Regular _EZ Flash Omega_ users need to patch the ROM in order to use *HQ mode*. If you have the _Definitive Edition_, you don't need this!
 
-**Patch the ROM you want to play with `patch_ezfo_hqmode` using [this guide](https://github.com/afska/piugba/wiki/IPS-Patches#how-to-patch).** If the patch was applied correctly, you'll see an `[EZFO: HQMODE]` label under the version number in the Admin Menu.
+- **Patch the ROM you want to play with `patch_ezfo_hqmode` using [this guide](https://github.com/afska/piugba/wiki/IPS-Patches#how-to-patch).**
+- If the patch was applied correctly, you'll see an `[EZFO: HQMODE]` label below the version number in the Admin Menu.
 
 This patch sets the ROM speed a bit slower and removes automatic save backups so the cartridge doesn't crash when using *HQ mode*. The only two issues/consequences of this are:
 - You might experience slow downs, though this actually depends on what microSD card you use.
 - **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and return to the Song Selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
+
+### mGBA-fs patch
+
+Emulator users can use my [mGBA fork](https://github.com/afska/mgba-fs) to play using *HQ mode*.
+
+- Install *mGBA-fs* by [downloading a release](https://github.com/afska/mgba-fs/releases) or compiling it yourself.
+- **Patch the ROM you want to play with `patch_emu_hqmode` using [this guide](https://github.com/afska/piugba/wiki/IPS-Patches#how-to-patch).**
+- If the patch was applied correctly, you'll see an `[EMU: HQ MODE]` label below the version number in the Admin Menu.
+- Create a folder containing the `piuGBA_audios` and `piuGBA_videos` folders. Let's call this `piuGBA_content`.
+- Launch the patched ROM with *mGBA-fs*, **using `piuGBA_content` as the working directory**.
+
+On Windows, you can do it by setting the _Start in_ option when creating a shortcut:
+
+![shortcut](https://github.com/user-attachments/assets/aafe9a62-8a1d-4df5-a9d9-3c1a8220d254)
 
 ## EWRAM overclock
 
