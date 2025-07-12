@@ -15,8 +15,6 @@
     * 4 minutes and 33 seconds *(2 audio chunks per frame, 15-bit value for audio sync)*
 - **Maximum # of events per chart:** 3250
 - **Maximum real BPM**: 1048575 *(20-bit value)* (high-BPM warp trick doesn't count for this limit)
-- **UI limitations**:
-  - The song selector doesn't remember the last chart variant. If a song has charts labeled _23a_ and _23b_ and the last played chart was _23b_, it preselects _23a_ when returning to the selection screen.
 - **Unsupported SSC features:**
   * Negative timing segments (e.g. negative speed or BPM)
     * _Negative BPM/scroll will make the importer fail, but negative speeds are just ignored._
@@ -32,3 +30,5 @@
       * _This is partially supported. If the `fake flag` is `1`, the note will be `F`, otherwise it'll be `{note type}`._
     * `00{10a}0{10a}{10a}0{10a}00` / `00{207}00` (wtf)
       * _These will make the importer fail and ignore the entire chart._
+- **UI limitations**:
+  - The song selector doesn't remember the last chart variant. If a song has charts labeled _23a_ and _23b_ and the last played chart was _23b_, it preselects _23a_ when returning to the selection screen.
