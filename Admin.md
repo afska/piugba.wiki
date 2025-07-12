@@ -94,7 +94,7 @@ Emulator users can play the game with *HQ mode* by using my [mGBA fork](https://
 
 On Windows, you can do it by setting the _Start in_ option when creating a shortcut:
 
-![shortcut](https://github.com/user-attachments/assets/aafe9a62-8a1d-4df5-a9d9-3c1a8220d254)
+![shortcut](https://github.com/user-attachments/assets/faf3951e-db66-4f81-ae0d-c3fe51e319d3)
 
 ## EWRAM overclock
 
