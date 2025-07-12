@@ -65,9 +65,9 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
 🤝 **Flash cart compatibility**:
 - _EverDrive GBA Mini_: ✔️  Tested and working.
 - _EverDrive GBA X5_: ✔️ Tested and working.
-- _EZ Flash Omega Definitive Edition_: ✔️  Tested and working.
+- _EZ Flash Omega Definitive Edition_: ✔️ Tested and working.
 - _EZ Flash Omega_: ⚠️ Works, but patching is required, see below.
-- [mGBA-fs](https://github.com/afska/mgba-fs): ⚠️ Works, but patching is required, see below.
+- [mGBA-fs](https://github.com/afska/mgba-fs): ✔️ Tested and working, see instructions below.
 
 > Everything was tested with the previously mentioned 128 GB microSD card.
 
@@ -82,15 +82,13 @@ This patch sets the ROM speed a bit slower and removes automatic save backups so
 - You might experience slow downs, though this actually depends on what microSD card you use.
 - **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and return to the Song Selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
 
-### mGBA-fs
+### mGBA-fs instructions
 
 Emulator users can play the game with *HQ mode* by using my [mGBA fork](https://github.com/afska/mgba-fs).
 
 - Install *mGBA-fs* by [downloading a release](https://github.com/afska/mgba-fs/releases) or compiling it yourself.
-- **Patch the ROM you want to play with `patch_emu_hqmode` using [this guide](https://github.com/afska/piugba/wiki/IPS-Patches#how-to-patch).**
-- If the patch was applied correctly, you'll see an `[EMU: HQ MODE]` label below the version number in the Admin Menu.
 - Create a folder containing the `piuGBA_audios` and `piuGBA_videos` folders. Let's call this `piuGBA_content`.
-- Launch the patched ROM with *mGBA-fs*, **using `piuGBA_content` as the working directory**.
+- Launch the game with *mGBA-fs*, **using `piuGBA_content` as the working directory**.
 
 On Windows, you can do it by setting the _Start in_ option when creating a shortcut:
 
