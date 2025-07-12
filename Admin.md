@@ -82,7 +82,7 @@ This patch sets the ROM speed a bit slower and removes automatic save backups so
 - You might experience slow downs, though this actually depends on what microSD card you use.
 - **You have to manually save the game** by soft resetting (*A+B+START+SELECT*) outside song gameplay. Soft resetting during a song will abort the song and return to the Song Selection menu. Soft resetting in any other place will save (you'll see a `Saving...` message during 10 seconds) and then reset the game.
 
-### mGBA-fs patch
+### mGBA-fs
 
 Emulator users can play the game with *HQ mode* by using my [mGBA fork](https://github.com/afska/mgba-fs).
 
