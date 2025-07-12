@@ -7,7 +7,7 @@
 # v1.11.*
 
 **New features:**
-- Rumble now works on mGBA. The new default rumble options give more consistent results with different cartridges
+- Rumble now works on emulators. The new default rumble options give more consistent results with different cartridges
 - Added a [[Progress]] screen that displays some stats and game completion %
 - Added a *Shuffle* mode to *Arcade* builds
 - Added 4-digit support for combo and score numbers
