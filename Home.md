@@ -12,7 +12,6 @@
 - [[Song order]]: Documentation about song order in Campaign Mode.
 - [[Save file]]: Details about the save file format.
 - [[Limitations]]: A comprehensive list of all game limitations.
-- [[Known bugs]]: A list of all glitches known to be present.
 - [[Changelog]]: The version history.
 
 # About PIU
