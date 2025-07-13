@@ -136,9 +136,9 @@ This mode can be useful to play single-player Double charts in an emulator, mapp
 
 - Left pad is controlled with **Left, L, B, R, A**
 - Right pad is controlled with **Down, Up, Right, Start, Select**
-- Make sure your emulator is set up to allow opposing input directions.
-  * In mGBA, this option is _Settings -> Interface -> Allow opposing input directions_.
-- Dynamic _multiplier changes_ and _Training mode_ controls won't be available when using this option.
+- Make sure your emulator is set up to allow opposing input directions
+  * In mGBA, this option is _Settings -> Interface -> Allow opposing input directions_
+- Dynamic _multiplier changes_ and _Training mode_ controls won't be available when using this option
 
 This is the recommended config:
 
