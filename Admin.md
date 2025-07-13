@@ -128,6 +128,18 @@ Here's a connection diagram:
 
 > Using an external input can introduce a bit of _input lag_. Make sure to calibrate the audio in the Settings menu.
 
+## Emulator input
+
+Setting **EMU** in the *External input* option can be useful to play Double charts in an emulator, using all the ten GBA keys.
+
+- Left pad is controlled with **Left, L, B, R, A**
+- Right pad is controlled with numpad **Down, Up, Right, Start, Select**
+- Make sure your emulator is set up to allow opposing input directions.
+  * In mGBA, this option is _Settings -> Interface -> Allow opposing input directions_.
+- Dynamic _multiplier changes_ and _Training mode_ will not be available when using this option.
+
+Make sure 
+
 ## Rumble options
 
 - **Total frames**: Number of frames that the motor will be ON during beats.
