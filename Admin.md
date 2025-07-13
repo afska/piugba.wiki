@@ -120,13 +120,13 @@ Here's a connection diagram:
 |GND ---> GND|
 ```
 
-- Left pad is controlled with **z, c, s, q, e**
-- Right pad is controlled with numpad **1, 3, 5, 7, 9**
+- Left pad is controlled with **Z, C, S, Q, E**
+- Right pad is controlled with Numpad **1, 3, 5, 7, 9**
 - In *Single* mode, any pad will work
-- Start is mapped to **enter** and **numpad +**
-- Select is mapped to **backspace** and **numpad -**
-- Soft reset is mapped to **esc** and **delete**
-- On Training mode, you can use **left** to slow down, **right** to speed up, **up** for fast-forward, and **down** for rewind
+- Start is mapped to **Enter** and **Numpad +**
+- Select is mapped to **Backspace** and **Numpad -**
+- Soft reset is mapped to **Esc** and **Delete**
+- On Training mode, you can use **Left** to slow down, **Right** to speed up, **Up** for fast-forward, and **Down** for rewind
 
 > Using an external input can introduce a bit of _input lag_. Make sure to calibrate the audio in the Settings menu.
 
@@ -140,7 +140,9 @@ This mode can be useful to play single-player Double charts in an emulator, usin
   * In mGBA, this option is _Settings -> Interface -> Allow opposing input directions_.
 - Dynamic _multiplier changes_ and _Training mode_ will not be available when using this option.
 
-Make sure 
+This is the recommended config:
+
+![keys](https://github.com/user-attachments/assets/f32c041c-d8aa-4e06-990f-31753b562ed3)
 
 ## Rumble options
 
