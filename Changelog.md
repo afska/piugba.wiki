@@ -86,6 +86,8 @@
 - _(v1.11.4)_ Added HQ mode support for [mGBA-fs](https://github.com/afska/mgba-fs)
 - _(v1.11.4)_ Fixed an OCD-triggering 3px sprite offset in Shuffle Mode screen
 - _(v1.11.4)_ Fixed an inconsistency in how the selected song is reset when changing difficulty levels in DeathMix screen
+- _(v1.11.5)_ Added [Emulator input](https://github.com/afska/piugba/wiki/Admin#emulator-input) option.
+- _(v1.11.5)_ Improved arrow animation in Modern theme
 
 # v1.10.*
 
