@@ -139,7 +139,7 @@ This mode can be useful to play single-player Double charts in an emulator, mapp
 - Make sure your emulator is set up to allow opposing input directions
   * In mGBA, this option is _Settings -> Interface -> Allow opposing input directions_
 - Dynamic _multiplier changes_ and _Training mode_ controls won't be available when using this option
-- *A+B+START+SELECT* will still abort the song! So the pattern `---↗️↘️ ---🟨-↘️` cannot be executed, though this would only an issue for co-op charts.
+- *A+B+START+SELECT* will still abort the song! So the pattern `---↗️↘️ ---🟨-↘️` cannot be executed, though this would only an issue for co-op charts
 
 This is the recommended config:
 
