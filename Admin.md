@@ -84,7 +84,7 @@ This patch sets the ROM speed a bit slower and removes automatic save backups so
 
 ### mGBA-fs instructions
 
-Emulator users can play the game with *HQ mode* by using my [mGBA fork](https://github.com/afska/mgba-fs).
+Emulator users can play the game with *HQ mode* by using [mGBA-fs](https://github.com/afska/mgba-fs).
 
 - Install *mGBA-fs* by [downloading a release](https://github.com/afska/mgba-fs/releases) or compiling it yourself.
 - Create a folder containing the `piuGBA_audios` and `piuGBA_videos` folders. Let's call this `piuGBA_content`.
