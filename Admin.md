@@ -104,6 +104,8 @@ This setting pushes the GBA's external RAM to its **fastest speed**, which could
 
 ## PS/2 input
 
+Setting **PS/2** in the _External input_ option will enable this mode.
+
 Yes, you can connect a **PS/2 keyboard** (or even a dance pad!) to your GBA and play using it. This is especially useful if you want to play in a TV using a *GB Player*.
 
 Here's a connection diagram:
@@ -130,10 +132,12 @@ Here's a connection diagram:
 
 ## Emulator input
 
-Setting **EMU** in the *External input* option can be useful to play Double charts in an emulator, using all the ten GBA keys.
+Setting **EMU** in the _External input_ option will enable this mode.
+
+This can be useful to play Double charts in an emulator, using all ten GBA keys.
 
 - Left pad is controlled with **Left, L, B, R, A**
-- Right pad is controlled with numpad **Down, Up, Right, Start, Select**
+- Right pad is controlled with **Down, Up, Right, Start, Select**
 - Make sure your emulator is set up to allow opposing input directions.
   * In mGBA, this option is _Settings -> Interface -> Allow opposing input directions_.
 - Dynamic _multiplier changes_ and _Training mode_ will not be available when using this option.
