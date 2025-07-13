@@ -102,7 +102,9 @@ This setting pushes the GBA's external RAM to its **fastest speed**, which could
 
 💥 A very small percentage of *GBA SPs* (the latest models specifically) can crash using this setting. The conflicting motherboard seems to be `AGT-CPU-01`. Use with caution and **always back up your save file**, as crashes can corrupt SRAM.
 
-## PS/2 input
+## External input
+
+### PS/2 input
 
 Setting **PS/2** in the _External input_ option will enable this mode.
 
@@ -130,7 +132,7 @@ Here's a connection diagram:
 
 > Using an external input can introduce a bit of _input lag_. Make sure to calibrate the audio in the Settings menu.
 
-## Emulator input
+### Emulator input
 
 Setting **EMU** in the _External input_ option will enable this mode.
 
