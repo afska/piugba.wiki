@@ -132,7 +132,7 @@ Here's a connection diagram:
 
 ### Emulator input
 
-This mode can be useful to play single-player Double charts in an emulator, mapping all ten GBA keys to your keyboard.
+This mode can be useful to play single-player **Double charts** in an emulator, mapping all ten GBA keys to your keyboard.
 
 - Left pad is controlled with **Left, L, B, R, A**
 - Right pad is controlled with **Down, Up, Right, Start, Select**
