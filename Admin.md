@@ -6,7 +6,7 @@ To open it, press *L+R+START+SELECT* on the Start Screen:
 
 Then, you'll see something like this:
 
-![admin](https://github.com/afska/piugba/assets/1631752/d747df82-edc7-42e8-a4aa-e900df959740)
+![admin](https://github.com/user-attachments/assets/a2ea831b-f86c-4efa-aa6c-0a87532d126d)
 
 ## Navigation style
 
