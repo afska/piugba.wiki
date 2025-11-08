@@ -1,3 +1,5 @@
+If you are an emulator developer and want to support piuGBA's [HQ mode](https://github.com/afska/piugba/wiki/Admin#hq-audio--video), the game requests files under the `piuGBA_audios` and `piuGBA_videos` directories using the following protocol:
+
 ```c
 #define REG_FS_ENABLE (*(volatile unsigned short*)0x4FFF800)
 #define REG_FS_FILENAME_LO (*(volatile unsigned short*)0x4FFF802)
