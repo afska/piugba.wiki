@@ -67,7 +67,8 @@ If you downloaded a ROM that contains an **audio/video pack**, you should have t
 - _EverDrive GBA X5_: ✔️ Tested and working.
 - _EZ Flash Omega Definitive Edition_: ✔️ Tested and working.
 - _EZ Flash Omega_: ⚠️ Works, but patching is required, see below.
-- _EZ Flash Air_: ❌ Not tested, but it will probably crash.
+- _EZ Flash Air_: ❌ Not compatible.
+- _Everdrive GBA Pro_: ❌ Not compatible.
 - [mGBA-fs](https://github.com/afska/mgba-fs): ✔️ Tested and working, see instructions below.
 
 > Everything was tested with the previously mentioned 128 GB microSD card.
