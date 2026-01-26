@@ -88,6 +88,7 @@
 - _(v1.11.4)_ Fixed an inconsistency in how the selected song is reset when changing difficulty levels in DeathMix screen
 - _(v1.11.5)_ Added [Emulator input](https://github.com/afska/piugba/wiki/Admin#emulator-input) option
 - _(v1.11.5)_ Improved Modern theme's arrow animation
+- _(v1.11.6)_ Fixed a crash when soft-resetting during boot with HQ mode enabled
 
 # v1.10.*
 
