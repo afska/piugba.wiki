@@ -1,7 +1,7 @@
 # About piuGBA
 
-- [[Admin]]: How to use advanced in-game options and hardware integrations.
 - [[Building a ROM]]: How to build a ROM with your own songs.
+- [[Admin]]: How to use advanced in-game options and hardware integrations.
 - [[IPS Patches]]: Details about the provided IPS patches.
 - [[Multiplayer]]: How to use multiplayer modes.
 - [[Progress]]: Notes about how the game keeps track of player progress.
