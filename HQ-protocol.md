@@ -125,3 +125,5 @@ if (mgbafs_enable()) {
 	}
 }
 ```
+
+For an example implementation, check out [mgba-fs](https://github.com/afska/mgba-fs).
