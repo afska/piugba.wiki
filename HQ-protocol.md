@@ -108,7 +108,7 @@ if (mgbafs_enable()) {
 }
 ```
 
-To list a directory:
+To list a directory: *(unused by piuGBA)*
 
 ```cpp
 if (mgbafs_enable()) {
