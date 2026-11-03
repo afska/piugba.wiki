@@ -94,31 +94,31 @@ inline int emulatorfs_read_directory(const char* directory,
 To read the first 100 bytes of a file:
 
 ```cpp
-if (mgbafs_enable()) {
+if (emulatorfs_enable()) {
 	unsigned char bytes[100];
-	int bytes_read = mgbafs_read_file("hello.txt", 0, 100, bytes);
+	int bytes_read = emulatorfs_read_file("hello.txt", 0, 100, bytes);
 }
 ```
 
 To retrieve the size of a file:
 
 ```cpp
-if (mgbafs_enable()) {
-	unsigned file_size = mgbafs_get_file_size("hello.txt");
+if (emulatorfs_enable()) {
+	unsigned file_size = emulatorfs_get_file_size("hello.txt");
 }
 ```
 
 To list a directory:
 
 ```cpp
-if (mgbafs_enable()) {
+if (emulatorfs_enable()) {
 	char name[256];
 	for (unsigned index = 0; ; index++) {
-		int type = mgbafs_read_directory(".", index, name, sizeof(name));
-		if (type == MGBAFS_FS_ENTRY_NONE)
+		int type = emulatorfs_read_directory(".", index, name, sizeof(name));
+		if (type == EMULATORFS_FS_ENTRY_NONE)
 			break;
 
-		if (type == MGBAFS_FS_ENTRY_DIRECTORY)
+		if (type == EMULATORFS_FS_ENTRY_DIRECTORY)
 			onDirectory(name);
 		else
 			onFile(name);
